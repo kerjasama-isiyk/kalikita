@@ -1,0 +1,103 @@
+{
+  "grade1": {
+    "id": "G1-C01-001",
+    "grade": 1,
+    "question": "Berapa banyak apel di halaman pada gambar?",
+    "options": [
+      {
+        "option_id": "opt-3",
+        "value": 3,
+        "text": "3"
+      },
+      {
+        "option_id": "opt-1",
+        "value": 1,
+        "text": "1"
+      },
+      {
+        "option_id": "opt-4",
+        "value": 4,
+        "text": "4"
+      },
+      {
+        "option_id": "opt-2",
+        "value": 2,
+        "text": "2"
+      }
+    ],
+    "correct_answer": 2,
+    "hints": [
+      {
+        "level": 1,
+        "text": "Tunjuk setiap benda satu per satu sambil menghitung."
+      },
+      {
+        "level": 2,
+        "text": "Hitung dengan urut dari kiri ke kanan agar tidak ada yang terlewat atau terhitung dua kali."
+      },
+      {
+        "level": 3,
+        "text": "Bilangan terakhir yang kamu sebutkan adalah jawabannya."
+      }
+    ],
+    "explanation": "Setelah dihitung satu per satu, banyak apel adalah 2.",
+    "visual": {
+      "type": "object_count",
+      "object": "apel",
+      "count": 2,
+      "layout": "grid"
+    }
+  },
+  "grade4": {
+    "id": "A-Q-G4-C06-044",
+    "grade": 4,
+    "question": "Hitunglah 3 × 4 dengan bantuan fakta ganda (2 × 4) + 4.",
+    "options": [
+      {
+        "option_id": "OPT_A",
+        "text": "7",
+        "value": 7
+      },
+      {
+        "option_id": "OPT_B",
+        "text": "8",
+        "value": 8
+      },
+      {
+        "option_id": "OPT_C",
+        "text": "16",
+        "value": 16
+      },
+      {
+        "option_id": "OPT_D",
+        "text": "12",
+        "value": 12
+      }
+    ],
+    "correct_answer": 12,
+    "hints": [
+      {
+        "level": 1,
+        "text": "3 kelompok = 2 kelompok + 1 kelompok."
+      },
+      {
+        "level": 2,
+        "text": "2 × 4 = 8, lalu tambahkan 4 lagi."
+      },
+      {
+        "level": 3,
+        "text": "8 + 4 = 12."
+      }
+    ],
+    "explanation": "3 × 4 = (2 × 4) + 4 = 8 + 4 = 12.",
+    "visual": {
+      "type": "group_array",
+      "object": "titik",
+      "groups": 3,
+      "members_per_group": 4,
+      "rows": 3,
+      "columns": 4,
+      "arrangement": "rows_of_members"
+    }
+  }
+}

@@ -1,0 +1,356 @@
+{
+  "sourceVersion": "1.1.1",
+  "sourceSha256": "62ca96a7f53604bd10b6f4246d6a545d1752e22f7b3519ae4ae73670edf61081",
+  "competencies": [
+    {
+      "id": "G1-C01",
+      "grade": 1,
+      "domain_id": "bilangan",
+      "module": "Bilangan dan Benda",
+      "level": 1,
+      "name": "Menghitung benda 1–20",
+      "curriculum_category": "wajib",
+      "prerequisite_ids": [],
+      "required_for_path": true,
+      "learning_objective": "Anak menghitung benda satu per satu sampai 20 dengan menunjuk/menyebutkan urutan bilangan dengan benar."
+    },
+    {
+      "id": "G1-C02",
+      "grade": 1,
+      "domain_id": "bilangan",
+      "module": "Bilangan dan Benda",
+      "level": 2,
+      "name": "Membandingkan banyak benda",
+      "curriculum_category": "wajib",
+      "prerequisite_ids": [
+        "G1-C01"
+      ],
+      "required_for_path": true,
+      "learning_objective": "Anak membandingkan dua kumpulan benda dan menentukan yang lebih banyak, lebih sedikit, atau sama banyak."
+    },
+    {
+      "id": "G1-C03",
+      "grade": 1,
+      "domain_id": "bilangan",
+      "module": "Bilangan dan Benda",
+      "level": 3,
+      "name": "Mengurutkan dan melengkapi urutan bilangan 1–20",
+      "curriculum_category": "wajib",
+      "prerequisite_ids": [
+        "G1-C01"
+      ],
+      "required_for_path": true,
+      "learning_objective": "Anak mengurutkan bilangan 1–20 dan melengkapi bilangan yang hilang dalam urutan naik atau turun."
+    },
+    {
+      "id": "G1-C04",
+      "grade": 1,
+      "domain_id": "bilangan",
+      "module": "Pasangan Bilangan",
+      "level": 4,
+      "name": "Pasangan bilangan sampai 10",
+      "curriculum_category": "wajib",
+      "prerequisite_ids": [
+        "G1-C01"
+      ],
+      "required_for_path": true,
+      "learning_objective": "Anak menemukan dua bilangan yang berjumlah 10 (dan jumlah lain sampai 10)."
+    },
+    {
+      "id": "G1-C05",
+      "grade": 1,
+      "domain_id": "operasi_dasar",
+      "module": "Penjumlahan Dasar",
+      "level": 5,
+      "name": "Penjumlahan bilangan sampai 20",
+      "curriculum_category": "wajib",
+      "prerequisite_ids": [
+        "G1-C04"
+      ],
+      "required_for_path": true,
+      "learning_objective": "Anak menjumlahkan dua bilangan cacah dengan hasil sampai 20."
+    },
+    {
+      "id": "G1-C06",
+      "grade": 1,
+      "domain_id": "kelompok",
+      "module": "Kelompok Sama Banyak",
+      "level": 6,
+      "name": "Mengenal kelompok dengan anggota sama banyak",
+      "curriculum_category": "penguatan",
+      "prerequisite_ids": [
+        "G1-C02"
+      ],
+      "required_for_path": true,
+      "learning_objective": "Anak mengenali kelompok-kelompok yang setiap kelompoknya berisi benda sama banyak, serta menyebutkan banyak kelompok dan banyak anggota tiap kelompok."
+    },
+    {
+      "id": "G1-C07",
+      "grade": 1,
+      "domain_id": "kelompok",
+      "module": "Hitung Loncat",
+      "level": 7,
+      "name": "Hitung loncat 2, 5, dan 10",
+      "curriculum_category": "penguatan",
+      "prerequisite_ids": [
+        "G1-C03"
+      ],
+      "required_for_path": true,
+      "learning_objective": "Anak melanjutkan pola hitung loncat 2, 5, dan 10."
+    },
+    {
+      "id": "G1-C08",
+      "grade": 1,
+      "domain_id": "kelompok",
+      "module": "Menuju Perkalian",
+      "level": 8,
+      "name": "Penjumlahan berulang dari kelompok sama banyak",
+      "curriculum_category": "pengayaan",
+      "prerequisite_ids": [
+        "G1-C06",
+        "G1-C05"
+      ],
+      "required_for_path": false,
+      "learning_objective": "Anak menuliskan dan menghitung penjumlahan berulang dari kelompok sama banyak (pengayaan Fase A; bukan kewajiban kurikulum kelas 1)."
+    },
+    {
+      "id": "G1-C09",
+      "grade": 1,
+      "domain_id": "kelompok",
+      "module": "Menuju Perkalian",
+      "level": 9,
+      "name": "Mengenal simbol perkalian (×)",
+      "curriculum_category": "pengayaan",
+      "prerequisite_ids": [
+        "G1-C08"
+      ],
+      "required_for_path": false,
+      "learning_objective": "Anak mengenal bahwa a × b berarti a kelompok yang setiap kelompoknya berisi b benda (pengayaan)."
+    },
+    {
+      "id": "G1-C10",
+      "grade": 1,
+      "domain_id": "penerapan",
+      "module": "Soal Cerita Sederhana",
+      "level": 10,
+      "name": "Soal cerita penjumlahan dan kelompok sederhana",
+      "curriculum_category": "penguatan",
+      "prerequisite_ids": [
+        "G1-C05",
+        "G1-C06"
+      ],
+      "required_for_path": true,
+      "learning_objective": "Anak menyelesaikan soal cerita satu langkah tentang menggabungkan benda dan kelompok sama banyak."
+    },
+    {
+      "id": "G4-C01",
+      "grade": 4,
+      "domain_id": "bilangan",
+      "module": "Prasyarat Kelas 4",
+      "level": 1,
+      "name": "Penguatan penjumlahan dan nilai tempat sampai 1.000",
+      "curriculum_category": "penguatan",
+      "prerequisite_ids": [],
+      "required_for_path": true,
+      "learning_objective": "Anak menjumlahkan bilangan sampai 1.000 dan memahami nilai tempat sebagai prasyarat perkalian."
+    },
+    {
+      "id": "G4-C02",
+      "grade": 4,
+      "domain_id": "perkalian",
+      "module": "Makna Perkalian",
+      "level": 2,
+      "name": "Makna perkalian: kelompok × anggota",
+      "curriculum_category": "wajib",
+      "prerequisite_ids": [
+        "G4-C01"
+      ],
+      "required_for_path": true,
+      "learning_objective": "Anak menjelaskan a × b sebagai a kelompok yang setiap kelompoknya berisi b anggota, dan menuliskan penjumlahan berulangnya."
+    },
+    {
+      "id": "G4-C03",
+      "grade": 4,
+      "domain_id": "perkalian",
+      "module": "Fakta Dasar 1",
+      "level": 3,
+      "name": "Fakta perkalian ×1, ×10, ×5, dan ×2",
+      "curriculum_category": "wajib",
+      "prerequisite_ids": [
+        "G4-C02"
+      ],
+      "required_for_path": true,
+      "learning_objective": "Anak mengingat fakta ×1, ×10, ×5, dan ×2 secara mandiri."
+    },
+    {
+      "id": "G4-C04",
+      "grade": 4,
+      "domain_id": "perkalian",
+      "module": "Fakta Dasar 2",
+      "level": 4,
+      "name": "Fakta perkalian ×4 dan ×9",
+      "curriculum_category": "wajib",
+      "prerequisite_ids": [
+        "G4-C03"
+      ],
+      "required_for_path": true,
+      "learning_objective": "Anak mengingat fakta ×4 dan ×9 serta menjelaskan strateginya."
+    },
+    {
+      "id": "G4-C05",
+      "grade": 4,
+      "domain_id": "perkalian",
+      "module": "Fakta Dasar 3",
+      "level": 5,
+      "name": "Fakta perkalian ×3 dan ×6",
+      "curriculum_category": "wajib",
+      "prerequisite_ids": [
+        "G4-C03"
+      ],
+      "required_for_path": true,
+      "learning_objective": "Anak mengingat fakta ×3 dan ×6 serta menjelaskan strateginya."
+    },
+    {
+      "id": "G4-C06",
+      "grade": 4,
+      "domain_id": "perkalian",
+      "module": "Fakta Dasar 4",
+      "level": 6,
+      "name": "Fakta perkalian ×8, ×7, dan fakta sulit",
+      "curriculum_category": "wajib",
+      "prerequisite_ids": [
+        "G4-C04",
+        "G4-C05"
+      ],
+      "required_for_path": true,
+      "learning_objective": "Anak mengingat fakta ×8 dan ×7, termasuk 15 fakta sulit (pasangan dari {3,4,6,7,8})."
+    },
+    {
+      "id": "G4-C07",
+      "grade": 4,
+      "domain_id": "perkalian",
+      "module": "Sifat Perkalian",
+      "level": 7,
+      "name": "Sifat komutatif perkalian",
+      "curriculum_category": "wajib",
+      "prerequisite_ids": [
+        "G4-C02"
+      ],
+      "required_for_path": true,
+      "learning_objective": "Anak menggunakan sifat komutatif: a × b = b × a, sambil tetap membedakan representasi kelompoknya."
+    },
+    {
+      "id": "G4-C08",
+      "grade": 4,
+      "domain_id": "strategi",
+      "module": "Sifat Perkalian",
+      "level": 8,
+      "name": "Sifat asosiatif perkalian",
+      "curriculum_category": "penguatan",
+      "prerequisite_ids": [
+        "G4-C07"
+      ],
+      "required_for_path": true,
+      "learning_objective": "Anak menghitung perkalian tiga bilangan dengan mengelompokkan secara fleksibel."
+    },
+    {
+      "id": "G4-C09",
+      "grade": 4,
+      "domain_id": "strategi",
+      "module": "Sifat Perkalian",
+      "level": 9,
+      "name": "Sifat distributif dan strategi memecah bilangan",
+      "curriculum_category": "wajib",
+      "prerequisite_ids": [
+        "G4-C03"
+      ],
+      "required_for_path": true,
+      "learning_objective": "Anak menggunakan sifat distributif untuk memecah perkalian, misalnya 7 × 6 = 5 × 6 + 2 × 6."
+    },
+    {
+      "id": "G4-C10",
+      "grade": 4,
+      "domain_id": "perkalian",
+      "module": "Angka yang Belum Diketahui",
+      "level": 10,
+      "name": "Melengkapi faktor yang hilang",
+      "curriculum_category": "penguatan",
+      "prerequisite_ids": [
+        "G4-C06"
+      ],
+      "required_for_path": true,
+      "learning_objective": "Anak menentukan faktor yang belum diketahui dalam kalimat perkalian, misalnya □ × 7 = 42."
+    },
+    {
+      "id": "G4-C11",
+      "grade": 4,
+      "domain_id": "perkalian",
+      "module": "Perkalian Lanjutan",
+      "level": 11,
+      "name": "Perkalian dua digit dengan satu digit",
+      "curriculum_category": "wajib",
+      "prerequisite_ids": [
+        "G4-C09"
+      ],
+      "required_for_path": true,
+      "learning_objective": "Anak mengalikan bilangan dua digit dengan satu digit (hasil sampai 100 untuk kategori wajib; hasil lebih besar sebagai pengayaan persiapan Fase C)."
+    },
+    {
+      "id": "G4-C12",
+      "grade": 4,
+      "domain_id": "perkalian",
+      "module": "Perkalian dan Pembagian",
+      "level": 12,
+      "name": "Hubungan perkalian dan pembagian",
+      "curriculum_category": "wajib",
+      "prerequisite_ids": [
+        "G4-C06"
+      ],
+      "required_for_path": true,
+      "learning_objective": "Anak menggunakan hubungan perkalian–pembagian: jika a × b = c, maka c ÷ a = b dan c ÷ b = a (CP Fase B: perkalian dan pembagian bilangan cacah sampai 100)."
+    },
+    {
+      "id": "G4-C13",
+      "grade": 4,
+      "domain_id": "penerapan",
+      "module": "Soal Cerita Kelas 4",
+      "level": 13,
+      "name": "Soal cerita dan pemecahan masalah perkalian",
+      "curriculum_category": "wajib",
+      "prerequisite_ids": [
+        "G4-C11",
+        "G4-C12"
+      ],
+      "required_for_path": true,
+      "learning_objective": "Anak menyelesaikan soal cerita satu dan dua langkah yang melibatkan perkalian dalam konteks kehidupan sehari-hari Indonesia."
+    },
+    {
+      "id": "G4-C14",
+      "grade": 4,
+      "domain_id": "bilangan",
+      "module": "Kelipatan dan Faktor",
+      "level": 14,
+      "name": "Kelipatan dan faktor sederhana",
+      "curriculum_category": "wajib",
+      "prerequisite_ids": [
+        "G4-C03"
+      ],
+      "required_for_path": true,
+      "learning_objective": "Anak menentukan kelipatan suatu bilangan dan faktor dari bilangan sampai 100 (CP Fase B elemen Bilangan)."
+    },
+    {
+      "id": "G4-C15",
+      "grade": 4,
+      "domain_id": "perkalian",
+      "module": "Pengayaan Kelas 4",
+      "level": 15,
+      "name": "Pengayaan: ×11, ×12, dan bilangan kuadrat sampai 12²",
+      "curriculum_category": "pengayaan",
+      "prerequisite_ids": [
+        "G4-C06"
+      ],
+      "required_for_path": false,
+      "learning_objective": "Anak mengenal pola ×11 dan ×12 serta kuadrat sampai 12² sebagai pengayaan dan persiapan Fase C — bukan kewajiban Fase B."
+    }
+  ]
+}

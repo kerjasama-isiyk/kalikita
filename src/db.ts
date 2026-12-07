@@ -1,28 +1,55 @@
 import Dexie, { type Table } from 'dexie';
-export type ProfileId = 'demo-grade-1' | 'demo-grade-4';
-export interface TrialProfile { id: ProfileId; grade: 1 | 4; visits: number; }
+import { gradeConfig, type Grade } from './grades';
+export type ProfileId = string;
+export const avatars = ['kiko','dino','bunny','astro'] as const;
+export type Avatar = typeof avatars[number];
+export interface ProfilePreferences { name: string; avatar: Avatar; soundEnabled: boolean; }
+export interface TrialProfile extends ProfilePreferences { id: ProfileId; grade: Grade; visits: number; gradeHistory: {grade: Grade; since: string|null}[]; }
+function defaultPreferences(grade: Grade): ProfilePreferences { return {name:grade===1?'Penjelajah Cilik':grade===4?'Petualang Matematika':`Pelajar Kelas ${grade}`,avatar:grade<=3?'kiko':'dino',soundEnabled:true}; }
+export function validatePreferences(input: ProfilePreferences): ProfilePreferences {
+ const name=input.name.trim().normalize('NFC');
+ if(!name || Array.from(name).length>22 || /[\u0000-\u001f\u007f-\u009f\u202a-\u202e\u2066-\u2069]/u.test(name)) throw new Error('Nama panggilan harus berisi 1–22 karakter tanpa karakter kontrol.');
+ if(!avatars.includes(input.avatar) || typeof input.soundEnabled!=='boolean') throw new Error('Pilihan avatar atau suara tidak valid.');
+ return {name,avatar:input.avatar,soundEnabled:input.soundEnabled};
+}
 export class KaliKitaDB extends Dexie {
-  profiles!: Table<TrialProfile, ProfileId>;
-  constructor(name = 'kalikita-local') {
-    super(name);
-    this.version(1).stores({ profiles: 'id' });
-  }
+ profiles!: Table<TrialProfile, ProfileId>;
+ constructor(name = 'kalikita-local') {
+  super(name);
+  this.version(1).stores({profiles:'id'});
+  this.version(2).stores({profiles:'id'}).upgrade(tx=>tx.table('profiles').toCollection().modify((p: TrialProfile)=>{
+   Object.assign(p,defaultPreferences(p.grade),{gradeHistory:[{grade:p.grade,since:null}]});
+  }));
+ }
 }
-export const db = new KaliKitaDB();
-export async function ensureProfiles(database = db) {
-  await database.transaction('rw', database.profiles, async () => {
-    for (const [id, grade] of [['demo-grade-1', 1], ['demo-grade-4', 4]] as const) {
-      if (!(await database.profiles.get(id))) await database.profiles.add({id, grade, visits: 0});
-    }
-  });
-  return database.profiles.toArray();
+export const db=new KaliKitaDB();
+// Opening a database must never create a child profile.
+export async function listProfiles(database=db){return database.profiles.toArray();}
+export async function deleteProfile(id:ProfileId,database=db){
+ await database.transaction('rw',database.profiles,async()=>{
+  const profile=await database.profiles.get(id);if(!profile)throw new Error('Profil tidak ditemukan.');
+  await database.profiles.delete(id);
+ });
 }
-export async function recordVisit(id: ProfileId, database = db) {
-  return database.transaction('rw', database.profiles, async () => {
-    const profile = await database.profiles.get(id);
-    if (!profile) throw new Error('Profil uji tidak ditemukan');
-    const next = {...profile, visits: profile.visits + 1};
-    await database.profiles.put(next);
-    return next;
-  });
+export async function recordVisit(id:ProfileId,database=db){
+ return database.transaction('rw',database.profiles,async()=>{
+  const profile=await database.profiles.get(id);if(!profile)throw new Error('Profil tidak ditemukan.');
+  const next={...profile,visits:profile.visits+1};await database.profiles.put(next);return next;
+ });
+}
+export async function updateProfile(id:ProfileId,input:ProfilePreferences,database=db,newGrade?:Grade){
+ if(newGrade!==undefined&&(!Number.isInteger(newGrade)||newGrade<1||newGrade>12))throw new Error('Kelas tidak valid.');
+ const valid=validatePreferences(input);
+ return database.transaction('rw',database.profiles,async()=>{
+  const profile=await database.profiles.get(id);if(!profile)throw new Error('Profil tidak ditemukan.');
+  const grade=newGrade??profile.grade;
+  const gradeHistory=grade===profile.grade?profile.gradeHistory:[...profile.gradeHistory,{grade,since:new Date().toISOString()}];
+  const next={...profile,...valid,grade,gradeHistory};await database.profiles.put(next);return next;
+ });
+}
+export async function createProfile(grade:Grade,input:ProfilePreferences,database=db){
+ if(!Number.isInteger(grade)||grade<1||grade>12||gradeConfig(grade).content!=='baseline')throw new Error('Materi kelas tersebut belum tersedia.');
+ const valid=validatePreferences(input);
+ const profile:TrialProfile={id:crypto.randomUUID(),grade,visits:0,...valid,gradeHistory:[{grade,since:new Date().toISOString()}]};
+ await database.profiles.add(profile);return profile;
 }

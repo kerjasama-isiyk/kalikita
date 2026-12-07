@@ -1,0 +1,17 @@
+import { useEffect, useState } from 'react';
+import AdventureMap from './AdventureMap';
+import LearningArena from './LearningArena';
+import type { TrialProfile } from './db';
+import { gradeConfig, grades, type Grade } from './grades';
+const asset=(name:string)=>`${import.meta.env.BASE_URL}brand/${name}.svg`;
+export default function ChildDashboard({profile,onBack,onEdit}:{profile:TrialProfile;onBack:()=>void;onEdit:()=>void}){
+ const [view,setView]=useState<'dashboard'|'map'|'arena'>('dashboard');
+ const [material,setMaterial]=useState<Grade>(profile.grade);
+ const ready=gradeConfig(material).content==='baseline';
+ useEffect(()=>{if(view!=='dashboard'){document.getElementById(view==='map'?'map-title':'arena-title')?.focus();window.scrollTo(0,0);}},[view]);
+ function close(){const previous=view;setView('dashboard');requestAnimationFrame(()=>{document.getElementById(previous==='map'?'open-adventure-map':'open-arena')?.focus();window.scrollTo(0,0);});}
+ if(view==='map')return <AdventureMap profile={{...profile,grade:material}} onBack={close}/>;
+ if(view==='arena'&&ready)return <LearningArena grade={material} onBack={close} soundEnabled={profile.soundEnabled}/>;
+ const config=gradeConfig(profile.grade),junior=gradeConfig(material).theme==='junior';
+ return <section className="child-dashboard view" data-theme={config.theme} aria-labelledby="dashboard-title"><div className="profile-section-heading"><button className="back" onClick={onBack}>← Ganti profil</button><button className="secondary" onClick={onEdit}>Edit profil saya</button></div><div className="dashboard-hero"><img className="avatar" src={asset('avatar-'+profile.avatar)} alt="" width="96" height="96"/><div><p className="grade-label">Kelas {profile.grade} {config.level}</p><h2 id="dashboard-title" tabIndex={-1}>Halo, {profile.name}!</h2><p>Siap menjelajahi matematika bersama Kiko?</p></div></div><section className="material-picker"><label htmlFor="material-grade">Kelas materi yang ingin dipelajari</label><select id="material-grade" value={material} onChange={e=>setMaterial(Number(e.target.value) as Grade)}>{grades.map(g=><option key={g.grade} value={g.grade} disabled={g.content!=='baseline'&&g.grade!==profile.grade}>Kelas {g.grade} {g.level}{g.content==='planned'?' — belum tersedia':''}</option>)}</select><small>Pilihan ini tidak mengubah kelas profil.</small></section><section className="daily-mission"><p className="eyebrow">Misi hari ini</p><h3>{ready?(junior?'Ayo belajar angka!':'Petualangan matematika'):'Materi sedang disiapkan'}</h3>{ready&&<p>{junior?'Angka dan kelompok':'Perkalian dan pola'} · Target sesi {junior?10:20} menit</p>}<p className="pending-message">{ready?'Sesi belajar belum tersedia. Sedang dalam pengembangan.':'Pilih materi kelas 1 atau 4 untuk menjelajahi peta dan contoh soal.'}</p><button className="primary" disabled>Mulai belajar</button>{ready&&<button id="open-arena" className="secondary" onClick={()=>setView('arena')}>Coba arena belajar</button>}</section><div className="dashboard-grid"><section><h3>{junior?'Peta petualanganku':'Peta kompetensi'}</h3><p>Lihat pos dan tujuan pembelajaran sesuai kelas materi.</p><button id="open-adventure-map" className="secondary" disabled={!ready} onClick={()=>setView('map')}>Buka peta petualangan</button></section><section><h3>Jejak belajarku</h3><p>Belum ada data sesi belajar.</p></section><section><h3>Latihan ulang</h3><p>Rekomendasi akan muncul setelah ada riwayat belajar.</p></section></div><button className="secondary" onClick={onBack}>Kembali ke beranda</button></section>;
+}

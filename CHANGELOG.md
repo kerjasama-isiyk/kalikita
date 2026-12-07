@@ -1,5 +1,48 @@
 # Changelog
 
+## 0.2.0-alpha — CP02.7–CP02.8 (release candidate pending quality gate)
+- Polish responsive layouts, focus transitions, touch targets, form contrast and reduced motion.
+- Refresh stale audio and version labels. Preserve all CP02.6 tests; add three browser regressions.
+- Add local quality gate and built-asset integrity validation. No schema, dependency, content or asset changes.
+- Release only after local checks and device acceptance; font integration remains deferred.
+
+## 0.2.0-alpha.6 — CP02.6
+- Add contextual feedback, progressive hints, local Web Audio with session mute, and demo-only completion.
+- Respect saved profile sound preference on arena entry and reduced motion for celebration.
+- No new learning progress, rewards, database or dependencies.
+
+## 0.2.0-alpha.5 — CP02.5
+- Add visible profile management and dashboard self-edit. Grade changes 1–12 preserve stable ID and history, require confirmation.
+- Separate material grade from school grade; only grade 1/4 preview content available.
+- Add two master-derived sample questions and temporary SVG scratchpad. No recorded progress or new dependencies.
+
+## 0.2.0-alpha.4 — CP02.4
+- Add read-only competency map derived from Master v1.1.1, including optional and prerequisite metadata.
+- Add dashboard-to-map navigation, responsive mission path and expandable objectives.
+- Preserve CP02.3-R1 save acknowledgement in browser test. No learning engine, DB or dependency changes.
+
+## 0.2.0-alpha.3 — CP02.3
+- Stop automatic profile seeding; add empty-state onboarding and optional sibling setup.
+- Preserve existing v1/v2 profiles and visit counts; explicit deletion with confirmation.
+- Add grade-themed child dashboard shell; learning engine not active.
+- Retain database v2, dependencies and local assets. Update regression tests.
+
+## 0.2.0-alpha.2 — CP02.2
+- Add local profile personalization and optional additional profile.
+- Migrate v1 IndexedDB to v2 preserving IDs, grades and visit counters; seed initial grade history.
+- Keep grade changes disabled pending learning history; only grades 1 and 4 enabled for new profiles.
+- Add five unit and two browser tests. No dependency changes.
+
+
+## 0.2.0-alpha.1 — CP02.1
+- Adopt supplied brand SVGs and compact responsive family home.
+- Add grade registry (1–12) and four age themes; only grades 1/4 have baseline content.
+- Keep native PWA, existing IndexedDB schema and dependency versions.
+- Move diagnostic visit counters into family information.
+- Add grade-registry and responsive offline asset tests.
+- System fonts pending local font integration; Mac and device verification pending.
+
+
 ## 0.1.1-alpha — CP01.5-S
 - Replace vite-plugin-pwa / Workbox with browser-native service worker and deterministic precache build script.
 - Preserve IndexedDB schema, profile data and baseline metadata.
