@@ -1,0 +1,9 @@
+import {useEffect,useState} from 'react';
+export function readableMath(text:string){return text.replace(/×/g,' kali ').replace(/÷/g,' dibagi ').replace(/\+/g,' tambah ').replace(/−/g,' dikurangi ').replace(/=/g,' sama dengan ').replace(/[□…]/g,' kosong ').replace(/\s+/g,' ').trim();}
+/** Explicit opt-in. Only device-local Indonesian speech; never transmit text to online voices. */
+export default function ReadAloud({text,enabled=true}:{text:string;enabled?:boolean}){
+ const [message,setMessage]=useState(''),[speaking,setSpeaking]=useState(false);
+ useEffect(()=>{setMessage('');setSpeaking(false);return()=>{if('speechSynthesis' in window)window.speechSynthesis.cancel();};},[text,enabled]);
+ function read(){if(!enabled)return;if(!('speechSynthesis' in window)||typeof SpeechSynthesisUtterance==='undefined'){setMessage('Suara bacaan belum tersedia di perangkat ini.');return;}const synth=window.speechSynthesis;if(speaking){synth.cancel();setSpeaking(false);return;}const voice=synth.getVoices().find(v=>v.localService&&/^id(?:[-_]|$)/i.test(v.lang));if(!voice){setMessage('Suara bahasa Indonesia lokal belum tersedia. Kamu tetap bisa membaca soal.');return;}try{synth.cancel();const u=new SpeechSynthesisUtterance(readableMath(text));u.voice=voice;u.lang=voice.lang;u.rate=.86;u.onend=()=>setSpeaking(false);u.onerror=()=>{setSpeaking(false);setMessage('Bacaan suara belum berhasil.');};setMessage('');setSpeaking(true);synth.speak(u);}catch{setSpeaking(false);setMessage('Bacaan suara belum tersedia.');}}
+ return <div className="read-aloud"><button type="button" className="text-action" disabled={!enabled} onClick={read}>{speaking?'Hentikan bacaan':'Dengarkan'}</button>{message&&<small role="status">{message}</small>}</div>;
+}

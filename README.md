@@ -1,3 +1,3 @@
-# KaliKita v0.3.0-alpha — CP03 local candidate
+# KaliKita v0.4.0-alpha — CP04 Child-First & Guided Learning
 
-Not approved for production or child use. Run `bash scripts/quality-gate.sh` locally; see `docs/CP03-FINAL.md`. Do not push to main; Pages workflow intentionally blocks candidate deployment.
+Master Content v1.1.2 approved by project owner 7 December 2026. CP04 awaits local and physical device acceptance. Run `bash scripts/quality-gate.sh`. Do not deploy until the technical release is authorized. See `docs/CP04.md`.

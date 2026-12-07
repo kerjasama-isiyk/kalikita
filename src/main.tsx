@@ -4,4 +4,6 @@ import App from './App';
 import './style.css';
 import './daily.css';
 import './mascot.css';
+import './child-first.css';
+import './game.css';
 createRoot(document.getElementById('root')!).render(<React.StrictMode><App /></React.StrictMode>);

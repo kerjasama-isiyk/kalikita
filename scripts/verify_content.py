@@ -4,9 +4,13 @@ from pathlib import Path
 root=Path(__file__).resolve().parents[1]; src=root/'src'
 def load(n):return json.loads((src/n).read_text())
 bank=load('learning-bank.json'); meta=load('daily-metadata.json'); side=load('question-metadata.json'); baseline=load('content-baseline.json')
-if '--release' in sys.argv: raise SystemExit('STOP: Master v1.1.2 candidate not production-approved. Human/runtime approval required.')
+if '--release' in sys.argv:
+ approval=root/'release-approval.json'
+ assert approval.is_file(), 'STOP: CP05 technical release not approved'
+ a=json.loads(approval.read_text());assert a=={'version':'0.5.0-alpha','content':'1.1.2','localQualityGate':True,'manualAcceptance':True,'physicalDevice':True}, 'STOP: incomplete release approval'
 for n,h in load('content-integrity.json').items(): assert hashlib.sha256((src/n).read_bytes()).hexdigest()==h,n
 assert bank['version']==meta['version']==baseline['version']=='1.1.2'
+assert baseline['status']=='owner_approved' and baseline['approval']['by']=='project_owner' and baseline['approval']['archiveSha256']==baseline['archiveSha256']
 assert bank['policy']['version']==meta['policyVersion']=='1.1.2'
 assert bank['sourceSha256']==baseline['archiveSha256']
 q=bank['questions']; ids={x['id'] for x in q}; assert len(ids)==len(q)==1361
@@ -18,8 +22,8 @@ for x in q:
  if x['options'] is not None:
   values=[(type(o['value']).__name__,o['value']) for o in x['options']]; keys={(type(a).__name__,a) for a in x['accepted_answers']}
   assert len(values)==len(set(values)) and sum(v in keys for v in values)==1,x['id']
-if len(sys.argv)>1:
+if len(sys.argv)>1 and sys.argv[1]!='--release':
  archive=Path(sys.argv[1]).expanduser();assert hashlib.sha256(archive.read_bytes()).hexdigest()==baseline['archiveSha256']
  with zipfile.ZipFile(archive) as z:assert z.testzip() is None
  print('PASS original candidate archive')
-print('PASS pinned v1.1.2 candidate: 1361 static, 25 competencies, 78 facts; human approval PENDING')
+print('PASS pinned v1.1.2: 1361 static, 25 competencies, 78 facts; project owner approval recorded; CP05 content approval recorded')

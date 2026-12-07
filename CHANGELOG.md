@@ -1,3 +1,9 @@
+# CP04 — v0.4.0-alpha
+
+- Child-first SD UI, compact dashboard and parent details.
+- 25 interactive unscored concept examples, optional local Indonesian narration, targeted follow-up after mistakes.
+- Record owner approval of pinned v1.1.2; technical deployment gate remains closed. No database or learning policy migration.
+
 ## CP03 FINAL R2 — Kiko mascot refresh (local candidate)
 
 - Nine optimized WebP poses, context-based finite motion, static Kiko avatar.
@@ -74,3 +80,10 @@
 - Add Dexie v3 sessions and atomic first-answer events with revision guards, resume, grade/profile/purpose isolation.
 - Activate visual question renderer, core and opt-in diagnostics, adaptive free practice and real session summaries.
 - Add regression tests; offline precache budget 2 MiB. No dependency changes.
+
+## 0.5.0-alpha — CP05 Numeria / initial gamification
+- 12 new profile avatars, 12 independently selectable heroes, 10 illustrated regions (6 map anchors), 5 achievement milestones.
+- Rewards derived from existing completed daily sessions and mastered competencies, no reward for skipped/retry-only sessions, at most one session credit per local date across grades. No paid or random rewards.
+- Existing CP04 guided learning and CP03 mastery/Leitner data unchanged; DB schema remains v4. Profile hero is an optional field.
+- Full offline build budget 3 MiB (previously 2 MiB). Source asset packs not bundled. Future region content, equipment, monster sprites and combat are not implemented.
+- Release approval requires local quality gate, manual acceptance and physical-device check before Pages deployment.

@@ -13,6 +13,12 @@
   "templates": 19,
   "facts": 78,
   "totalRecords": 1491,
-  "status": "candidate_pending_human_and_runtime",
-  "integration": "CP03-final-local-candidate"
+  "status": "owner_approved",
+  "integration": "CP04-local-validation",
+  "approval": {
+    "by": "project_owner",
+    "date": "2026-12-07",
+    "scope": "Master Content v1.1.2, unchanged pinned runtime; no independent educator certification",
+    "archiveSha256": "0e334aca7396f81c98fb542bb6c815edf19a862cd63782168b300c0bc13551e1"
+  }
 }

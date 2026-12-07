@@ -25,5 +25,8 @@ h=hashlib.sha256((root/'scripts/sw-template.js').read_bytes());size=0
 for f in actual:
  b=(dist/f).read_bytes();size+=len(b);h.update(json.dumps([f,len(b)],ensure_ascii=False,separators=(',',':')).encode());h.update(b)
 assert h.hexdigest()==revision,'Build revision mismatch'
-assert size<=2048*1024, f'CP03.1–3.5 cache budget exceeded: {size} bytes'
+registry=json.loads((root/'src/game-assets.json').read_text())
+for a in registry['assets']:
+ assert a['path'] in actual and hashlib.sha256((dist/a['path']).read_bytes()).hexdigest()==a['sha256'], 'Game asset missing or changed: '+a['path']
+assert size<=3072*1024, f'CP05 full offline cache budget exceeded: {size} bytes'
 print(f'PASS: dist integrity, {len(actual)} cached files, {size/1024:.2f} KiB, revision {revision[:12]}')

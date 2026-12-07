@@ -1,0 +1,601 @@
+{
+  "version": "0.5.0",
+  "heroes": [
+    {
+      "id": "hero-arden",
+      "slug": "arden",
+      "name": "Arden",
+      "class": "Sword Knight"
+    },
+    {
+      "id": "hero-liora",
+      "slug": "liora",
+      "name": "Liora",
+      "class": "Royal Guardian"
+    },
+    {
+      "id": "hero-naya",
+      "slug": "naya",
+      "name": "Naya",
+      "class": "Magic Apprentice"
+    },
+    {
+      "id": "hero-varrin",
+      "slug": "varrin",
+      "name": "Varrin",
+      "class": "Archmage"
+    },
+    {
+      "id": "hero-elior",
+      "slug": "elior",
+      "name": "Elior",
+      "class": "Forest Ranger"
+    },
+    {
+      "id": "hero-drake",
+      "slug": "drake",
+      "name": "Drake",
+      "class": "Dragon Knight"
+    },
+    {
+      "id": "hero-seraph",
+      "slug": "seraph",
+      "name": "Seraph",
+      "class": "Crystal Paladin"
+    },
+    {
+      "id": "hero-kael",
+      "slug": "kael",
+      "name": "Kael",
+      "class": "Shadow Rogue"
+    },
+    {
+      "id": "hero-mira",
+      "slug": "mira",
+      "name": "Mira",
+      "class": "Astral Scholar"
+    },
+    {
+      "id": "hero-galdor",
+      "slug": "galdor",
+      "name": "Galdor",
+      "class": "Frost Guardian"
+    },
+    {
+      "id": "hero-aster",
+      "slug": "aster",
+      "name": "Aster",
+      "class": "Celestial Warrior"
+    },
+    {
+      "id": "hero-ryn",
+      "slug": "ryn",
+      "name": "Ryn",
+      "class": "Rune Master"
+    }
+  ],
+  "regions": [
+    {
+      "id": "number-village",
+      "name": "Desa Bilangan",
+      "ids": [
+        "G1-C01",
+        "G1-C02",
+        "G1-C03",
+        "G1-C04",
+        "G4-C01"
+      ]
+    },
+    {
+      "id": "counting-meadow",
+      "name": "Padang Berhitung",
+      "ids": [
+        "G1-C06",
+        "G1-C07",
+        "G1-C08"
+      ]
+    },
+    {
+      "id": "addition-forest",
+      "name": "Hutan Penjumlahan",
+      "ids": [
+        "G1-C05",
+        "G1-C10"
+      ]
+    },
+    {
+      "id": "subtraction-cave",
+      "name": "Gua Pengurangan",
+      "ids": []
+    },
+    {
+      "id": "shape-island",
+      "name": "Pulau Bentuk",
+      "ids": []
+    },
+    {
+      "id": "measurement-harbor",
+      "name": "Pelabuhan Ukuran",
+      "ids": []
+    },
+    {
+      "id": "multiplication-mountain",
+      "name": "Gunung Perkalian",
+      "ids": [
+        "G1-C09",
+        "G4-C02",
+        "G4-C03",
+        "G4-C04",
+        "G4-C05",
+        "G4-C06",
+        "G4-C07",
+        "G4-C08",
+        "G4-C09",
+        "G4-C10",
+        "G4-C11",
+        "G4-C13",
+        "G4-C14",
+        "G4-C15"
+      ]
+    },
+    {
+      "id": "division-kingdom",
+      "name": "Kerajaan Pembagian",
+      "ids": [
+        "G4-C12"
+      ]
+    },
+    {
+      "id": "fraction-lake",
+      "name": "Danau Pecahan",
+      "ids": []
+    },
+    {
+      "id": "crystal-academy",
+      "name": "Akademi Kristal",
+      "ids": []
+    }
+  ],
+  "anchors": [
+    {
+      "id": "number-village",
+      "x": 0.285,
+      "y": 0.63
+    },
+    {
+      "id": "counting-meadow",
+      "x": 0.56,
+      "y": 0.54
+    },
+    {
+      "id": "addition-forest",
+      "x": 0.33,
+      "y": 0.36
+    },
+    {
+      "id": "subtraction-cave",
+      "x": 0.15,
+      "y": 0.28
+    },
+    {
+      "id": "multiplication-mountain",
+      "x": 0.56,
+      "y": 0.19
+    },
+    {
+      "id": "division-kingdom",
+      "x": 0.85,
+      "y": 0.19
+    }
+  ],
+  "assets": [
+    {
+      "path": "game/avatars/profile-arden.webp",
+      "sha256": "9b5e59783e2f8b41d10b44e8c55756fe10b81b0b12fc5b808c8fcad6c1714537",
+      "width": 128,
+      "height": 128,
+      "bytes": 5972,
+      "source": "avatars/profile/profile-arden.webp"
+    },
+    {
+      "path": "game/heroes/hero-arden-idle.webp",
+      "sha256": "1c02fdbec2045e81bf68ee9770ef6ff8d0afa0c2e570796f5d2544bd130986c5",
+      "width": 320,
+      "height": 320,
+      "bytes": 30058,
+      "source": "heroes/fullbody/hero-arden-idle.webp"
+    },
+    {
+      "path": "game/thumbs/hero-arden-thumbnail.webp",
+      "sha256": "ec80ab887a1f7821b575bd6bcfabba9e0dcef9a114812f2cb309847334f1a4ad",
+      "width": 112,
+      "height": 112,
+      "bytes": 6040,
+      "source": "heroes/thumbnails/hero-arden-thumbnail.webp"
+    },
+    {
+      "path": "game/avatars/profile-liora.webp",
+      "sha256": "f1c12edaa60d0ce02d53d9fc00704f16ffa43c26e4d6865f6b2e8c6193a3ad26",
+      "width": 128,
+      "height": 128,
+      "bytes": 5836,
+      "source": "avatars/profile/profile-liora.webp"
+    },
+    {
+      "path": "game/heroes/hero-liora-idle.webp",
+      "sha256": "550ea5901f96e734d3adad60de9fdef78e3925bda396eeff55f31ee3b1c3d8ef",
+      "width": 320,
+      "height": 320,
+      "bytes": 30154,
+      "source": "heroes/fullbody/hero-liora-idle.webp"
+    },
+    {
+      "path": "game/thumbs/hero-liora-thumbnail.webp",
+      "sha256": "a75b0823554291594d08ccce369ce03cbbc00688d7052f18d5dd525786d79ba8",
+      "width": 112,
+      "height": 112,
+      "bytes": 6182,
+      "source": "heroes/thumbnails/hero-liora-thumbnail.webp"
+    },
+    {
+      "path": "game/avatars/profile-naya.webp",
+      "sha256": "7c0fc0d3ff7df455f88c93161015a804ef78e2bafdc7447f2c411e0b313abec8",
+      "width": 128,
+      "height": 128,
+      "bytes": 5756,
+      "source": "avatars/profile/profile-naya.webp"
+    },
+    {
+      "path": "game/heroes/hero-naya-idle.webp",
+      "sha256": "b80dfe3a4075cf877e1d5d5741332b444a405cc2f17b69b618da57bb131fa8ab",
+      "width": 320,
+      "height": 320,
+      "bytes": 30196,
+      "source": "heroes/fullbody/hero-naya-idle.webp"
+    },
+    {
+      "path": "game/thumbs/hero-naya-thumbnail.webp",
+      "sha256": "bf947f455eded87b688fbb877339c2df9273bebf63a1205f7a15b6fa53c27088",
+      "width": 112,
+      "height": 112,
+      "bytes": 6242,
+      "source": "heroes/thumbnails/hero-naya-thumbnail.webp"
+    },
+    {
+      "path": "game/avatars/profile-varrin.webp",
+      "sha256": "71c76714588a4ed7e5273a22f54f4259799dac75a2138e53160351f2a39e2177",
+      "width": 128,
+      "height": 128,
+      "bytes": 5624,
+      "source": "avatars/profile/profile-varrin.webp"
+    },
+    {
+      "path": "game/heroes/hero-varrin-idle.webp",
+      "sha256": "596fd17cb6cb13749cd4760652b686faade749b3e3cf3bdf5cb814ba9d2ff8ce",
+      "width": 320,
+      "height": 320,
+      "bytes": 35424,
+      "source": "heroes/fullbody/hero-varrin-idle.webp"
+    },
+    {
+      "path": "game/thumbs/hero-varrin-thumbnail.webp",
+      "sha256": "dc6eef67b23cd4d0be25f03053599bfe5bb139c4ea3a3374747538084b00ddc4",
+      "width": 112,
+      "height": 112,
+      "bytes": 7236,
+      "source": "heroes/thumbnails/hero-varrin-thumbnail.webp"
+    },
+    {
+      "path": "game/avatars/profile-elior.webp",
+      "sha256": "093edefc1c2c441ed17c5dabfd063c198eb53e6211007baaf33294f7f62952f9",
+      "width": 128,
+      "height": 128,
+      "bytes": 5350,
+      "source": "avatars/profile/profile-elior.webp"
+    },
+    {
+      "path": "game/heroes/hero-elior-idle.webp",
+      "sha256": "4741181b4048943fb94535e2401248d37ed9b8a125ee5d198206450657cf143c",
+      "width": 320,
+      "height": 320,
+      "bytes": 25854,
+      "source": "heroes/fullbody/hero-elior-idle.webp"
+    },
+    {
+      "path": "game/thumbs/hero-elior-thumbnail.webp",
+      "sha256": "b958926b05536f952e54590ee131b3ca0520f657ed2230d3e623a3b63ee6632f",
+      "width": 112,
+      "height": 112,
+      "bytes": 5706,
+      "source": "heroes/thumbnails/hero-elior-thumbnail.webp"
+    },
+    {
+      "path": "game/avatars/profile-drake.webp",
+      "sha256": "eb7df0bf914b3117d0c48735f359abb24b44fccfa6f979f526d87f41d4914a9d",
+      "width": 128,
+      "height": 128,
+      "bytes": 6036,
+      "source": "avatars/profile/profile-drake.webp"
+    },
+    {
+      "path": "game/heroes/hero-drake-idle.webp",
+      "sha256": "13d6b61359e61d45d581ceeead237d853d534db230813c5553a7f0d3a6c93b0d",
+      "width": 320,
+      "height": 320,
+      "bytes": 26828,
+      "source": "heroes/fullbody/hero-drake-idle.webp"
+    },
+    {
+      "path": "game/thumbs/hero-drake-thumbnail.webp",
+      "sha256": "b80e1ec25fbed407925398b7db5d433eb962436b3d983d61583072bb674a2a6b",
+      "width": 112,
+      "height": 112,
+      "bytes": 6068,
+      "source": "heroes/thumbnails/hero-drake-thumbnail.webp"
+    },
+    {
+      "path": "game/avatars/profile-seraph.webp",
+      "sha256": "7d4c60647d530584c628bba18b3569c15eb4c35700e33ff8ec1d5a502fbc0974",
+      "width": 128,
+      "height": 128,
+      "bytes": 6650,
+      "source": "avatars/profile/profile-seraph.webp"
+    },
+    {
+      "path": "game/heroes/hero-seraph-idle.webp",
+      "sha256": "cf5a54304d0b5b9e6bb4e08b4449584a13a2ab23014ea31c44a791b5412e40ed",
+      "width": 320,
+      "height": 320,
+      "bytes": 29136,
+      "source": "heroes/fullbody/hero-seraph-idle.webp"
+    },
+    {
+      "path": "game/thumbs/hero-seraph-thumbnail.webp",
+      "sha256": "9eee1a9973ca025010c2780f2479be040805715ec8b21c61d4f93f6c4640070f",
+      "width": 112,
+      "height": 112,
+      "bytes": 6224,
+      "source": "heroes/thumbnails/hero-seraph-thumbnail.webp"
+    },
+    {
+      "path": "game/avatars/profile-kael.webp",
+      "sha256": "e2764f1538f00460ac66b2c42c45c6d99f8eac8e2883c4d08aff77bf26ff8bcb",
+      "width": 128,
+      "height": 128,
+      "bytes": 5004,
+      "source": "avatars/profile/profile-kael.webp"
+    },
+    {
+      "path": "game/heroes/hero-kael-idle.webp",
+      "sha256": "de6da4a62c5362507ec16e9240bb85d18cc91bdfa996d2bb2947a1dc43b7e198",
+      "width": 320,
+      "height": 320,
+      "bytes": 22058,
+      "source": "heroes/fullbody/hero-kael-idle.webp"
+    },
+    {
+      "path": "game/thumbs/hero-kael-thumbnail.webp",
+      "sha256": "f97f42c4648fce2b335d7408cdac16dc7a2ebfb560a37593089afdb230789dcb",
+      "width": 112,
+      "height": 112,
+      "bytes": 5130,
+      "source": "heroes/thumbnails/hero-kael-thumbnail.webp"
+    },
+    {
+      "path": "game/avatars/profile-mira.webp",
+      "sha256": "3e6cddf4bfd9c218eda574e51c5d39324144314a199678250ef8b1fe2d5748f9",
+      "width": 128,
+      "height": 128,
+      "bytes": 6246,
+      "source": "avatars/profile/profile-mira.webp"
+    },
+    {
+      "path": "game/heroes/hero-mira-idle.webp",
+      "sha256": "2ab519bf2c1d1bd5da70e97c03b3640d57834abdcf33be38df712bca071fc479",
+      "width": 320,
+      "height": 320,
+      "bytes": 26834,
+      "source": "heroes/fullbody/hero-mira-idle.webp"
+    },
+    {
+      "path": "game/thumbs/hero-mira-thumbnail.webp",
+      "sha256": "24aefdc59e14df4bdfa90388629107165dee04ae374a640b1bb46517b39dd129",
+      "width": 112,
+      "height": 112,
+      "bytes": 6142,
+      "source": "heroes/thumbnails/hero-mira-thumbnail.webp"
+    },
+    {
+      "path": "game/avatars/profile-galdor.webp",
+      "sha256": "f2c23f1a3cc576e3efe9d9cbf5709aba5e8be6178e1d9d4cfd2b06dc407e44f7",
+      "width": 128,
+      "height": 128,
+      "bytes": 5596,
+      "source": "avatars/profile/profile-galdor.webp"
+    },
+    {
+      "path": "game/heroes/hero-galdor-idle.webp",
+      "sha256": "cd028c18aa1f06a1f5748f8b08bd8ecda79ae9440b2e675161a851ce197d809d",
+      "width": 320,
+      "height": 320,
+      "bytes": 25966,
+      "source": "heroes/fullbody/hero-galdor-idle.webp"
+    },
+    {
+      "path": "game/thumbs/hero-galdor-thumbnail.webp",
+      "sha256": "ae76189ea07981b34066a3b2850ffb91298f1862063df1725fec960fcdeff5d7",
+      "width": 112,
+      "height": 112,
+      "bytes": 5574,
+      "source": "heroes/thumbnails/hero-galdor-thumbnail.webp"
+    },
+    {
+      "path": "game/avatars/profile-aster.webp",
+      "sha256": "11cfe016c4eb3994d697b907ff36e7a1876051de9f52115f90544389612d5532",
+      "width": 128,
+      "height": 128,
+      "bytes": 5872,
+      "source": "avatars/profile/profile-aster.webp"
+    },
+    {
+      "path": "game/heroes/hero-aster-idle.webp",
+      "sha256": "2bf14ab13e104fc775e604980dc1a44fa644cc69a0ccc196ba86274ef0cfbc21",
+      "width": 320,
+      "height": 320,
+      "bytes": 26618,
+      "source": "heroes/fullbody/hero-aster-idle.webp"
+    },
+    {
+      "path": "game/thumbs/hero-aster-thumbnail.webp",
+      "sha256": "f8df75368b37a8c1727795f1cc7c9ae97c54fd9960d23009dd2c4f8d07ba203b",
+      "width": 112,
+      "height": 112,
+      "bytes": 5940,
+      "source": "heroes/thumbnails/hero-aster-thumbnail.webp"
+    },
+    {
+      "path": "game/avatars/profile-ryn.webp",
+      "sha256": "40a034bcedee0c3e73e14fb589883b5ed2acab90f972c5f5a7a58c81febb81c9",
+      "width": 128,
+      "height": 128,
+      "bytes": 5776,
+      "source": "avatars/profile/profile-ryn.webp"
+    },
+    {
+      "path": "game/heroes/hero-ryn-idle.webp",
+      "sha256": "cfcbaff5f1ae1c25155eed150cb950a1240104678d44e050695e186415f48dc0",
+      "width": 320,
+      "height": 320,
+      "bytes": 29970,
+      "source": "heroes/fullbody/hero-ryn-idle.webp"
+    },
+    {
+      "path": "game/thumbs/hero-ryn-thumbnail.webp",
+      "sha256": "ceab04ed290656e8bed2863cc258f9abee7b8a6a306f4a3c253f482874d55baf",
+      "width": 112,
+      "height": 112,
+      "bytes": 6732,
+      "source": "heroes/thumbnails/hero-ryn-thumbnail.webp"
+    },
+    {
+      "path": "game/backgrounds/challenge-arena-card.webp",
+      "sha256": "b5df70d2d549f19ed89c5b19a76d1e680fda3d1cb4992cf58bf943c95494e1c9",
+      "width": 355,
+      "height": 151,
+      "bytes": 10996,
+      "source": "KaliKita_Assets_CP05_AS05_Core_v0.5.0/world/backgrounds/challenge-arena-card.webp"
+    },
+    {
+      "path": "game/backgrounds/collection-room-card.webp",
+      "sha256": "72eada0075d4b5b2ecb3ce2879f8465347332b3724584d78d5530373bcf3c04b",
+      "width": 354,
+      "height": 151,
+      "bytes": 10950,
+      "source": "KaliKita_Assets_CP05_AS05_Core_v0.5.0/world/backgrounds/collection-room-card.webp"
+    },
+    {
+      "path": "game/backgrounds/reward-chamber-card.webp",
+      "sha256": "48f17c08bae7a110c0b3cadbc164bf9651bc4f9020e9e782dc0cd4ab6d3f4d00",
+      "width": 354,
+      "height": 151,
+      "bytes": 9810,
+      "source": "KaliKita_Assets_CP05_AS05_Core_v0.5.0/world/backgrounds/reward-chamber-card.webp"
+    },
+    {
+      "path": "game/backgrounds/village-plaza-card.webp",
+      "sha256": "ae9fbee9ce86edefe4ab6f5bae4e30543e4026c0cf8342728f7fe744f5ace70e",
+      "width": 354,
+      "height": 151,
+      "bytes": 14004,
+      "source": "KaliKita_Assets_CP05_AS05_Core_v0.5.0/world/backgrounds/village-plaza-card.webp"
+    },
+    {
+      "path": "game/maps/numeria-world-map.webp",
+      "sha256": "33abd78cde0d202ea51b90d701ed113d3787036deb6d930c0ef65572e63d366c",
+      "width": 900,
+      "height": 506,
+      "bytes": 103806,
+      "source": "KaliKita_Assets_CP05_AS05_Core_v0.5.0/world/maps/numeria-world-map.webp"
+    },
+    {
+      "path": "game/regions/addition-forest.webp",
+      "sha256": "c608f4269a6a5c010ab344ac04f13121c2806e0f99e46d105eec9a645b334058",
+      "width": 311,
+      "height": 84,
+      "bytes": 6916,
+      "source": "KaliKita_Assets_CP05_AS05_Core_v0.5.0/world/regions/addition-forest.webp"
+    },
+    {
+      "path": "game/regions/counting-meadow.webp",
+      "sha256": "2c85f3c5d2ad61e9724e44167ffd42c4cd65e3e39f171086fd740ffbe3e1bd73",
+      "width": 311,
+      "height": 92,
+      "bytes": 6774,
+      "source": "KaliKita_Assets_CP05_AS05_Core_v0.5.0/world/regions/counting-meadow.webp"
+    },
+    {
+      "path": "game/regions/crystal-academy.webp",
+      "sha256": "be487427bfa9bb4d4d41959051e6f1bcf7915b4f585ee73be15c029fc17f0ddd",
+      "width": 311,
+      "height": 84,
+      "bytes": 7768,
+      "source": "KaliKita_Assets_CP05_AS05_Core_v0.5.0/world/regions/crystal-academy.webp"
+    },
+    {
+      "path": "game/regions/division-kingdom.webp",
+      "sha256": "fe4cbc0b21616f95c9fcdc5f8f449e050a61a517b2dddbe9695741f912a1e965",
+      "width": 311,
+      "height": 82,
+      "bytes": 7006,
+      "source": "KaliKita_Assets_CP05_AS05_Core_v0.5.0/world/regions/division-kingdom.webp"
+    },
+    {
+      "path": "game/regions/fraction-lake.webp",
+      "sha256": "d2d2817f9380fb3a638baf4c607994c9fb3f18de253df29118dad463dbab1659",
+      "width": 311,
+      "height": 84,
+      "bytes": 8180,
+      "source": "KaliKita_Assets_CP05_AS05_Core_v0.5.0/world/regions/fraction-lake.webp"
+    },
+    {
+      "path": "game/regions/measurement-harbor.webp",
+      "sha256": "7e5febb81d12786706911b4e67712853ff13a7b49c60e505f3c7158c11cb502b",
+      "width": 311,
+      "height": 84,
+      "bytes": 6092,
+      "source": "KaliKita_Assets_CP05_AS05_Core_v0.5.0/world/regions/measurement-harbor.webp"
+    },
+    {
+      "path": "game/regions/multiplication-mountain.webp",
+      "sha256": "b2cd9fd562ac11ad7ba07e9b0f3dcfe804e1c086d5b87ffce906b84b9094f50e",
+      "width": 311,
+      "height": 82,
+      "bytes": 6080,
+      "source": "KaliKita_Assets_CP05_AS05_Core_v0.5.0/world/regions/multiplication-mountain.webp"
+    },
+    {
+      "path": "game/regions/number-village.webp",
+      "sha256": "047c907b565c1fd027bcc7639301fa29af7f6e3845de0ce28130413bd903d47c",
+      "width": 311,
+      "height": 92,
+      "bytes": 7862,
+      "source": "KaliKita_Assets_CP05_AS05_Core_v0.5.0/world/regions/number-village.webp"
+    },
+    {
+      "path": "game/regions/shape-island.webp",
+      "sha256": "8b24fe9b48c483e05a0638f54472616376aea7ccad6dd49d4ba1bef600cd6c32",
+      "width": 311,
+      "height": 84,
+      "bytes": 7008,
+      "source": "KaliKita_Assets_CP05_AS05_Core_v0.5.0/world/regions/shape-island.webp"
+    },
+    {
+      "path": "game/regions/subtraction-cave.webp",
+      "sha256": "4ea76aa697cd0bc5769191855c0b5d70ada5fd0cd44206836dbbfbb3833f3dec",
+      "width": 311,
+      "height": 84,
+      "bytes": 5934,
+      "source": "KaliKita_Assets_CP05_AS05_Core_v0.5.0/world/regions/subtraction-cave.webp"
+    }
+  ]
+}

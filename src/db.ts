@@ -1,12 +1,13 @@
+import {profileAvatarIds,validHero} from './gameEngine';
 import Dexie, { type Table } from 'dexie';
 import type { Session, AnswerEvent } from './learningEngine';
 import type { DailyStateRow, DailySessionRow, DailyEventRow } from './dailyStore';
 import { gradeConfig, type Grade } from './grades';
 export type ProfileId = string;
-export const avatars = ['kiko','dino','bunny','astro'] as const;
-export type Avatar = typeof avatars[number];
+export type Avatar = 'kiko'|'dino'|'bunny'|'astro'|`profile-${string}`;
+export const avatars:Avatar[] = ['kiko','dino','bunny','astro',...profileAvatarIds.map(id=>id as Avatar)];
 export interface ProfilePreferences { name: string; avatar: Avatar; soundEnabled: boolean; }
-export interface TrialProfile extends ProfilePreferences { id: ProfileId; grade: Grade; visits: number; gradeHistory: {grade: Grade; since: string|null}[]; }
+export interface TrialProfile extends ProfilePreferences { id: ProfileId; grade: Grade; visits: number; heroId?: string; gradeHistory: {grade: Grade; since: string|null}[]; }
 function defaultPreferences(grade: Grade): ProfilePreferences { return {name:grade===1?'Penjelajah Cilik':grade===4?'Petualang Matematika':`Pelajar Kelas ${grade}`,avatar:grade<=3?'kiko':'dino',soundEnabled:true}; }
 export function validatePreferences(input: ProfilePreferences): ProfilePreferences {
  const name=input.name.trim().normalize('NFC');
@@ -67,3 +68,5 @@ export async function createProfile(grade:Grade,input:ProfilePreferences,databas
  const profile:TrialProfile={id:crypto.randomUUID(),grade,visits:0,...valid,gradeHistory:[{grade,since:new Date().toISOString()}]};
  await database.profiles.add(profile);return profile;
 }
+
+export async function selectHero(id:ProfileId,heroId:string,database=db){if(!validHero(heroId))throw Error('Hero tidak tersedia.');return database.transaction('rw',database.profiles,async()=>{const p=await database.profiles.get(id);if(!p)throw Error('Profil tidak ditemukan.');await database.profiles.update(id,{heroId});return heroId;});}
