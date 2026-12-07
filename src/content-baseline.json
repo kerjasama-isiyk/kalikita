@@ -1,0 +1,18 @@
+{
+  "version": "1.1.1",
+  "archiveSha256": "62ca96a7f53604bd10b6f4246d6a545d1752e22f7b3519ae4ae73670edf61081",
+  "grade1": {
+    "practiceRecords": 522,
+    "diagnosticRecords": 50
+  },
+  "grade4": {
+    "practiceRecords": 839,
+    "diagnosticRecords": 80
+  },
+  "competencies": 25,
+  "templates": 19,
+  "facts": 78,
+  "totalRecords": 1491,
+  "status": "conditional-pass",
+  "integration": "metadata-only"
+}

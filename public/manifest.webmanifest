@@ -1,0 +1,11 @@
+{
+  "id": "/kalikita/", "name": "KaliKita", "short_name": "KaliKita", "lang": "id",
+  "description": "Ruang belajar matematika keluarga",
+  "start_url": "/kalikita/", "scope": "/kalikita/", "display": "standalone",
+  "background_color": "#F7F5FF", "theme_color": "#5543A9",
+  "icons": [
+    {"src":"icons/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+    {"src":"icons/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"},
+    {"src":"icons/maskable-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}
+  ]
+}

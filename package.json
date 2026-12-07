@@ -1,0 +1,35 @@
+{
+  "name": "kalikita",
+  "version": "0.1.1-alpha",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "build": "npm run typecheck && vite build && node scripts/build-sw.mjs",
+    "preview": "vite preview",
+    "test:e2e": "playwright test",
+    "check": "npm run test && npm run build",
+    "content:verify": "python3 scripts/verify_content.py"
+  },
+  "dependencies": {
+    "dexie": "^4.0.11",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.55.0",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^4.6.0",
+    "fake-indexeddb": "^6.1.0",
+    "typescript": "~5.9.3",
+    "vite": "^7.0.0",
+    "vitest": "5.1.2"
+  }
+}
