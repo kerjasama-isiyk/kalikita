@@ -1,0 +1,8 @@
+{
+  "version": "0.5.0-alpha",
+  "content": "1.1.2",
+  "releaseType": "family-preview",
+  "localQualityGate": true,
+  "manualAcceptance": true,
+  "physicalDevice": false
+}

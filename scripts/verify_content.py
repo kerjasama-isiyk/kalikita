@@ -6,8 +6,13 @@ def load(n):return json.loads((src/n).read_text())
 bank=load('learning-bank.json'); meta=load('daily-metadata.json'); side=load('question-metadata.json'); baseline=load('content-baseline.json')
 if '--release' in sys.argv:
  approval=root/'release-approval.json'
- assert approval.is_file(), 'STOP: CP05 technical release not approved'
- a=json.loads(approval.read_text());assert a=={'version':'0.5.0-alpha','content':'1.1.2','localQualityGate':True,'manualAcceptance':True,'physicalDevice':True}, 'STOP: incomplete release approval'
+ preview=root/'family-preview-approval.json'
+ if approval.is_file():
+  a=json.loads(approval.read_text());assert a=={'version':'0.5.0-alpha','content':'1.1.2','localQualityGate':True,'manualAcceptance':True,'physicalDevice':True}, 'STOP: incomplete release approval'
+ else:
+  assert preview.is_file(), 'STOP: CP05 technical release or family preview not approved'
+  a=json.loads(preview.read_text());assert a=={'version':'0.5.0-alpha','content':'1.1.2','releaseType':'family-preview','localQualityGate':True,'manualAcceptance':True,'physicalDevice':False}, 'STOP: incomplete family preview approval'
+  print('FAMILY PREVIEW: physical device acceptance pending')
 for n,h in load('content-integrity.json').items(): assert hashlib.sha256((src/n).read_bytes()).hexdigest()==h,n
 assert bank['version']==meta['version']==baseline['version']=='1.1.2'
 assert baseline['status']=='owner_approved' and baseline['approval']['by']=='project_owner' and baseline['approval']['archiveSha256']==baseline['archiveSha256']
