@@ -12,6 +12,8 @@ actual=sorted(p.relative_to(dist).as_posix() for p in dist.rglob('*') if p.is_fi
 assert sorted(paths)==actual and len(set(paths))==len(paths), 'Precache list mismatch'
 for name in ['index.html','manifest.webmanifest','brand/logo.svg','brand/kiko.svg','icons/icon-192.png','icons/icon-512.png','icons/maskable-512.png','icons/apple-touch-icon.png']:
  assert name in actual, 'Missing '+name
+for pose in ['welcome', 'smile', 'reading', 'thinking', 'hint', 'encourage', 'celebrate', 'rest', 'excited']:
+ assert 'mascot/mascot-kiko-'+pose+'.webp' in actual, 'Missing Kiko pose: '+pose
 m=json.loads((dist/'manifest.webmanifest').read_text());assert m['scope']=='/kalikita/' and m['start_url']=='/kalikita/', 'Manifest scope mismatch'
 for icon in m['icons']:
  src=icon['src']; path=src.removeprefix('/kalikita/').removeprefix('./');assert path in actual, 'Missing manifest icon: '+src
@@ -23,5 +25,5 @@ h=hashlib.sha256((root/'scripts/sw-template.js').read_bytes());size=0
 for f in actual:
  b=(dist/f).read_bytes();size+=len(b);h.update(json.dumps([f,len(b)],ensure_ascii=False,separators=(',',':')).encode());h.update(b)
 assert h.hexdigest()==revision,'Build revision mismatch'
-assert size<=750*1024, f'CP02 cache budget exceeded: {size} bytes'
+assert size<=2048*1024, f'CP03.1–3.5 cache budget exceeded: {size} bytes'
 print(f'PASS: dist integrity, {len(actual)} cached files, {size/1024:.2f} KiB, revision {revision[:12]}')

@@ -1,23 +1,25 @@
-"""Verify exact baseline archive without extracting or executing it."""
+"""Verify pinned runtime projection. Optional original candidate archive checksum; no raw archive needed in public repo."""
+import hashlib,json,sys,zipfile
 from pathlib import Path
-import hashlib, json, zipfile, sys
-root = Path(__file__).resolve().parents[1]
-archive = Path(sys.argv[1]).expanduser() if len(sys.argv)>1 else root/'content-local/master-v1.1.1.zip'
-expected = json.loads((root/'src/content-baseline.json').read_text())
-actual = hashlib.sha256(archive.read_bytes()).hexdigest()
-if actual != expected['archiveSha256']: raise SystemExit('FAIL: SHA-256 mismatch')
-with zipfile.ZipFile(archive) as z:
-    if z.testzip() is not None: raise SystemExit('FAIL: ZIP CRC')
-    prefix='kalikita-learning-content/data/'
-    def read(p): return json.loads(z.read(prefix+p))
-    checks = {'grade_1/questions.json':522,'grade_1/diagnostics.json':50,'grade_4/questions.json':839,'grade_4/diagnostics.json':80,'competencies.json':25,'question_templates.json':19,'multiplication_facts.json':78}
-    records=[]
-    for path,count in checks.items():
-        data=read(path)
-        if len(data)!=count: raise SystemExit(f'FAIL: {path} count {len(data)} != {count}')
-        if path.endswith(('questions.json','diagnostics.json')): records.extend(data)
-        print(f'PASS {path}: {count}')
-    if len({q['id'] for q in records})!=len(records): raise SystemExit('FAIL duplicate ID')
-    if read('learning_policy.json')['version'] != expected['version']: raise SystemExit('FAIL policy version')
-print('PASS baseline v1.1.1; SHA-256:',actual)
-print('Integrity only; semantic and pedagogical acceptance pending.')
+root=Path(__file__).resolve().parents[1]; src=root/'src'
+def load(n):return json.loads((src/n).read_text())
+bank=load('learning-bank.json'); meta=load('daily-metadata.json'); side=load('question-metadata.json'); baseline=load('content-baseline.json')
+if '--release' in sys.argv: raise SystemExit('STOP: Master v1.1.2 candidate not production-approved. Human/runtime approval required.')
+for n,h in load('content-integrity.json').items(): assert hashlib.sha256((src/n).read_bytes()).hexdigest()==h,n
+assert bank['version']==meta['version']==baseline['version']=='1.1.2'
+assert bank['policy']['version']==meta['policyVersion']=='1.1.2'
+assert bank['sourceSha256']==baseline['archiveSha256']
+q=bank['questions']; ids={x['id'] for x in q}; assert len(ids)==len(q)==1361
+assert sum(x['mode']=='practice' for x in q)==1231 and sum(x['mode']=='diagnostic' for x in q)==130
+assert ids=={x['question_id'] for x in side}==set(meta['recallByQuestion'])
+assert len(meta['competencies'])==25 and len(meta['facts'])==78
+for x in q:
+ assert x['difficulty'] in (1,2,3) and x['accepted_answers'] and len(x['hints'])==3 and x['explanation'],x['id']
+ if x['options'] is not None:
+  values=[(type(o['value']).__name__,o['value']) for o in x['options']]; keys={(type(a).__name__,a) for a in x['accepted_answers']}
+  assert len(values)==len(set(values)) and sum(v in keys for v in values)==1,x['id']
+if len(sys.argv)>1:
+ archive=Path(sys.argv[1]).expanduser();assert hashlib.sha256(archive.read_bytes()).hexdigest()==baseline['archiveSha256']
+ with zipfile.ZipFile(archive) as z:assert z.testzip() is None
+ print('PASS original candidate archive')
+print('PASS pinned v1.1.2 candidate: 1361 static, 25 competencies, 78 facts; human approval PENDING')

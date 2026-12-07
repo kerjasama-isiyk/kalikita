@@ -1,3 +1,14 @@
+## CP03 FINAL R2 — Kiko mascot refresh (local candidate)
+
+- Nine optimized WebP poses, context-based finite motion, static Kiko avatar.
+- Offline cache verification and browser coverage; no learning logic or database changes.
+- Three unused poses reserved for later design work; production content approval remains pending.
+
+# Changelog
+
+## v0.3.0-alpha — local candidate
+- CP03.6–3.10, content 1.1.2 adapter and feedback QA. Additive database v4; deployment guard.
+
 # Changelog
 
 ## 0.2.0-alpha — CP02.7–CP02.8 (release candidate pending quality gate)
@@ -56,3 +67,10 @@
 - GitHub Pages workflow, unit and Chromium browser test definitions.
 - Exact v1.1.1 content integrity check; master kept local only.
 - Build, dependency resolution, browser tests and real-device tests pending on Mac.
+
+## v0.3.0-alpha.1 — CP03.1–3.5
+- Mobile UI polish, compact family/child views, preserve keyboard focus while suppressing pointer-navigation heading rings.
+- Project pinned master v1.1.1: 1,231 practice, 130 diagnostics, 152 precomputed variants from 19 templates; omit reserved duplicates.
+- Add Dexie v3 sessions and atomic first-answer events with revision guards, resume, grade/profile/purpose isolation.
+- Activate visual question renderer, core and opt-in diagnostics, adaptive free practice and real session summaries.
+- Add regression tests; offline precache budget 2 MiB. No dependency changes.

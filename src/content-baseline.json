@@ -1,6 +1,6 @@
 {
-  "version": "1.1.1",
-  "archiveSha256": "62ca96a7f53604bd10b6f4246d6a545d1752e22f7b3519ae4ae73670edf61081",
+  "version": "1.1.2",
+  "archiveSha256": "0e334aca7396f81c98fb542bb6c815edf19a862cd63782168b300c0bc13551e1",
   "grade1": {
     "practiceRecords": 522,
     "diagnosticRecords": 50
@@ -13,6 +13,6 @@
   "templates": 19,
   "facts": 78,
   "totalRecords": 1491,
-  "status": "conditional-pass",
-  "integration": "metadata-only"
+  "status": "candidate_pending_human_and_runtime",
+  "integration": "CP03-final-local-candidate"
 }

@@ -1,0 +1,14 @@
+import {validRecall,type Catalog} from './dailyEngine';
+/** Fail closed on invalid content. This is a compatibility validator, not pedagogical approval. */
+export function validateDailyCatalog(cat:Catalog){
+ const errors:string[]=[];const add=(condition:boolean,message:string)=>{if(!condition)errors.push(message);};
+ const qids=new Map(cat.questions.map(q=>[q.id,q])),cs=new Map(cat.competencies.map(c=>[c.id,c])),facts=new Map(cat.facts.map(f=>[f.fact_id,f]));
+ add(qids.size===cat.questions.length,'ID soal duplikat');add(cs.size===cat.competencies.length,'ID kompetensi duplikat');add(facts.size===cat.facts.length,'ID fakta duplikat');
+ const owners=new Map<string,string>();
+ for(const [grade,rule] of Object.entries(cat.gradeRules)){add(Number.isInteger(rule.cap)&&rule.cap>=2&&Number.isInteger(rule.minutes)&&rule.minutes>0&&Number.isInteger(rule.newFactCap)&&rule.newFactCap>=0,'Aturan sesi tidak valid: '+grade);}
+ for(const f of cat.facts){add(f.a>0&&f.b>=f.a&&f.answer===f.a*f.b&&f.fact_id===`FACT-${String(f.a).padStart(2,'0')}-${String(f.b).padStart(2,'0')}`,'Identitas fakta tidak valid: '+f.fact_id);}
+ for(const q of cat.questions){const c=cs.get(q.competency_id);add(!!c&&c.grade===q.grade,'Referensi soal rusak: '+q.id);if(q.recall_fact_id){add(facts.has(q.recall_fact_id)&&validRecall(q,q.recall_fact_id)&&q.accepted_answers.length===1&&q.accepted_answers[0]===facts.get(q.recall_fact_id)?.answer,'Recall tidak valid: '+q.id);}}
+ for(const c of cat.competencies){add(!!cat.gradeRules[String(c.grade)],'Aturan kelas belum tersedia: '+c.id);const valid=c.evaluation_question_ids.filter(id=>{const q=qids.get(id);return q&&q.mode==='practice'&&q.competency_id===c.id&&q.grade===c.grade&&(!c.required_for_path||!q.optional);});add(valid.length===c.evaluation_question_ids.length&&new Set(valid).size===valid.length&&valid.length>=10,'Pool evaluasi tidak valid atau kurang dari 10: '+c.id);for(const type of c.required_evidence_types)add((c.evidence_question_ids[type]??[]).some(id=>valid.includes(id)),'Tipe bukti kosong: '+c.id+' '+type);add(c.target_fact_threshold===Math.ceil(.8*c.target_fact_ids.length),'Ambang fakta berbeda: '+c.id);for(const id of c.target_fact_ids){add(facts.has(id)&&!owners.has(id),'Target fakta rusak atau ganda: '+id);owners.set(id,c.id);add(cat.questions.some(q=>validRecall(q,id,c.grade)),'Tidak ada recall untuk: '+id);}for(const id of c.prerequisite_ids)add(cs.get(id)?.grade===c.grade,'Prasyarat tidak valid: '+c.id+' '+id);}
+ const visited=new Set<string>(),visiting=new Set<string>();function visit(id:string){if(visiting.has(id)){errors.push('Siklus prasyarat: '+id);return;}if(visited.has(id))return;visiting.add(id);for(const pre of cs.get(id)?.prerequisite_ids??[])visit(pre);visiting.delete(id);visited.add(id);}for(const id of cs.keys())visit(id);
+ return {ok:errors.length===0,errors,counts:{questions:qids.size,competencies:cs.size,facts:facts.size}};
+}

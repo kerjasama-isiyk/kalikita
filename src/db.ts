@@ -1,4 +1,6 @@
 import Dexie, { type Table } from 'dexie';
+import type { Session, AnswerEvent } from './learningEngine';
+import type { DailyStateRow, DailySessionRow, DailyEventRow } from './dailyStore';
 import { gradeConfig, type Grade } from './grades';
 export type ProfileId = string;
 export const avatars = ['kiko','dino','bunny','astro'] as const;
@@ -14,20 +16,32 @@ export function validatePreferences(input: ProfilePreferences): ProfilePreferenc
 }
 export class KaliKitaDB extends Dexie {
  profiles!: Table<TrialProfile, ProfileId>;
+ sessions!: Table<Session,string>;
+ answerEvents!: Table<AnswerEvent,string>;
+ dailyStates!: Table<DailyStateRow,[string,number]>;
+ dailySessions!: Table<DailySessionRow,string>;
+ dailyEvents!: Table<DailyEventRow,string>;
  constructor(name = 'kalikita-local') {
   super(name);
   this.version(1).stores({profiles:'id'});
   this.version(2).stores({profiles:'id'}).upgrade(tx=>tx.table('profiles').toCollection().modify((p: TrialProfile)=>{
    Object.assign(p,defaultPreferences(p.grade),{gradeHistory:[{grade:p.grade,since:null}]});
   }));
+  this.version(3).stores({profiles:'id',sessions:'id,profileId,[profileId+grade+mode],status',answerEvents:'id,profileId,sessionId,[profileId+grade]'});
+  this.version(4).stores({profiles:'id',sessions:'id,profileId,[profileId+grade+mode],status',answerEvents:'id,profileId,sessionId,[profileId+grade]',dailyStates:'[profileId+grade],profileId',dailySessions:'id,profileId,[profileId+grade]',dailyEvents:'id,profileId,[profileId+grade],sessionId'});
  }
 }
 export const db=new KaliKitaDB();
 // Opening a database must never create a child profile.
 export async function listProfiles(database=db){return database.profiles.toArray();}
 export async function deleteProfile(id:ProfileId,database=db){
- await database.transaction('rw',database.profiles,async()=>{
+ await database.transaction('rw',[database.profiles,database.sessions,database.answerEvents,database.dailyStates,database.dailySessions,database.dailyEvents],async()=>{
   const profile=await database.profiles.get(id);if(!profile)throw new Error('Profil tidak ditemukan.');
+  await database.answerEvents.where('profileId').equals(id).delete();
+  await database.sessions.where('profileId').equals(id).delete();
+  await database.dailyEvents.where('profileId').equals(id).delete();
+  await database.dailySessions.where('profileId').equals(id).delete();
+  await database.dailyStates.where('profileId').equals(id).delete();
   await database.profiles.delete(id);
  });
 }
