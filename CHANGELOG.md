@@ -1,3 +1,10 @@
+# CP05.12 — v0.5.1-alpha (release candidate)
+
+- FB-07: preparation stage precedes daily journey; dashboard, competency map and Numeria use the same diagnostic-aware state.
+- Show actual mapped competencies and saved answers, not a fixed question count. Resume paused diagnostic; keep free practice separate.
+- Preserve CP05.11A/B features and R1 single-panel fix. No change to XP, mastery rules, assets, database or pinned content.
+- Local quality gate, device acceptance and release authorization pending.
+
 # CP04 — v0.4.0-alpha
 
 - Child-first SD UI, compact dashboard and parent details.
@@ -87,3 +94,19 @@
 - Existing CP04 guided learning and CP03 mastery/Leitner data unchanged; DB schema remains v4. Profile hero is an optional field.
 - Full offline build budget 3 MiB (previously 2 MiB). Source asset packs not bundled. Future region content, equipment, monster sprites and combat are not implemented.
 - Release approval requires local quality gate, manual acceptance and physical-device check before Pages deployment.
+
+## 0.5.1-alpha.1 — CP05.11A
+- One avatar/Hero selection, 12 fantasy choices, legacy portraits readable. Avatar wins if an existing fantasy portrait and Hero conflict; a legacy portrait with a valid Hero adopts that Hero on read/visit. No new learning tables.
+- Character-first dashboard and collection, local AS06 icons and AS09 medal art. Existing reward math unchanged.
+- Release approval must match current version. Prior preview approval is not valid for this build.
+
+## 0.5.1-alpha.2 — CP05.11B
+- FB-04: active competency and regional markers; progress readiness based on existing evidence criteria, not new mastery policy.
+- FB-05: large wrapping object buttons with temporary counting marks; preserve group structure and answer-sensitive visual gating.
+- FB-06: local Hero/monster feedback and derived XP for committed correct answers; max 10 XP per question/grade/local date, assisted 5 XP, no penalty. Historical compatible answers included. Existing daily and competency rewards preserved.
+- No database schema, content, dependency or deployment approval changes.
+
+## v0.5.1-alpha.3 — CP05.11B-R1
+
+- Fix duplicate React sibling keys in both real learning arenas. Keep a single battle panel mounted and refresh its reward receipt.
+- Add regression assertions across answers, question transitions and offline resume. No database or XP rules changed.

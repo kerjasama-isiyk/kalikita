@@ -1,5 +1,5 @@
 {
-  "version": "0.5.0",
+  "version": "0.5.1-alpha.2",
   "heroes": [
     {
       "id": "hero-arden",
@@ -596,6 +596,102 @@
       "height": 84,
       "bytes": 5934,
       "source": "KaliKita_Assets_CP05_AS05_Core_v0.5.0/world/regions/subtraction-cave.webp"
+    },
+    {
+      "path": "game/icons/icon-adventure.webp",
+      "sha256": "b022b0ce5ea9ebf59057c09e253a7ce28b763d0c316725b574da9136331587a2",
+      "width": 128,
+      "height": 128,
+      "bytes": 3512,
+      "source": "AS06/icons/navigation/icon-adventure.webp"
+    },
+    {
+      "path": "game/icons/icon-practice.webp",
+      "sha256": "47b32a52b5ecaefd30096645969bf96829a5dd8905534eafb2eb3c41c6c62f00",
+      "width": 128,
+      "height": 128,
+      "bytes": 3030,
+      "source": "AS06/icons/navigation/icon-practice.webp"
+    },
+    {
+      "path": "game/icons/icon-home.webp",
+      "sha256": "57eac1de17799d72fa3e59e97dd5765eff1aa9e183d6177c531abb87f2d5d8ab",
+      "width": 128,
+      "height": 128,
+      "bytes": 3458,
+      "source": "AS06/icons/navigation/icon-home.webp"
+    },
+    {
+      "path": "game/icons/icon-collection.webp",
+      "sha256": "aacf357e06c825275abfd67c716cf427fe5cf8f98b6855909a51611ff07c1254",
+      "width": 128,
+      "height": 128,
+      "bytes": 3538,
+      "source": "AS06/icons/navigation/icon-collection.webp"
+    },
+    {
+      "path": "game/icons/icon-gold-coin.webp",
+      "sha256": "21fe2c77a6bd9116984571c40bccba2176b77211e6d1051cccf6e8bfb9f43c73",
+      "width": 128,
+      "height": 128,
+      "bytes": 3860,
+      "source": "AS06/icons/resources/icon-gold-coin.webp"
+    },
+    {
+      "path": "game/medals/achievement-first-adventure.webp",
+      "sha256": "8b1e2fabb26261aa79ff2d2e21ae0910af511bd4fdc5e0a2df4da8bb77728d7d",
+      "width": 256,
+      "height": 256,
+      "bytes": 9394,
+      "source": "AS09/rewards/achievements/achievement-first-adventure.webp"
+    },
+    {
+      "path": "game/medals/achievement-brave-learner.webp",
+      "sha256": "65a10fb4bba871c84779340910d91dfa80570a82e344a5bcec95e92399296af3",
+      "width": 256,
+      "height": 256,
+      "bytes": 10660,
+      "source": "AS09/rewards/achievements/achievement-brave-learner.webp"
+    },
+    {
+      "path": "game/medals/achievement-learning-milestone.webp",
+      "sha256": "174c135ed47ff77b4e75afeb8d5376aa67b88281bd9a230742453ad6d92b3098",
+      "width": 256,
+      "height": 256,
+      "bytes": 10574,
+      "source": "AS09/rewards/achievements/achievement-learning-milestone.webp"
+    },
+    {
+      "path": "game/medals/achievement-adventure-complete.webp",
+      "sha256": "4b16268924a48fe090d12cb6888bed925267c67743f639817eec81ed239405b6",
+      "width": 256,
+      "height": 256,
+      "bytes": 8900,
+      "source": "AS09/rewards/achievements/achievement-adventure-complete.webp"
+    },
+    {
+      "path": "game/medals/achievement-math-guardian.webp",
+      "sha256": "2dccb7a47f2e3ab52f1e8967830dea35ce07414f07fac7d0871606e37c19a5e4",
+      "width": 256,
+      "height": 256,
+      "bytes": 11110,
+      "source": "AS09/rewards/achievements/achievement-math-guardian.webp"
+    },
+    {
+      "path": "game/monsters/monster-slime.webp",
+      "sha256": "ea17fa376ae1425a1ec588b9e6cd12aa663317d81d231b174ceeafad979b2e0b",
+      "width": 192,
+      "height": 192,
+      "bytes": 13938,
+      "source": "AS07/monsters/regular/monster-slime-thumbnail.webp"
+    },
+    {
+      "path": "game/icons/icon-experience-star.webp",
+      "sha256": "763698fc7a54dbafa20232c840dc768183104000c57bd61c6cdbb17fb47fc5f8",
+      "width": 128,
+      "height": 128,
+      "bytes": 2718,
+      "source": "AS06/icons/resources/icon-experience-star.webp"
     }
   ]
 }

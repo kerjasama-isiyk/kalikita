@@ -1,6 +1,7 @@
+import {useState} from 'react';
 import type {Visual} from './learningEngine';
 const symbols:Record<string,string>={apel:'🍎',jeruk:'🍊',buku:'📘',kue:'🧁',bintang:'★',kelereng:'●',balok:'■',pensil:'✏️',stiker:'✿',bola:'⚽',permen:'🍬',telur:'🥚',kursi:'🪑',titik:'●'};
-function Objects({name,count}:{name:string;count:number}){return count===0?<div className="visual-empty" aria-label="Tidak ada benda">Kosong</div>:<div className="visual-objects">{Array.from({length:count},(_,i)=><span key={i} role="img" aria-label={name} className="visual-object">{symbols[name]??'●'}</span>)}</div>}
+function Objects({name,count}:{name:string;count:number}){const [marked,setMarked]=useState<number[]>([]);return count===0?<div className="visual-empty" aria-label="Tidak ada benda">Kosong</div>:<div className="visual-objects">{Array.from({length:count},(_,i)=><button type="button" key={i} aria-label={name} aria-pressed={marked.includes(i)} className="visual-object" onClick={()=>setMarked(old=>old.includes(i)?old.filter(n=>n!==i):[...old,i])}><span aria-hidden="true">{symbols[name]??'●'}</span></button>)}</div>}
 export default function QuestionVisual({visual:v}:{visual:Visual|null}){if(!v)return null;
  switch(v.type){
  case 'object_count':return <section className="question-visual" aria-label="Gambar benda"><Objects name={v.object} count={v.count}/></section>;

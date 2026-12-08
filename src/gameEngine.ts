@@ -6,6 +6,9 @@ export const anchors=registry.anchors;
 export const heroIds=heroes.map(h=>h.id);
 export const validHero=(id:string)=>heroIds.includes(id);
 export const profileAvatarIds=heroes.map(h=>`profile-${h.slug}`);
+export function heroForAvatar(avatar:string){return heroes.find(h=>`profile-${h.slug}`===avatar);}
+export function characterForProfile(avatar:string,heroId?:string){return heroForAvatar(avatar)??heroes.find(h=>h.id===heroId);}
+
 export function avatarName(id:string){return heroes.find(h=>`profile-${h.slug}`===id)?.name??({kiko:'Kiko',dino:'Dino',bunny:'Kelinci',astro:'Astro'} as Record<string,string>)[id]??'Kiko';}
 export type RewardSession=Pick<DailySessionRow,'id'|'profileId'|'grade'|'status'|'contentVersion'|'policyVersion'>;
 export type RewardEvent=Pick<DailyEventRow,'profileId'|'grade'|'sessionId'|'purpose'|'localDate'|'value'|'contentVersion'|'policyVersion'>;
