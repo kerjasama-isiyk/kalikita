@@ -1,10 +1,11 @@
+import {compatibleDiagnostic} from './contentCompatibility';
 import {activeCompetency,evidence,type Progress,type Catalog} from './dailyEngine';
 import {competenciesForGrade} from './competencyMap';
 import type {Grade} from './grades';
 import type {Session} from './learningEngine';
 export function journeyProgress(p:Progress,cat:Catalog,diagnostic:Session|undefined){
  const all=competenciesForGrade(p.grade as Grade),core=all.filter(c=>c.required_for_path);
- const d=diagnostic?.profileId===p.profileId&&diagnostic.grade===p.grade&&diagnostic.mode==='diagnostic'&&!diagnostic.optional&&diagnostic.contentVersion===cat.version&&diagnostic.policyVersion===cat.policyVersion&&diagnostic.status!=='archived'?diagnostic:undefined;
+ const d=diagnostic?.profileId===p.profileId&&diagnostic.grade===p.grade&&diagnostic.mode==='diagnostic'&&!diagnostic.optional&&compatibleDiagnostic(diagnostic,cat.version,cat.policyVersion)&&diagnostic.status!=='archived'?diagnostic:undefined;
  const mapped=core.filter(c=>d?.results[c.id]!==undefined).length;
  const preparation=d?.status==='completed'?undefined:{state:d?.status==='content_error'?'needs_attention' as const:d?'in_progress' as const:'not_started' as const,mapped,total:core.length,answers:d?.events.length??0};
  // Daily progression is the authoritative path. Diagnostics recommend free practice, not automatic mastery.

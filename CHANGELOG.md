@@ -1,3 +1,18 @@
+# v0.8.0-alpha — CP08
+
+- Activate 2,694 validated generated practice-only variants; quarantine 53 duplicate prompt/visual candidates.
+- Preserve diagnostic/evaluation/Leitner pools, stable IDs and historical XP. Limit new variant XP per template/day.
+- Harden non-finite answer duration and restore of active queues. Export backup payload schema 2; import schema 1 or 2. No DB migration.
+- New domain checks and browser regression; release guard remains closed.
+
+# v0.7.0-alpha — CP07
+
+Encrypted backup, recovery PIN and content v1.1.4; database v5.
+
+# v0.6.0-alpha — CP06
+
+Parent Center, PIN lokal, laporan aktual, pengaturan belajar per profil, petualangan tambahan dan nama Hero personal. Database v5 additive.
+
 # CP05.12 — v0.5.1-alpha (release candidate)
 
 - FB-07: preparation stage precedes daily journey; dashboard, competency map and Numeria use the same diagnostic-aware state.
@@ -110,3 +125,8 @@
 
 - Fix duplicate React sibling keys in both real learning arenas. Keep a single battle panel mounted and refresh its reward receipt.
 - Add regression assertions across answers, question transitions and offline resume. No database or XP rules changed.
+
+## 0.7.0-alpha — CP07 candidate
+- Encrypted backup, atomic non-destructive import, integrity check and local single-use PIN recovery.
+- Master Content 1.1.4 runtime projection, compatible historical evidence and XP, preserved policy 1.1.2.
+- No database schema change. Conflict merge and candidate generated variants deferred.

@@ -1,3 +1,4 @@
+import {rewardVersion} from './contentCompatibility';
 import type {DailySessionRow,DailyEventRow,DailyStateRow} from './dailyStore';
 import registry from './game-assets.json';
 export const heroes=registry.heroes;
@@ -15,7 +16,7 @@ export type RewardEvent=Pick<DailyEventRow,'profileId'|'grade'|'sessionId'|'purp
 export type RewardState=Pick<DailyStateRow,'profileId'|'grade'|'completed'>;
 // Derived rewards, no mutable balance or replay reward. One credit per local completion date, across grades.
 export function gameProgress(profileId:string,sessions:RewardSession[],events:RewardEvent[],states:RewardState[]){
- const valid=(x:{contentVersion:string;policyVersion:string})=>x.contentVersion==='1.1.2'&&x.policyVersion==='1.1.2';
+ const valid=rewardVersion;
  const eligible=new Map(sessions.filter(s=>s.profileId===profileId&&s.status==='completed'&&valid(s)).map(s=>[s.id,s]));
  const dates=new Map<string,string>();
  for(const e of events){const s=eligible.get(e.sessionId);if(!s||s.grade!==e.grade||e.profileId!==profileId||!valid(e)||!/^\d{4}-\d{2}-\d{2}$/.test(e.localDate))continue;

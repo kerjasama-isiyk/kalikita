@@ -21,5 +21,5 @@ it('upgrades a genuine v3 database, retains old events and archives incompatible
  const now=new Date('2026-12-07T05:00:00Z');const s=createSession(p.id,4,'practice','old-session',now);const answered=appendAnswer(s,null,10,now);const event={...answered.events[0],questionId:'G4-C07-006',contentVersion:'1.1.1',policyVersion:'1.1.1'};
  const legacy={...answered,contentVersion:'1.1.1',policyVersion:'1.1.1',queue:[event.questionId],events:[event]};await old.table('sessions').add(legacy);await old.table('answerEvents').add(event);old.close();
  await database.open();expect(await database.profiles.get(p.id)).toEqual(p);expect(await database.answerEvents.get(event.id)).toEqual(event);expect(await database.dailyStates.count()).toBe(0);
- const next=await openSession(p.id,4,'practice',undefined,database);expect(next.id).not.toBe(legacy.id);expect(next.contentVersion).toBe('1.1.2');expect((await database.sessions.get(legacy.id))?.status).toBe('archived');expect(await database.answerEvents.get(event.id)).toEqual(event);
+ const next=await openSession(p.id,4,'practice',undefined,database);expect(next.id).not.toBe(legacy.id);expect(next.contentVersion).toBe('1.1.4');expect((await database.sessions.get(legacy.id))?.status).toBe('archived');expect(await database.answerEvents.get(event.id)).toEqual(event);
 });

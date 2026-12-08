@@ -1,3 +1,3 @@
-# KaliKita v0.5.1-alpha — CP05 Final Candidate
+# KaliKita v0.8.0-alpha — CP08 local release candidate
 
-Fantasy RPG, offline mathematics for grades 1 and 4. Master Content v1.1.2; database v4. Run `bash scripts/quality-gate.sh` and follow `docs/CP05.12-FINAL.md`. The existing Early Family Preview authorization applies only to v0.5.0-alpha. New release authorization is intentionally pending. No deployment before owner acceptance.
+Offline mathematics for grades 1 and 4; fantasy RPG, Parent Center and encrypted backup. Master v1.1.4 approved by owner; learning policy v1.1.2; database v5 unchanged. 1,361 curated questions + 2,694 audited practice variants. Run `bash scripts/quality-gate.sh`. See `docs/CP08.md`. Deployment and physical device acceptance remain pending.

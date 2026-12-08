@@ -2,13 +2,14 @@ import {profileAvatarIds,heroForAvatar,characterForProfile,validHero} from './ga
 import Dexie, { type Table } from 'dexie';
 import type { Session, AnswerEvent } from './learningEngine';
 import type { DailyStateRow, DailySessionRow, DailyEventRow } from './dailyStore';
+import type {LearningPreferences,PinRecord} from './parentPolicy';
 import { gradeConfig, type Grade } from './grades';
 export type ProfileId = string;
 export type Avatar = 'kiko'|'dino'|'bunny'|'astro'|`profile-${string}`;
 export const avatars:Avatar[] = ['kiko','dino','bunny','astro',...profileAvatarIds.map(id=>id as Avatar)];
 export const selectableAvatars=profileAvatarIds.map(id=>id as Avatar);
 export interface ProfilePreferences { name: string; avatar: Avatar; soundEnabled: boolean; }
-export interface TrialProfile extends ProfilePreferences { id: ProfileId; grade: Grade; visits: number; heroId?: string; gradeHistory: {grade: Grade; since: string|null}[]; }
+export interface TrialProfile extends ProfilePreferences { id: ProfileId; grade: Grade; visits: number; heroId?: string; learningPreferences?:LearningPreferences; gradeHistory: {grade: Grade; since: string|null}[]; }
 function defaultPreferences(grade: Grade): ProfilePreferences { return {name:grade===1?'Penjelajah Cilik':grade===4?'Petualang Matematika':`Pelajar Kelas ${grade}`,avatar:grade<=3?'kiko':'dino',soundEnabled:true}; }
 export function validatePreferences(input: ProfilePreferences): ProfilePreferences {
  const name=input.name.trim().normalize('NFC');
@@ -23,6 +24,7 @@ export class KaliKitaDB extends Dexie {
  dailyStates!: Table<DailyStateRow,[string,number]>;
  dailySessions!: Table<DailySessionRow,string>;
  dailyEvents!: Table<DailyEventRow,string>;
+ familySettings!: Table<PinRecord,string>;
  constructor(name = 'kalikita-local') {
   super(name);
   this.version(1).stores({profiles:'id'});
@@ -31,6 +33,7 @@ export class KaliKitaDB extends Dexie {
   }));
   this.version(3).stores({profiles:'id',sessions:'id,profileId,[profileId+grade+mode],status',answerEvents:'id,profileId,sessionId,[profileId+grade]'});
   this.version(4).stores({profiles:'id',sessions:'id,profileId,[profileId+grade+mode],status',answerEvents:'id,profileId,sessionId,[profileId+grade]',dailyStates:'[profileId+grade],profileId',dailySessions:'id,profileId,[profileId+grade]',dailyEvents:'id,profileId,[profileId+grade],sessionId'});
+  this.version(5).stores({profiles:'id',sessions:'id,profileId,[profileId+grade+mode],status',answerEvents:'id,profileId,sessionId,[profileId+grade]',dailyStates:'[profileId+grade],profileId',dailySessions:'id,profileId,[profileId+grade]',dailyEvents:'id,profileId,[profileId+grade],sessionId',familySettings:'id'});
  }
 }
 export const db=new KaliKitaDB();

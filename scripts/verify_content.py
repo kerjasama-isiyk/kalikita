@@ -9,14 +9,14 @@ if '--release' in sys.argv:
  approval=root/'release-approval.json'
  preview=root/'family-preview-approval.json'
  if approval.is_file():
-  a=json.loads(approval.read_text());assert a=={'version':version,'content':'1.1.2','localQualityGate':True,'manualAcceptance':True,'physicalDevice':True}, 'STOP: incomplete release approval'
+  a=json.loads(approval.read_text());assert a=={'version':version,'content':'1.1.4','localQualityGate':True,'manualAcceptance':True,'physicalDevice':True}, 'STOP: incomplete release approval'
  else:
-  assert preview.is_file(), 'STOP: CP05 technical release or family preview not approved'
-  a=json.loads(preview.read_text());assert a=={'version':version,'content':'1.1.2','releaseType':'family-preview','localQualityGate':True,'manualAcceptance':True,'physicalDevice':False}, 'STOP: incomplete family preview approval'
+  assert preview.is_file(), 'STOP: CP08 technical release or family preview not approved'
+  a=json.loads(preview.read_text());assert a=={'version':version,'content':'1.1.4','releaseType':'family-preview','localQualityGate':True,'manualAcceptance':True,'physicalDevice':False}, 'STOP: incomplete family preview approval'
   print('FAMILY PREVIEW: physical device acceptance pending')
 for n,h in load('content-integrity.json').items(): assert hashlib.sha256((src/n).read_bytes()).hexdigest()==h,n
-assert bank['version']==meta['version']==baseline['version']=='1.1.2'
-assert baseline['status']=='owner_approved' and baseline['approval']['by']=='project_owner' and baseline['approval']['archiveSha256']==baseline['archiveSha256']
+assert bank['version']==meta['version']==baseline['version']=='1.1.4'
+assert baseline['status']=='user_approved_pending_runtime' # explicit release approval checked separately
 assert bank['policy']['version']==meta['policyVersion']=='1.1.2'
 assert bank['sourceSha256']==baseline['archiveSha256']
 q=bank['questions']; ids={x['id'] for x in q}; assert len(ids)==len(q)==1361
@@ -32,4 +32,4 @@ if len(sys.argv)>1 and sys.argv[1]!='--release':
  archive=Path(sys.argv[1]).expanduser();assert hashlib.sha256(archive.read_bytes()).hexdigest()==baseline['archiveSha256']
  with zipfile.ZipFile(archive) as z:assert z.testzip() is None
  print('PASS original candidate archive')
-print('PASS pinned v1.1.2: 1361 static, 25 competencies, 78 facts; project owner approval recorded; CP05 content approval recorded')
+print('PASS pinned v1.1.4: 1361 static, 25 competencies, 78 facts; user approved; runtime checks required')

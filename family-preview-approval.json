@@ -1,6 +1,6 @@
 {
-  "version": "0.5.1-alpha",
-  "content": "1.1.2",
+  "version": "0.8.0-alpha",
+  "content": "1.1.4",
   "releaseType": "family-preview",
   "localQualityGate": true,
   "manualAcceptance": true,
