@@ -1,3 +1,11 @@
+## CP09.3 R2 — Unified Numeria navigation
+
+- Three dashboard entries: Petualangan Numeria, Latihan bebas / Lanjutkan latihan, Koleksiku.
+- World and all/region-specific position map share one adventure entry.
+- Position material includes concept, example, concrete strategy and existing guided activity. No separate Learning Center route.
+- Preserve all content, formal mastery gates, profile progress, audio and DB.
+- Updated existing browser regressions for actual navigation and every active grade.
+
 # v0.9.2-alpha — CP09.2 Immersive Audio
 
 - Integrate six original AS23 runtime effects and replace synthesized answer tones.

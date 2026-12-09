@@ -70,3 +70,10 @@
 .rpg-battle .rpg-vs{justify-self:center;align-self:center}
 @media(min-width:900px){.rpg-battle .rpg-stage{height:clamp(180px,42vh,300px);height:clamp(168px,min(56.25cqw,42vh),300px)}}
 @media(max-width:430px){.rpg-battle .rpg-stage{padding:5px 5px 4px;gap:2px}.rpg-battle .rpg-stage-hud{gap:5px}.rpg-battle .rpg-stage-hud>div{padding:3px 5px}.rpg-battle .rpg-fighters{grid-template-columns:minmax(0,1fr) 18px minmax(0,1fr)}}
+
+/* CP09.3 R2: one adventure entry; two equal secondary cards. */
+.child-dashboard>.unified-shortcuts{grid-column:1/-1;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.child-dashboard .unified-shortcuts button{min-width:0;min-height:78px;padding:12px 10px;background:linear-gradient(145deg,#343456,#252943);color:#fff0c2;border:1px solid #bba36f;line-height:1.25;overflow-wrap:anywhere}
+.child-dashboard .unified-shortcuts .adventure-entry{grid-column:1/-1;display:flex;align-items:center;justify-content:center;text-align:left;gap:12px;min-height:82px}
+.unified-shortcuts .adventure-entry img{width:42px;height:42px;flex:none}.unified-shortcuts .adventure-entry span{display:grid;gap:4px;font-size:16px}.unified-shortcuts .adventure-entry small{font-size:12px;font-weight:500;color:#eee5d8}
+.unified-shortcuts button:disabled{opacity:.55}.numeria-all-positions{width:100%}.position-lesson{display:grid;gap:8px;min-width:0;overflow-wrap:anywhere}.position-lesson h3{font-size:15px;margin:4px 0 0}.position-lesson p{margin:0}
