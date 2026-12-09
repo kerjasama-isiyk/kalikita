@@ -24,6 +24,7 @@ jobs:
       - run: python3 scripts/verify_variants.py
       - run: npm ci --ignore-scripts
       - run: npm audit --audit-level=moderate
+      - run: bash scripts/run-domain-checks.sh
       - run: npm run check
       - run: python3 scripts/verify_game.py
       - run: python3 scripts/verify_dist.py

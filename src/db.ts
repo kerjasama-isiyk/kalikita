@@ -3,7 +3,8 @@ import Dexie, { type Table } from 'dexie';
 import type { Session, AnswerEvent } from './learningEngine';
 import type { DailyStateRow, DailySessionRow, DailyEventRow } from './dailyStore';
 import type {LearningPreferences,PinRecord} from './parentPolicy';
-import { gradeConfig, type Grade } from './grades';
+import { type Grade } from './grades';
+import {gradeReadiness} from './gradeReadiness';
 export type ProfileId = string;
 export type Avatar = 'kiko'|'dino'|'bunny'|'astro'|`profile-${string}`;
 export const avatars:Avatar[] = ['kiko','dino','bunny','astro',...profileAvatarIds.map(id=>id as Avatar)];
@@ -73,7 +74,7 @@ export async function updateProfile(id:ProfileId,input:ProfilePreferences,databa
  });
 }
 export async function createProfile(grade:Grade,input:ProfilePreferences,database=db){
- if(!Number.isInteger(grade)||grade<1||grade>12||gradeConfig(grade).content==='planned')throw new Error('Materi kelas tersebut belum tersedia.');
+ if(!Number.isInteger(grade)||grade<1||grade>12||!gradeReadiness(grade).freePractice)throw new Error('Materi kelas tersebut belum tersedia.');
  const valid=validatePreferences(input);
  const profile:TrialProfile={id:crypto.randomUUID(),grade,visits:0,...valid,heroId:heroForAvatar(valid.avatar)?.id,gradeHistory:[{grade,since:new Date().toISOString()}]};
  await database.profiles.add(profile);return profile;

@@ -28,8 +28,8 @@ export function difficultyAfter(d:number,o:Outcome){return Math.min(3,Math.max(1
 export function diagnosticResult(outcomes:Outcome[]):DiagnosticResult {return outcomes.every(o=>o==='C')?'verified_for_entry':outcomes.every(o=>o!=='C')?'remedial':'practice_needed';}
 export function diagnosticStop(outcomes:Outcome[],remaining:number){return remaining===0||outcomes.length>=policy.diagnostic.maximum_items||(outcomes.length>=policy.diagnostic.minimum_items&&(outcomes.every(o=>o==='C')||outcomes.every(o=>o!=='C')));}
 export function pickDiagnostic(grade:Grade,competencyId:string,desired:number,used:string[],optional=false){const usedSources=new Set(used.map(id=>getQuestion(id).sourceId));return questions.filter(q=>q.grade===grade&&q.mode==='diagnostic'&&q.competency_id===competencyId&&(optional||!q.optional)&&!used.includes(q.id)&&!usedSources.has(q.sourceId)).sort((a,b)=>Math.abs(a.difficulty-desired)-Math.abs(b.difficulty-desired)||a.difficulty-b.difficulty||a.id.localeCompare(b.id))[0];}
-export function screeningOrder(grade:Grade){return gradeConfig(grade).content==='learning-center'?competenciesForGrade(grade).filter(c=>extensionDiagnostics.some(q=>q.competency_id===c.id)).map(c=>c.id):coreOrder(grade);}
-export function recommend(grade:Grade,results:Record<string,DiagnosticResult>){const order=gradeConfig(grade).content==='learning-center'?competenciesForGrade(grade).map(c=>c.id):coreOrder(grade);return order.find(id=>results[id]!=='verified_for_entry')??order[0];}
+export function screeningOrder(grade:Grade){return !gradeConfig(grade).formalApproved?competenciesForGrade(grade).filter(c=>questions.filter(q=>q.mode==='diagnostic'&&q.grade===grade&&q.competency_id===c.id&&!q.optional).length>=5).map(c=>c.id):coreOrder(grade);}
+export function recommend(grade:Grade,results:Record<string,DiagnosticResult>){const order=!gradeConfig(grade).formalApproved?competenciesForGrade(grade).map(c=>c.id):coreOrder(grade);return order.find(id=>results[id]!=='verified_for_entry')??order[0];}
 export function pickPractice(grade:Grade,competencyId:string,desired:number,used:string[],past:AnswerEvent[],optional=false){const recent=new Map<string,number>();past.forEach((e,i)=>recent.set(e.questionId,i));const usedSet=new Set(used);const pool=questions.filter(q=>q.grade===grade&&q.competency_id===competencyId&&q.mode!=='diagnostic'&&(optional||!q.optional)&&!usedSet.has(q.id));const preferred=used.length%2===1?'variant':'practice';const ranked=(q:Question)=>q.mode===preferred?0:1;return pool.sort((a,b)=>Math.abs(a.difficulty-desired)-Math.abs(b.difficulty-desired)||ranked(a)-ranked(b)||a.difficulty-b.difficulty||(recent.get(a.id)??-1)-(recent.get(b.id)??-1)||a.id.localeCompare(b.id))[0];}
 export function numericInput(raw:string):number|null{const text=raw.trim();if(!/^\d+$/.test(text))return null;const n=Number(text);return Number.isSafeInteger(n)&&n>=0?n:null;}
 export function isAccepted(q:Question,value:Value){return q.accepted_answers.some(a=>a===value);}
@@ -38,7 +38,7 @@ function hash(s:string){let h=2166136261;for(let i=0;i<s.length;i++){h^=s.charCo
 export function shuffledOptions(q:Question,sessionId:string){return (q.options??[]).map((o,i)=>({key:`choice-${i}`,value:o.value,text:o.text,order:hash(`${sessionId}:${q.id}:${i}`)})).sort((a,b)=>a.order-b.order||a.key.localeCompare(b.key));}
 export function safeVisual(q:Question,revealed=false):Visual|null{const v=q.visual;return v?.type==='group_array'&&v.answer_sensitive&&!revealed?null:v;}
 export function createSession(profileId:string,grade:Grade,mode:Mode,id:string,now:Date,results:Record<string,DiagnosticResult>={},target?:string,past:AnswerEvent[]=[]):Session{
- const order=mode==='diagnostic'?screeningOrder(grade):coreOrder(grade),center=gradeConfig(grade).content==='learning-center';if(center&&mode==='practice'&&!target)throw Error('Pilih topik Learning Center.');if(center&&mode==='diagnostic'&&target)throw Error('Pemetaan awal dijalankan berurutan.');if(!center&&!order.length)throw Error('Materi belum tersedia.');
+ const order=mode==='diagnostic'?screeningOrder(grade):coreOrder(grade),center=!gradeConfig(grade).formalApproved&&gradeConfig(grade).content!=='planned';if(center&&mode==='diagnostic'&&target)throw Error('Pemetaan awal dijalankan berurutan.');if(!center&&!order.length)throw Error('Materi belum tersedia.');
  const c=mode==='diagnostic'?(target??order[0]):target??recommend(grade,results);const competency=competenciesForGrade(grade).find(x=>x.id===c);if(!competency)throw Error('Kompetensi tidak valid.');
  const optional=center&&mode==='diagnostic'?false:!competency.required_for_path;if(mode==='diagnostic'&&target&&!optional)throw Error('Pemetaan inti dijalankan berurutan.');const old=past.filter(e=>compatibleEvidence(e,contentVersion,policy.version)&&questionIndex.has(e.questionId)&&e.mode==='practice'&&e.competencyId===c);const desired=mode==='diagnostic'?2:old.length?difficultyAfter(getQuestion(old[old.length-1].questionId).difficulty,old[old.length-1].outcome):results[c]==='remedial'?1:2;
  const s:Session={id,profileId,grade,mode,status:'active',contentVersion,policyVersion:policy.version,createdAt:now.toISOString(),updatedAt:now.toISOString(),localDate:localDate(now),competencyIds:mode==='diagnostic'&&!optional?order:[c],competencyIndex:0,desired,queue:[],events:[],results:{},remedialFlags:[],hintCount:0,revision:0,segmentMs:0,segmentCount:0,itemElapsedMs:0,optional,...(mode==='diagnostic'&&!optional?{diagnosticStrategy:'quick-v2' as const}:{})};
@@ -54,7 +54,7 @@ export function appendAnswer(s:Session,value:Value|null,durationMs:number,now:Da
 }
 export function nextItem(s:Session,past:AnswerEvent[],now:Date):Session{
  if(s.status!=='active'||!answered(s))throw Error('Selesaikan soal terlebih dahulu.');const next:Session={...s,results:{...s.results},queue:[...s.queue],revision:s.revision+1,updatedAt:now.toISOString(),hintCount:0,itemElapsedMs:0};let c=s.competencyIds[s.competencyIndex];let q:Question|undefined;
- const maxItems=s.mode==='diagnostic'&&s.diagnosticStrategy==='quick-v2'?quickTrainingCap(s.grade):s.grade===2?10:s.grade===5?12:s.grade===1?policy.session.total_item_cap['1']:policy.session.total_item_cap['4'];const maxMinutes=s.mode==='diagnostic'?(s.grade<=2?10:15):s.grade===5?15:s.grade<=3?10:20;
+ const maxItems=s.mode==='diagnostic'&&s.diagnosticStrategy==='quick-v2'?quickTrainingCap(s.grade):gradeConfig(s.grade).practiceCap;const maxMinutes=s.mode==='diagnostic'?gradeConfig(s.grade).diagnosticMinutes:gradeConfig(s.grade).practiceMinutes;
  if(s.mode==='diagnostic'){
   const evidence=s.events.filter(e=>e.competencyId===c),outcomes=evidence.map(e=>e.outcome);q=pickDiagnostic(s.grade,c,s.desired,s.queue,s.optional);
   const quick=s.diagnosticStrategy==='quick-v2',compact=s.diagnosticStrategy==='compact-v1';
@@ -83,17 +83,17 @@ export function compactDiagnosticResult(events:readonly Pick<AnswerEvent,'questi
 }
 
 /** Hard total cap, independent of pauses. Reserve one item for each remaining core topic. */
-export function quickTrainingCap(grade:Grade){return grade<=2?12:20;}
+export function quickTrainingCap(grade:Grade){return gradeConfig(grade).diagnosticCap;}
 export function quickDiagnosticResult(events:readonly Pick<AnswerEvent,'questionId'|'outcome'|'value'>[]):DiagnosticResult{
  const result=compactDiagnosticResult(events);return result==='practice_needed'?'unconfirmed':result;
 }
 export function finishQuickTraining(s:Session,now:Date):Session{
- const results={...s.results};const ids=gradeConfig(s.grade).content==='learning-center'?competenciesForGrade(s.grade).map(c=>c.id):s.competencyIds;for(const id of ids){if(results[id]===undefined)results[id]=quickDiagnosticResult(s.events.filter(e=>e.competencyId===id));}
+ const results={...s.results};const ids=!gradeConfig(s.grade).formalApproved?competenciesForGrade(s.grade).map(c=>c.id):s.competencyIds;for(const id of ids){if(results[id]===undefined)results[id]=quickDiagnosticResult(s.events.filter(e=>e.competencyId===id));}
  return {...s,results,status:'completed',competencyIndex:s.competencyIds.length,pauseReason:undefined,diagnosticStrategy:'quick-v2',updatedAt:now.toISOString(),revision:s.revision+1};
 }
 /** Upgrade only incomplete core sessions; never erase past answers or regrade completed topics. */
 export function upgradeQuickTraining(s:Session,now:Date):Session{
- if(s.mode!=='diagnostic'||s.optional||![1,4].includes(s.grade)||!['active','paused'].includes(s.status)||s.diagnosticStrategy==='quick-v2')return s;
+ if(s.mode!=='diagnostic'||s.optional||!gradeConfig(s.grade).formalApproved||!['active','paused'].includes(s.status)||s.diagnosticStrategy==='quick-v2')return s;
  const next:Session={...s,diagnosticStrategy:'quick-v2',revision:s.revision+1,updatedAt:now.toISOString()};
  return s.events.length>=quickTrainingCap(s.grade)?finishQuickTraining(next,now):next;
 }

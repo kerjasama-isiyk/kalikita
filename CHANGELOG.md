@@ -160,3 +160,6 @@ Parent Center, PIN lokal, laporan aktual, pengaturan belajar per profil, petuala
 - No database schema change. Conflict merge and candidate generated variants deferred.
 
 - CP09.1 R4: fix clipped arena sprites on wide and narrow displays; include R2/R3 test corrections and add arena geometry regression.
+
+## 0.9.3-alpha — CP09.3
+Registry-driven grade readiness, shared Learning Center, real map/world routes for grades 2/5, practice stages and cosmetic bosses; formal mastery remains gated. Includes CP09.2 R1 test correction.

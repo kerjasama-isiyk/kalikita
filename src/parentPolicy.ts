@@ -1,5 +1,6 @@
 export interface LearningPreferences {targetMinutes:number;continuous:boolean;restReminder:boolean;maxMinutes:number|null}
-export const defaultLearningPreferences=(grade:number):LearningPreferences=>({targetMinutes:grade<=3?10:grade===5?15:20,continuous:true,restReminder:true,maxMinutes:null});
+import {gradeConfig,type Grade} from './grades';
+export const defaultLearningPreferences=(grade:number):LearningPreferences=>({targetMinutes:gradeConfig(grade as Grade).practiceMinutes,continuous:true,restReminder:true,maxMinutes:null});
 export function validateLearningPreferences(value:LearningPreferences):LearningPreferences{
  if(!Number.isInteger(value.targetMinutes)||value.targetMinutes<5||value.targetMinutes>45||typeof value.continuous!=='boolean'||typeof value.restReminder!=='boolean'||(value.maxMinutes!==null&&(!Number.isInteger(value.maxMinutes)||value.maxMinutes<value.targetMinutes||value.maxMinutes>90)))throw Error('Target atau batas waktu tidak valid.');return {...value};
 }
