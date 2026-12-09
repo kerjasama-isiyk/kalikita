@@ -7,6 +7,8 @@ export const anchors=registry.anchors;
 export const heroIds=heroes.map(h=>h.id);
 export const validHero=(id:string)=>heroIds.includes(id);
 export const profileAvatarIds=heroes.map(h=>`profile-${h.slug}`);
+export const activeHeroSlugs=['elior','arden','seraph','liora'] as const;
+export const activeAvatarIds=activeHeroSlugs.map(slug=>`profile-${slug}`);
 export function heroForAvatar(avatar:string){return heroes.find(h=>`profile-${h.slug}`===avatar);}
 export function characterForProfile(avatar:string,heroId?:string){return heroForAvatar(avatar)??heroes.find(h=>h.id===heroId);}
 

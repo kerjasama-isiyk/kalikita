@@ -1,3 +1,17 @@
+# v0.9.0-alpha — CP09 Family Release Candidate
+
+- Quick Training Ground capped at 12 (grades 1/2) and 20 (grades 4/5); existing incomplete core sessions safely upgraded on reopen; no answer history removed.
+- Grade 2/5: 171 provisional screening items, practice adventure route through Learning Center; three grade 2 topics remain unconfirmed. No formal mastery, new Leitner facts, or new daily-catalog rules activated.
+- Backup schema 4; old schemas accepted under their original constraints.
+- Includes R1/R2 regression adjustments; 16 MiB full precache cap unchanged.
+- Release gate and real-device acceptance pending.
+
+## v0.8.6-alpha — CP08.6
+- Updated RPG branding, Training Dummy, defend and counterattack.
+- Compact diagnostic for new core sessions; existing sessions preserve legacy rules.
+- Grade 2/5 Learning Center only; 291 practice questions, 25 new topics.
+- Backup schema 3; database v5 unchanged.
+
 # v0.8.0-alpha — CP08
 
 - Activate 2,694 validated generated practice-only variants; quarantine 53 duplicate prompt/visual candidates.

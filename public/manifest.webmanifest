@@ -8,7 +8,7 @@
   "scope": "/kalikita/",
   "display": "standalone",
   "background_color": "#F4F1FE",
-  "theme_color": "#4338CA",
+  "theme_color": "#171B36",
   "icons": [
     {
       "src": "icons/icon-192.png",

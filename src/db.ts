@@ -1,4 +1,4 @@
-import {profileAvatarIds,heroForAvatar,characterForProfile,validHero} from './gameEngine';
+import {profileAvatarIds,activeAvatarIds,heroForAvatar,characterForProfile,validHero} from './gameEngine';
 import Dexie, { type Table } from 'dexie';
 import type { Session, AnswerEvent } from './learningEngine';
 import type { DailyStateRow, DailySessionRow, DailyEventRow } from './dailyStore';
@@ -7,7 +7,7 @@ import { gradeConfig, type Grade } from './grades';
 export type ProfileId = string;
 export type Avatar = 'kiko'|'dino'|'bunny'|'astro'|`profile-${string}`;
 export const avatars:Avatar[] = ['kiko','dino','bunny','astro',...profileAvatarIds.map(id=>id as Avatar)];
-export const selectableAvatars=profileAvatarIds.map(id=>id as Avatar);
+export const selectableAvatars=activeAvatarIds.map(id=>id as Avatar);
 export interface ProfilePreferences { name: string; avatar: Avatar; soundEnabled: boolean; }
 export interface TrialProfile extends ProfilePreferences { id: ProfileId; grade: Grade; visits: number; heroId?: string; learningPreferences?:LearningPreferences; gradeHistory: {grade: Grade; since: string|null}[]; }
 function defaultPreferences(grade: Grade): ProfilePreferences { return {name:grade===1?'Penjelajah Cilik':grade===4?'Petualang Matematika':`Pelajar Kelas ${grade}`,avatar:grade<=3?'kiko':'dino',soundEnabled:true}; }
@@ -73,7 +73,7 @@ export async function updateProfile(id:ProfileId,input:ProfilePreferences,databa
  });
 }
 export async function createProfile(grade:Grade,input:ProfilePreferences,database=db){
- if(!Number.isInteger(grade)||grade<1||grade>12||gradeConfig(grade).content!=='baseline')throw new Error('Materi kelas tersebut belum tersedia.');
+ if(!Number.isInteger(grade)||grade<1||grade>12||gradeConfig(grade).content==='planned')throw new Error('Materi kelas tersebut belum tersedia.');
  const valid=validatePreferences(input);
  const profile:TrialProfile={id:crypto.randomUUID(),grade,visits:0,...valid,heroId:heroForAvatar(valid.avatar)?.id,gradeHistory:[{grade,since:new Date().toISOString()}]};
  await database.profiles.add(profile);return profile;

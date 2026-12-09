@@ -20,6 +20,8 @@ jobs:
           node-version: '24'
           cache: npm
       - run: python3 scripts/verify_content.py --release
+      - run: python3 scripts/verify_extension.py
+      - run: python3 scripts/verify_variants.py
       - run: npm ci --ignore-scripts
       - run: npm audit --audit-level=moderate
       - run: npm run check

@@ -1,0 +1,14 @@
+import {activeHeroSlugs} from './gameEngine';
+import {heroImage,gameAsset} from './gameImages';
+export type Pose='idle'|'attack'|'magic'|'celebrate'|'thinking'|'encourage'|'defend';
+export const rpgAsset=(group:string,name:string)=>gameAsset(`rpg/${group}/${name}.webp`);
+export function activeHero(slug:string){return activeHeroSlugs.some(s=>s===slug);}
+export function poseImage(slug:string,pose:Pose){return activeHero(slug)?rpgAsset('AS15',`hero-${slug}-${pose}`):heroImage(slug);}
+export function lobbyImage(slug:string,wide=false){return activeHero(slug)?rpgAsset('AS13',`lobby-${slug}-${wide?'landscape':'portrait'}`):wide?rpgAsset('AS14','arena-numeria-village-plaza'):rpgAsset('AS13','lobby-numeria-village-portrait');}
+// Cosmetic encounter routing only. It never changes scheduling, mastery, XP or stored events.
+const routes:Record<string,[string,string,string?]>={
+ 'G1-C01':['meadow-of-numbers','slime'],'G1-C02':['meadow-of-numbers','leaf-creature'],'G1-C03':['river-crossing','mushroom-sprite'],'G1-C04':['meadow-of-numbers','slime','king-slime'],'G1-C05':['enchanted-forest','forest-guardian'],'G1-C06':['enchanted-forest','leaf-creature'],'G1-C07':['river-crossing','cloud-spirit'],'G1-C08':['crystal-cave','crystal-beetle'],'G1-C09':['ancient-ruins','rune-guardian'],'G1-C10':['enchanted-forest','forest-guardian','ancient-forest-guardian'],
+ 'G4-C01':['meadow-of-numbers','slime','king-slime'],'G4-C02':['crystal-cave','crystal-beetle'],'G4-C03':['ancient-ruins','tiny-golem'],'G4-C04':['crystal-cave','crystal-beetle','crystal-colossus'],'G4-C05':['golden-desert','stone-guardian'],'G4-C06':['golden-desert','rune-guardian','desert-guardian'],'G4-C07':['frozen-mountain','frost-puff'],'G4-C08':['frozen-mountain','crystal-dragon','frost-dragon'],'G4-C09':['floating-islands','cloud-spirit'],'G4-C10':['royal-castle','stone-guardian'],'G4-C11':['royal-castle','rune-guardian'],'G4-C12':['celestial-sanctuary','crystal-dragon'],'G4-C13':['ancient-ruins','shadow-puff'],'G4-C14':['grand-boss','rune-guardian','numeria-grand-guardian'],'G4-C15':['celestial-sanctuary','cloud-spirit']};
+export function encounter(competency:string,mode:string){const [arena,monster,boss]=routes[competency]??['numeria-gate','slime'];return {arena:mode==='diagnostic'?'numeria-gate':arena,monster:mode==='diagnostic'?'training-dummy':monster,boss:mode==='daily'?boss:undefined};}
+export type BattleEvent={id:string;outcome:string;value:unknown;competencyId?:string;purpose?:string};
+export function battleProgress(events:readonly BattleEvent[],competency:string,currentId?:string){const correct=events.filter(e=>e.competencyId===competency&&e.value!==null&&e.value!==undefined&&['C','H'].includes(e.outcome)&&e.purpose!=='guided_retry');const n=new Set(correct.map(e=>e.id)).size;const hit=correct.some(e=>e.id===currentId);const step=n>0&&n%3===0&&hit?3:n%3;return {step,remaining:3-step,victory:step===3,hit};}

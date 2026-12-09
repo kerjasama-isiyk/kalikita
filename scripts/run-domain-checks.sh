@@ -9,4 +9,6 @@ const v=require(w+'/dailyCatalogValidation.js').validateDailyCatalog(JSON.parse(
 JS
 node scripts/daily-domain-check.cjs "$work/dailyEngine.js" "$work/catalog.json"
 node scripts/loader-domain-check.cjs "$work/learningEngine.js"
+node scripts/extension-domain-check.cjs "$work/learningEngine.js"
 node scripts/variant-domain-check.cjs "$work/learningEngine.js" "$work/practiceVariants.js" "$work/answerRewards.js" "$work/catalog.json"
+node scripts/quick-training-domain-check.cjs "$work/learningEngine.js"

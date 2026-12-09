@@ -10,7 +10,7 @@ assert lines[0].startswith('const BUILD_ID = ') and lines[1].startswith('const A
 revision=json.loads(lines[0][len('const BUILD_ID = '):-1]); assets=json.loads(lines[1][len('const ASSETS = '):-1]); paths=[unquote(p) for p in assets]
 actual=sorted(p.relative_to(dist).as_posix() for p in dist.rglob('*') if p.is_file() and p!=dist/'sw.js')
 assert sorted(paths)==actual and len(set(paths))==len(paths), 'Precache list mismatch'
-for name in ['index.html','manifest.webmanifest','brand/logo.svg','brand/kiko.svg','icons/icon-192.png','icons/icon-512.png','icons/maskable-512.png','icons/apple-touch-icon.png']:
+for name in ['index.html','manifest.webmanifest','brand/logo.svg','brand/kiko.svg','brand/rpg-wordmark.webp','brand/rpg-splash.webp','icons/icon-192.png','icons/icon-512.png','icons/maskable-512.png','icons/apple-touch-icon.png']:
  assert name in actual, 'Missing '+name
 for pose in ['welcome', 'smile', 'reading', 'thinking', 'hint', 'encourage', 'celebrate', 'rest', 'excited']:
  assert 'mascot/mascot-kiko-'+pose+'.webp' in actual, 'Missing Kiko pose: '+pose
@@ -28,5 +28,5 @@ assert h.hexdigest()==revision,'Build revision mismatch'
 registry=json.loads((root/'src/game-assets.json').read_text())
 for a in registry['assets']:
  assert a['path'] in actual and hashlib.sha256((dist/a['path']).read_bytes()).hexdigest()==a['sha256'], 'Game asset missing or changed: '+a['path']
-assert size<=3072*1024, f'CP05 full offline cache budget exceeded: {size} bytes'
+assert size<=16*1024*1024, f'CP08.5 full offline cache budget exceeded: {size} bytes'
 print(f'PASS: dist integrity, {len(actual)} cached files, {size/1024:.2f} KiB, revision {revision[:12]}')

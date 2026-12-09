@@ -25,6 +25,7 @@ for (const file of files) {
   hash.update(JSON.stringify([file,data.length])).update(data);
   size += (await stat(join(dist,file))).size;
 }
+if (size > 16 * 1024 * 1024) throw new Error(`CP08.5 precache exceeds 16 MiB: ${size} bytes`);
 const id = hash.digest('hex');
 const paths = files.map(path => path.split('/').map(encodeURIComponent).join('/'));
 await writeFile(join(dist,'sw.js'), `const BUILD_ID = ${JSON.stringify(id)};\nconst ASSETS = ${JSON.stringify(paths)};\n${template}`);

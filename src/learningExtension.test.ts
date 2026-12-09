@@ -1,0 +1,10 @@
+import {describe,it,expect} from 'vitest';
+import {extensionQuestions,coreOrder,createSession,currentQuestion,appendAnswer,nextItem,compactDiagnosticResult,compactDiagnosticStop,questions} from './learningEngine';
+import {competenciesForGrade} from './competencyMap';
+const now=new Date('2026-12-09T00:00:00Z');
+describe('CP08.6 staged learning center and compact assessment',()=>{
+ it('isolates 291 practice questions and 25 topics from daily mastery; enables provisional screening',()=>{expect(extensionQuestions).toHaveLength(291);expect(questions).toHaveLength(4517);for(const g of [2,5] as const){expect(coreOrder(g)).toEqual([]);expect(createSession('p',g,'diagnostic','d',now).status).toBe('active');for(const c of competenciesForGrade(g)){expect(c.required_for_path).toBe(false);const s=createSession('p',g,'practice',c.id,now,{},c.id);expect(currentQuestion(s)).toMatchObject({grade:g,competency_id:c.id,mode:'practice'});}}});
+ it('does not turn mixed or skipped evidence into verified entry',()=>{const q=questions.find(q=>q.mode==='diagnostic'&&!q.options)!;const e=[{questionId:q.id,outcome:'C' as const,value:q.accepted_answers[0]},{questionId:q.id,outcome:'W' as const,value:null}];expect(compactDiagnosticStop(e,1)).toBe(false);expect(compactDiagnosticResult(e)).toBe('practice_needed');});
+ it('uses stricter evidence for multiple choice than constructed answers',()=>{const qs=questions.filter(q=>q.mode==='diagnostic'&&q.options).slice(0,3);const events=qs.map(q=>({questionId:q.id,outcome:'C' as const,value:q.accepted_answers[0]}));expect(compactDiagnosticStop(events.slice(0,2),1)).toBe(false);expect(compactDiagnosticStop(events,1)).toBe(true);expect(compactDiagnosticResult(events.slice(0,2))).toBe('practice_needed');});
+ it('keeps old active diagnostic rule instead of reinterpreting stored evidence',()=>{let s=createSession('p',1,'diagnostic','legacy',now);delete s.diagnosticStrategy;const first=s.competencyIds[0];for(let i=0;i<4;i++){s=appendAnswer(s,currentQuestion(s).accepted_answers[0],1,now);s=nextItem(s,[],now);}expect(s.competencyIndex).toBe(0);expect(s.results[first]).toBeUndefined();});
+});

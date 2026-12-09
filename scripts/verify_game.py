@@ -11,3 +11,8 @@ for h in r['heroes']:
 ids=[i for region in r['regions'] for i in region['ids']];assert len(ids)==len(set(ids)) and set(ids)=={c['id'] for c in json.loads((root/'src/competency-map.json').read_text())['competencies']}
 for a in r['anchors']:assert a['id'] in {x['id'] for x in r['regions']} and 0<=a['x']<=1 and 0<=a['y']<=1
 print(f'PASS {len(paths)} game assets, 12 heroes, all 25 competencies mapped once')
+
+for slug in ["elior","arden","seraph","liora"]:
+ for pose in ["idle","attack","magic","celebrate","thinking","encourage","defend"]:assert f"game/rpg/AS15/hero-{slug}-{pose}.webp" in paths
+ for aspect in ["portrait","landscape"]:assert f"game/rpg/AS13/lobby-{slug}-{aspect}.webp" in paths
+print("PASS CP08.5: 28 Hero poses, 8 Hero lobby backgrounds; legacy assets retained")

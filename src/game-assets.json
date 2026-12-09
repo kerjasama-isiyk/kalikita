@@ -1,5 +1,5 @@
 {
-  "version": "0.5.1-alpha.2",
+  "version": "1.4.0",
   "heroes": [
     {
       "id": "hero-arden",
@@ -692,6 +692,946 @@
       "height": 128,
       "bytes": 2718,
       "source": "AS06/icons/resources/icon-experience-star.webp"
+    },
+    {
+      "path": "game/rpg/AS13/lobby-arden-landscape.webp",
+      "sha256": "81509769c2e855f83b5e841df73e5bef7889d29318acc1fcf13ba8c9971c738b",
+      "width": 800,
+      "height": 450,
+      "bytes": 93648,
+      "source": "ACTIVE_CORE/AS13/lobby-arden-landscape.webp",
+      "sourceSha256": "81509769c2e855f83b5e841df73e5bef7889d29318acc1fcf13ba8c9971c738b"
+    },
+    {
+      "path": "game/rpg/AS13/lobby-arden-portrait.webp",
+      "sha256": "b57e974afa232079145606edd410f644345f8c54b24a6cac001231a57a7df33b",
+      "width": 810,
+      "height": 1440,
+      "bytes": 166028,
+      "source": "ACTIVE_CORE/AS13/lobby-arden-portrait.webp",
+      "sourceSha256": "b57e974afa232079145606edd410f644345f8c54b24a6cac001231a57a7df33b"
+    },
+    {
+      "path": "game/rpg/AS13/lobby-elior-landscape.webp",
+      "sha256": "245bb058c89e0386bd83faac554d410a544c464ad8441c2e85e4f8b2e6a93f4a",
+      "width": 1440,
+      "height": 810,
+      "bytes": 255670,
+      "source": "ACTIVE_CORE/AS13/lobby-elior-landscape.webp",
+      "sourceSha256": "245bb058c89e0386bd83faac554d410a544c464ad8441c2e85e4f8b2e6a93f4a"
+    },
+    {
+      "path": "game/rpg/AS13/lobby-elior-portrait.webp",
+      "sha256": "835255e63eb715dd4c2cf123ad71d6d9a95956b467ffdf8fec5ae64a0ae0e9bb",
+      "width": 810,
+      "height": 1440,
+      "bytes": 204998,
+      "source": "ACTIVE_CORE/AS13/lobby-elior-portrait.webp",
+      "sourceSha256": "835255e63eb715dd4c2cf123ad71d6d9a95956b467ffdf8fec5ae64a0ae0e9bb"
+    },
+    {
+      "path": "game/rpg/AS13/lobby-liora-landscape.webp",
+      "sha256": "b654b2aa142b9bb3fb1098d8cb1ab59e643edf3a05d3ca89d05ad572a24c8f4a",
+      "width": 800,
+      "height": 450,
+      "bytes": 94636,
+      "source": "ACTIVE_CORE/AS13/lobby-liora-landscape.webp",
+      "sourceSha256": "b654b2aa142b9bb3fb1098d8cb1ab59e643edf3a05d3ca89d05ad572a24c8f4a"
+    },
+    {
+      "path": "game/rpg/AS13/lobby-liora-portrait.webp",
+      "sha256": "762bab3627a3a15d18252a75691cdb809ff089ffe24bc1424727f06802aa5f58",
+      "width": 810,
+      "height": 1440,
+      "bytes": 150592,
+      "source": "ACTIVE_CORE/AS13/lobby-liora-portrait.webp",
+      "sourceSha256": "762bab3627a3a15d18252a75691cdb809ff089ffe24bc1424727f06802aa5f58"
+    },
+    {
+      "path": "game/rpg/AS13/lobby-numeria-village-portrait.webp",
+      "sha256": "c20c142a83d6fa9e3d6690b7e8e143b224f383a66eace01fb9d5e2d2266ed816",
+      "width": 810,
+      "height": 1439,
+      "bytes": 246320,
+      "source": "ACTIVE_CORE/AS13/lobby-numeria-village-portrait.webp",
+      "sourceSha256": "c20c142a83d6fa9e3d6690b7e8e143b224f383a66eace01fb9d5e2d2266ed816"
+    },
+    {
+      "path": "game/rpg/AS13/lobby-seraph-landscape.webp",
+      "sha256": "27951a9da0f8263b962adc6eb3c4a1e41be2269e1cae783f140b0797ac86af97",
+      "width": 800,
+      "height": 450,
+      "bytes": 100440,
+      "source": "ACTIVE_CORE/AS13/lobby-seraph-landscape.webp",
+      "sourceSha256": "27951a9da0f8263b962adc6eb3c4a1e41be2269e1cae783f140b0797ac86af97"
+    },
+    {
+      "path": "game/rpg/AS13/lobby-seraph-portrait.webp",
+      "sha256": "7ca3a58b430c4865245a6f3548d483ad81f83ccb5246ddc079d538cb82fe02bc",
+      "width": 810,
+      "height": 1440,
+      "bytes": 180254,
+      "source": "ACTIVE_CORE/AS13/lobby-seraph-portrait.webp",
+      "sourceSha256": "7ca3a58b430c4865245a6f3548d483ad81f83ccb5246ddc079d538cb82fe02bc"
+    },
+    {
+      "path": "game/rpg/AS15/hero-arden-attack.webp",
+      "sha256": "349ab13ad2caee4302936853886a6cb33e96435360890f1f754d9b5043814d6a",
+      "width": 512,
+      "height": 512,
+      "bytes": 66236,
+      "source": "ACTIVE_CORE/AS15/hero-arden-attack.webp",
+      "sourceSha256": "5c9b47b34da042919beeb50541c4df99ce6b6929628c4850df6bc56e6d3a2dd6"
+    },
+    {
+      "path": "game/rpg/AS15/hero-arden-celebrate.webp",
+      "sha256": "ab9fea8dd03c0b8c954f0a24b5a8345063472467d0718fb27a77e8855c26bafe",
+      "width": 512,
+      "height": 512,
+      "bytes": 54426,
+      "source": "ACTIVE_CORE/AS15/hero-arden-celebrate.webp",
+      "sourceSha256": "93b356d6e4dc2a8da6216a9d9c9bd11b4eba4566edf5e06a3bf106cca882fc17"
+    },
+    {
+      "path": "game/rpg/AS15/hero-arden-encourage.webp",
+      "sha256": "10164573000539b1927478c09e09b7eecc49233e2e35ed1041df656f41a81de0",
+      "width": 512,
+      "height": 512,
+      "bytes": 55766,
+      "source": "ACTIVE_CORE/AS15/hero-arden-encourage.webp",
+      "sourceSha256": "33cb8374ff87a69c1c48dfa25845c181048e30b7b589f8088c7b93632ef50391"
+    },
+    {
+      "path": "game/rpg/AS15/hero-arden-idle.webp",
+      "sha256": "6a4db20b8d0cf41ca44d30c2b766c829c460f6ff61ae7f5bec5deb74fb755260",
+      "width": 512,
+      "height": 512,
+      "bytes": 89066,
+      "source": "ACTIVE_CORE/AS15/hero-arden-idle.webp",
+      "sourceSha256": "254fe6f6f4aeaa4d49ce4ea84b81a2605353b7c6a9682e514302468696c129cd"
+    },
+    {
+      "path": "game/rpg/AS15/hero-arden-magic.webp",
+      "sha256": "d24f8d152f21f584491a06a48f879b1cdf4b71ea32ca39b7523176391e53d8f5",
+      "width": 512,
+      "height": 512,
+      "bytes": 80796,
+      "source": "ACTIVE_CORE/AS15/hero-arden-magic.webp",
+      "sourceSha256": "090f1331e34b1a5008312489d697bbe23ea14a7062af989fcbaabc5be5451a68"
+    },
+    {
+      "path": "game/rpg/AS15/hero-arden-thinking.webp",
+      "sha256": "5f0009d0c124cf7a35db73a4b47cf7f1d8b69541dad197c80a63110c42ba9b78",
+      "width": 512,
+      "height": 512,
+      "bytes": 47572,
+      "source": "ACTIVE_CORE/AS15/hero-arden-thinking.webp",
+      "sourceSha256": "7ff787b4bf7b4946bbfed89c462d911f2ebe12ee8baa0e3dca9c8efc59089e82"
+    },
+    {
+      "path": "game/rpg/AS15/hero-elior-attack.webp",
+      "sha256": "819aec6c8da5aedd65cad2aa8ff9305be9021afbdb6ce757b719c021def6717c",
+      "width": 512,
+      "height": 512,
+      "bytes": 94602,
+      "source": "ACTIVE_CORE/AS15/hero-elior-attack.webp",
+      "sourceSha256": "8829bf0638104b267826c0e44291c1c9a5103cda024fecf3714c153dcd48e788"
+    },
+    {
+      "path": "game/rpg/AS15/hero-elior-celebrate.webp",
+      "sha256": "12ab265680e099d29e8cb56cd7eb8d09d1e9350591926db70136aca633abc88b",
+      "width": 512,
+      "height": 512,
+      "bytes": 67750,
+      "source": "ACTIVE_CORE/AS15/hero-elior-celebrate.webp",
+      "sourceSha256": "27255502c80e7aef5afa2bb551b1fd11f9b0790c69de8f5311cab543d51c5034"
+    },
+    {
+      "path": "game/rpg/AS15/hero-elior-encourage.webp",
+      "sha256": "deb372b136ec4c9361e56f7f099ea324e8cf23e6318fc8a770c9e6c2c92f5f14",
+      "width": 512,
+      "height": 512,
+      "bytes": 75538,
+      "source": "ACTIVE_CORE/AS15/hero-elior-encourage.webp",
+      "sourceSha256": "cae95ab179953586c97a2ec887eb00510a73292f45f42a64b72abb405a9f2fc3"
+    },
+    {
+      "path": "game/rpg/AS15/hero-elior-idle.webp",
+      "sha256": "3d360c4a636c4a06fb299ecd63e8a5f804b3c01a54ba9a8a6a6daad1c28669c1",
+      "width": 512,
+      "height": 512,
+      "bytes": 80212,
+      "source": "ACTIVE_CORE/AS15/hero-elior-idle.webp",
+      "sourceSha256": "37ef243354930a2dbfb2fdded35a875d0c9cbd21e924e1c9f0fdc21d22ac1142"
+    },
+    {
+      "path": "game/rpg/AS15/hero-elior-magic.webp",
+      "sha256": "cb49cb4dbfb07d5a6b291428936dd8ddba5bc4ff4fa46ebd22ddb0085a419e0a",
+      "width": 512,
+      "height": 512,
+      "bytes": 125548,
+      "source": "ACTIVE_CORE/AS15/hero-elior-magic.webp",
+      "sourceSha256": "279cbd4c1e9613aec31ef2f20f18f60c920873802981d8c927ecc3b083a3c0b6"
+    },
+    {
+      "path": "game/rpg/AS15/hero-elior-thinking.webp",
+      "sha256": "9dc98c95ad6b0f1c0d859321f6cdcaf8b525f10c769736a3dcb99f8a45fa6614",
+      "width": 512,
+      "height": 512,
+      "bytes": 64358,
+      "source": "ACTIVE_CORE/AS15/hero-elior-thinking.webp",
+      "sourceSha256": "e3b33f76e6994b04f8b4a11158024731bfdf49b23a5c00c7a7c387201153fae1"
+    },
+    {
+      "path": "game/rpg/AS15/hero-liora-attack.webp",
+      "sha256": "0094b38f871c170ac8ceeb1c20f6558fb77c63f60a9c40e36d61815fdc7bcb19",
+      "width": 512,
+      "height": 512,
+      "bytes": 91752,
+      "source": "ACTIVE_CORE/AS15/hero-liora-attack.webp",
+      "sourceSha256": "8f93fc2853fe30356ae2f1075b43ac942da289ff00b7ec285ff09ce3e6361d0a"
+    },
+    {
+      "path": "game/rpg/AS15/hero-liora-celebrate.webp",
+      "sha256": "1e9aecbd56856e2f045a4d2e510d9dad986fa232518bf4bff6b082ff77dded56",
+      "width": 512,
+      "height": 512,
+      "bytes": 51458,
+      "source": "ACTIVE_CORE/AS15/hero-liora-celebrate.webp",
+      "sourceSha256": "d4ce257c2a359137956f67a794889482ef5b7ce85fecc2b0153ee12a8c6b6552"
+    },
+    {
+      "path": "game/rpg/AS15/hero-liora-encourage.webp",
+      "sha256": "3a72c340f5cd79d6a32b180edcad10e9e98c3e8e17f1cc0fced9e2aceb78ef02",
+      "width": 512,
+      "height": 512,
+      "bytes": 58944,
+      "source": "ACTIVE_CORE/AS15/hero-liora-encourage.webp",
+      "sourceSha256": "4736afcebef6fe2f37bbd83ae3e54cfc449400a628dfa1e3b83509df98b695aa"
+    },
+    {
+      "path": "game/rpg/AS15/hero-liora-idle.webp",
+      "sha256": "9e5916ccd96bb499565349284d42eb1310e37a12777733ce02f4e975a5811394",
+      "width": 512,
+      "height": 512,
+      "bytes": 91512,
+      "source": "ACTIVE_CORE/AS15/hero-liora-idle.webp",
+      "sourceSha256": "b7ec665cad698d94de6b599421ddbcbddc2ec3025051a4c86f5f429aaed3ac96"
+    },
+    {
+      "path": "game/rpg/AS15/hero-liora-magic.webp",
+      "sha256": "d8ba958b80f515b1c27c8048fc188ffa676e39c7ca9b65b83d6d6efada9b54d4",
+      "width": 512,
+      "height": 512,
+      "bytes": 68940,
+      "source": "ACTIVE_CORE/AS15/hero-liora-magic.webp",
+      "sourceSha256": "26e3549fcf5be43df26c3802bd42a4082b08f0341b1146b6002e2ad2c736ecc3"
+    },
+    {
+      "path": "game/rpg/AS15/hero-liora-thinking.webp",
+      "sha256": "0d790b6bf1de9439a57ee5ab131301659d547848147610736eef5976f506492d",
+      "width": 512,
+      "height": 512,
+      "bytes": 53032,
+      "source": "ACTIVE_CORE/AS15/hero-liora-thinking.webp",
+      "sourceSha256": "0e6735de6112ebd074c81eaba1458528a53a248d0d63d1ad67d6009f43465096"
+    },
+    {
+      "path": "game/rpg/AS15/hero-seraph-attack.webp",
+      "sha256": "2a4d3ae2c7d46368ba440d0f46b94745a9966747683f0919848adfb561e703c2",
+      "width": 512,
+      "height": 512,
+      "bytes": 106012,
+      "source": "ACTIVE_CORE/AS15/hero-seraph-attack.webp",
+      "sourceSha256": "46d668885f26bdd2b32e0604a0ca04b292d752005a24a4cf1cd6dda1bc4b93d6"
+    },
+    {
+      "path": "game/rpg/AS15/hero-seraph-celebrate.webp",
+      "sha256": "327c26aed625ccd91b7393cb488238d85a63ebc318ae9531e58fe3f264acfaf8",
+      "width": 512,
+      "height": 512,
+      "bytes": 81546,
+      "source": "ACTIVE_CORE/AS15/hero-seraph-celebrate.webp",
+      "sourceSha256": "f5b8d8d9b2fdf48bb7fced4e41469690bcd5a63ff58566553ace06eeea538e67"
+    },
+    {
+      "path": "game/rpg/AS15/hero-seraph-encourage.webp",
+      "sha256": "d60cfd00a4baa465e8f26ea7d73b20b867e945567d76566066de3bb5f5fec23b",
+      "width": 512,
+      "height": 512,
+      "bytes": 80630,
+      "source": "ACTIVE_CORE/AS15/hero-seraph-encourage.webp",
+      "sourceSha256": "968b0ae455093e2efc1a07bcf92f88219ae26e3e09f812c5f881da14b36dae47"
+    },
+    {
+      "path": "game/rpg/AS15/hero-seraph-idle.webp",
+      "sha256": "4e654119408a83d2d8f90ce99a3c37686743da3c96dcc6098774744ff55b9722",
+      "width": 512,
+      "height": 512,
+      "bytes": 88796,
+      "source": "ACTIVE_CORE/AS15/hero-seraph-idle.webp",
+      "sourceSha256": "686ce71f874cc68a5d5e851402e4f5e274b2cf1cdce4f55413d7c578dcaa91cd"
+    },
+    {
+      "path": "game/rpg/AS15/hero-seraph-magic.webp",
+      "sha256": "dfeb65013953b837537669324fc915ac85d2ed7e9ccbd316115317fce434fe89",
+      "width": 512,
+      "height": 512,
+      "bytes": 106172,
+      "source": "ACTIVE_CORE/AS15/hero-seraph-magic.webp",
+      "sourceSha256": "472a0d08cda3d8d54a1d7cf07f051c4d0a74a8e7948676e6b6391e778ed68b4c"
+    },
+    {
+      "path": "game/rpg/AS15/hero-seraph-thinking.webp",
+      "sha256": "8be8f3e100d4908d64644656c120e86ff2221b2080f55a8f29d9dcdf56945717",
+      "width": 512,
+      "height": 512,
+      "bytes": 79908,
+      "source": "ACTIVE_CORE/AS15/hero-seraph-thinking.webp",
+      "sourceSha256": "3bc1aa2a70c42b5a44c1381cd11482aefb36c100ca753cbea8f433509cf9ec9c"
+    },
+    {
+      "path": "game/rpg/AS17/hud-button-primary-golden.webp",
+      "sha256": "284b709290dd2bd487a8e29d650dd123dab00a2e75c8a3dcf57b7104123e5302",
+      "width": 256,
+      "height": 88,
+      "bytes": 1478,
+      "source": "ACTIVE_CORE/AS17/hud-button-primary-golden.webp",
+      "sourceSha256": "284b709290dd2bd487a8e29d650dd123dab00a2e75c8a3dcf57b7104123e5302"
+    },
+    {
+      "path": "game/rpg/AS17/hud-level-badge.webp",
+      "sha256": "b700ca7ae598d973d9bc30a44bd834a11f2cd62db8cec7db31e24cd2b93ec5c4",
+      "width": 128,
+      "height": 128,
+      "bytes": 2474,
+      "source": "ACTIVE_CORE/AS17/hud-level-badge.webp",
+      "sourceSha256": "b700ca7ae598d973d9bc30a44bd834a11f2cd62db8cec7db31e24cd2b93ec5c4"
+    },
+    {
+      "path": "game/rpg/AS17/hud-corner-ornament.webp",
+      "sha256": "b3fe8677a644b8605a14157842fcd97a14c5b99e5080db6d82459b263ccfff28",
+      "width": 96,
+      "height": 96,
+      "bytes": 1076,
+      "source": "ACTIVE_CORE/AS17/hud-corner-ornament.webp",
+      "sourceSha256": "b3fe8677a644b8605a14157842fcd97a14c5b99e5080db6d82459b263ccfff28"
+    },
+    {
+      "path": "game/rpg/AS17/hud-quest-frame.webp",
+      "sha256": "90584fd1d947a0ea4a9082e7e34c5180a71763a62fdb69d29554bd4013b65863",
+      "width": 384,
+      "height": 240,
+      "bytes": 3004,
+      "source": "ACTIVE_CORE/AS17/hud-quest-frame.webp",
+      "sourceSha256": "90584fd1d947a0ea4a9082e7e34c5180a71763a62fdb69d29554bd4013b65863"
+    },
+    {
+      "path": "game/rpg/AS17/hud-bar-xp.webp",
+      "sha256": "470d72598d105fd709b31d1d93bcdc8da7f69ae817320f9450a2a67d027cf02e",
+      "width": 320,
+      "height": 48,
+      "bytes": 1316,
+      "source": "ACTIVE_CORE/AS17/hud-bar-xp.webp",
+      "sourceSha256": "470d72598d105fd709b31d1d93bcdc8da7f69ae817320f9450a2a67d027cf02e"
+    },
+    {
+      "path": "game/rpg/AS17/hud-equipment-slot-frame.webp",
+      "sha256": "92d4ff03f7004e33617b903ae45000215a8823a65f07101d95aa641b7a3ba6f0",
+      "width": 256,
+      "height": 256,
+      "bytes": 2914,
+      "source": "ACTIVE_CORE/AS17/hud-equipment-slot-frame.webp",
+      "sourceSha256": "92d4ff03f7004e33617b903ae45000215a8823a65f07101d95aa641b7a3ba6f0"
+    },
+    {
+      "path": "game/rpg/AS14/arena-ancient-ruins.webp",
+      "sha256": "1c81baf149e8449db0b6153bf8727436964a720ae547a46a8873b8df3d91cb59",
+      "width": 1440,
+      "height": 810,
+      "bytes": 259900,
+      "source": "ACTIVE_REGIONAL/AS14/arena-ancient-ruins.webp",
+      "sourceSha256": "1c81baf149e8449db0b6153bf8727436964a720ae547a46a8873b8df3d91cb59"
+    },
+    {
+      "path": "game/rpg/AS14/arena-celestial-sanctuary.webp",
+      "sha256": "3836b938f1dabcde742a9dc0ad0dd632eb66bbb3be5300e0fa50c384286b9a7d",
+      "width": 448,
+      "height": 252,
+      "bytes": 35096,
+      "source": "ACTIVE_REGIONAL/AS14/arena-celestial-sanctuary.webp",
+      "sourceSha256": "3836b938f1dabcde742a9dc0ad0dd632eb66bbb3be5300e0fa50c384286b9a7d"
+    },
+    {
+      "path": "game/rpg/AS14/arena-crystal-cave.webp",
+      "sha256": "7ad58910ee8ecc9b66b965ed9635e4d69593154b430e65b4b0602b46ff5de399",
+      "width": 800,
+      "height": 450,
+      "bytes": 83332,
+      "source": "ACTIVE_REGIONAL/AS14/arena-crystal-cave.webp",
+      "sourceSha256": "7ad58910ee8ecc9b66b965ed9635e4d69593154b430e65b4b0602b46ff5de399"
+    },
+    {
+      "path": "game/rpg/AS14/arena-crystal-sanctuary.webp",
+      "sha256": "8a20abbf572af9539a577bf52eb481c2ab139fbe194b94ffd083cd46463016c5",
+      "width": 448,
+      "height": 252,
+      "bytes": 39312,
+      "source": "ACTIVE_REGIONAL/AS14/arena-crystal-sanctuary.webp",
+      "sourceSha256": "8a20abbf572af9539a577bf52eb481c2ab139fbe194b94ffd083cd46463016c5"
+    },
+    {
+      "path": "game/rpg/AS14/arena-enchanted-forest.webp",
+      "sha256": "81ecc4d8fa7c9ac0f9c43fb9ccfcfd62d922fbf31383e5219af3a91455503b31",
+      "width": 800,
+      "height": 450,
+      "bytes": 105790,
+      "source": "ACTIVE_REGIONAL/AS14/arena-enchanted-forest.webp",
+      "sourceSha256": "81ecc4d8fa7c9ac0f9c43fb9ccfcfd62d922fbf31383e5219af3a91455503b31"
+    },
+    {
+      "path": "game/rpg/AS14/arena-floating-islands.webp",
+      "sha256": "6c3f6865b0f50b568591dee04ef8ca688cf17e5f0b0b284aa2ab3771d3610987",
+      "width": 1440,
+      "height": 810,
+      "bytes": 233930,
+      "source": "ACTIVE_REGIONAL/AS14/arena-floating-islands.webp",
+      "sourceSha256": "6c3f6865b0f50b568591dee04ef8ca688cf17e5f0b0b284aa2ab3771d3610987"
+    },
+    {
+      "path": "game/rpg/AS14/arena-frozen-mountain.webp",
+      "sha256": "61a10c431d528b538064a41a3d58b0612fe62e1d34c100713e720b1ccce6da40",
+      "width": 800,
+      "height": 450,
+      "bytes": 84400,
+      "source": "ACTIVE_REGIONAL/AS14/arena-frozen-mountain.webp",
+      "sourceSha256": "61a10c431d528b538064a41a3d58b0612fe62e1d34c100713e720b1ccce6da40"
+    },
+    {
+      "path": "game/rpg/AS14/arena-golden-desert.webp",
+      "sha256": "4e60b6c209e46042e8e3364b2e5c9c1dcd410e0d97bbf8b252e40b8e325d0399",
+      "width": 1440,
+      "height": 810,
+      "bytes": 178750,
+      "source": "ACTIVE_REGIONAL/AS14/arena-golden-desert.webp",
+      "sourceSha256": "4e60b6c209e46042e8e3364b2e5c9c1dcd410e0d97bbf8b252e40b8e325d0399"
+    },
+    {
+      "path": "game/rpg/AS14/arena-grand-boss.webp",
+      "sha256": "1d865a18fe04b7f80cdd4deb4eb6e94a0e1d9b075ac4c0a10d3e8a5ef043b9c1",
+      "width": 1440,
+      "height": 810,
+      "bytes": 267944,
+      "source": "ACTIVE_REGIONAL/AS14/arena-grand-boss.webp",
+      "sourceSha256": "1d865a18fe04b7f80cdd4deb4eb6e94a0e1d9b075ac4c0a10d3e8a5ef043b9c1"
+    },
+    {
+      "path": "game/rpg/AS14/arena-meadow-of-numbers.webp",
+      "sha256": "58d178478fd1608b959bb058eb4a9303baaab32cf9dce11f1552ba1388ffd587",
+      "width": 800,
+      "height": 450,
+      "bytes": 98706,
+      "source": "ACTIVE_REGIONAL/AS14/arena-meadow-of-numbers.webp",
+      "sourceSha256": "58d178478fd1608b959bb058eb4a9303baaab32cf9dce11f1552ba1388ffd587"
+    },
+    {
+      "path": "game/rpg/AS14/arena-numeria-gate.webp",
+      "sha256": "e8577e06c4b9b5db5a8ce92d741582b6e38f7a55eecbaef8e3124da5782f9d81",
+      "width": 1440,
+      "height": 810,
+      "bytes": 229020,
+      "source": "ACTIVE_REGIONAL/AS14/arena-numeria-gate.webp",
+      "sourceSha256": "e8577e06c4b9b5db5a8ce92d741582b6e38f7a55eecbaef8e3124da5782f9d81"
+    },
+    {
+      "path": "game/rpg/AS14/arena-numeria-village-plaza.webp",
+      "sha256": "61a61b91eb9884f796f8aa8191e7eb5115980aec1c4e101713d228e8293cf051",
+      "width": 448,
+      "height": 252,
+      "bytes": 46300,
+      "source": "ACTIVE_REGIONAL/AS14/arena-numeria-village-plaza.webp",
+      "sourceSha256": "61a61b91eb9884f796f8aa8191e7eb5115980aec1c4e101713d228e8293cf051"
+    },
+    {
+      "path": "game/rpg/AS14/arena-river-crossing.webp",
+      "sha256": "4f13cf47fe267f8f12ddc58a4eac5396a856d8c43ae417a506f1edc2f5942971",
+      "width": 1440,
+      "height": 810,
+      "bytes": 226522,
+      "source": "ACTIVE_REGIONAL/AS14/arena-river-crossing.webp",
+      "sourceSha256": "4f13cf47fe267f8f12ddc58a4eac5396a856d8c43ae417a506f1edc2f5942971"
+    },
+    {
+      "path": "game/rpg/AS14/arena-royal-castle.webp",
+      "sha256": "1c79d95cdb0b695509cb83feb211b02c74c2f377390e6962c3d472e0ad174588",
+      "width": 448,
+      "height": 252,
+      "bytes": 39054,
+      "source": "ACTIVE_REGIONAL/AS14/arena-royal-castle.webp",
+      "sourceSha256": "1c79d95cdb0b695509cb83feb211b02c74c2f377390e6962c3d472e0ad174588"
+    },
+    {
+      "path": "game/rpg/AS07/monster-cloud-spirit.webp",
+      "sha256": "f2ede3f6f5eae1d5c734bf2f3323ba0f7154a8cfba7b9f9368108aaa459df52c",
+      "width": 192,
+      "height": 192,
+      "bytes": 13440,
+      "source": "ACTIVE_REGIONAL/AS07/monster-cloud-spirit.webp",
+      "sourceSha256": "f2ede3f6f5eae1d5c734bf2f3323ba0f7154a8cfba7b9f9368108aaa459df52c"
+    },
+    {
+      "path": "game/rpg/AS07/monster-crystal-beetle.webp",
+      "sha256": "87fcafd76fadb3915fef17d3a8821e60cb185f9a73165f4a0923b6d0dd18a045",
+      "width": 192,
+      "height": 192,
+      "bytes": 17462,
+      "source": "ACTIVE_REGIONAL/AS07/monster-crystal-beetle.webp",
+      "sourceSha256": "87fcafd76fadb3915fef17d3a8821e60cb185f9a73165f4a0923b6d0dd18a045"
+    },
+    {
+      "path": "game/rpg/AS07/monster-crystal-dragon.webp",
+      "sha256": "e23ee924d299ee73e0fc7530e8b8b14fd929138a8a75c7bbeb9fc93f50231d15",
+      "width": 192,
+      "height": 192,
+      "bytes": 19766,
+      "source": "ACTIVE_REGIONAL/AS07/monster-crystal-dragon.webp",
+      "sourceSha256": "e23ee924d299ee73e0fc7530e8b8b14fd929138a8a75c7bbeb9fc93f50231d15"
+    },
+    {
+      "path": "game/rpg/AS07/monster-forest-guardian.webp",
+      "sha256": "39569b3566d46faeebd08d7748e223d41c96aa59cd6a7431be83ba1ab6fe81ad",
+      "width": 192,
+      "height": 192,
+      "bytes": 17444,
+      "source": "ACTIVE_REGIONAL/AS07/monster-forest-guardian.webp",
+      "sourceSha256": "39569b3566d46faeebd08d7748e223d41c96aa59cd6a7431be83ba1ab6fe81ad"
+    },
+    {
+      "path": "game/rpg/AS07/monster-frost-puff.webp",
+      "sha256": "3deadb4f15d574ed9ddfe2ff66fececfca6dab8985f992b6686d8c9d5a3825bd",
+      "width": 192,
+      "height": 192,
+      "bytes": 17874,
+      "source": "ACTIVE_REGIONAL/AS07/monster-frost-puff.webp",
+      "sourceSha256": "3deadb4f15d574ed9ddfe2ff66fececfca6dab8985f992b6686d8c9d5a3825bd"
+    },
+    {
+      "path": "game/rpg/AS07/monster-leaf-creature.webp",
+      "sha256": "248be01d1721aadcf4ab9b906ef61223c88a8c45a49d591353064b82755dc016",
+      "width": 192,
+      "height": 192,
+      "bytes": 15802,
+      "source": "ACTIVE_REGIONAL/AS07/monster-leaf-creature.webp",
+      "sourceSha256": "248be01d1721aadcf4ab9b906ef61223c88a8c45a49d591353064b82755dc016"
+    },
+    {
+      "path": "game/rpg/AS07/monster-mushroom-sprite.webp",
+      "sha256": "54a60e03db92d9b8b659f85f7cad183ffe038fa7bbe197399bce7de873456c3f",
+      "width": 192,
+      "height": 192,
+      "bytes": 13802,
+      "source": "ACTIVE_REGIONAL/AS07/monster-mushroom-sprite.webp",
+      "sourceSha256": "54a60e03db92d9b8b659f85f7cad183ffe038fa7bbe197399bce7de873456c3f"
+    },
+    {
+      "path": "game/rpg/AS07/monster-rune-guardian.webp",
+      "sha256": "5f0351ff3605a8bc9a3ee80258080e69ccf31289700ee0e42edbae7a44baa198",
+      "width": 192,
+      "height": 192,
+      "bytes": 18040,
+      "source": "ACTIVE_REGIONAL/AS07/monster-rune-guardian.webp",
+      "sourceSha256": "5f0351ff3605a8bc9a3ee80258080e69ccf31289700ee0e42edbae7a44baa198"
+    },
+    {
+      "path": "game/rpg/AS07/monster-shadow-puff.webp",
+      "sha256": "384c3836d0b9041fa4fc76de0c53fb71efe1627c4908ed86a2eeb41f5417ef1d",
+      "width": 192,
+      "height": 192,
+      "bytes": 17026,
+      "source": "ACTIVE_REGIONAL/AS07/monster-shadow-puff.webp",
+      "sourceSha256": "384c3836d0b9041fa4fc76de0c53fb71efe1627c4908ed86a2eeb41f5417ef1d"
+    },
+    {
+      "path": "game/rpg/AS07/monster-slime.webp",
+      "sha256": "ea17fa376ae1425a1ec588b9e6cd12aa663317d81d231b174ceeafad979b2e0b",
+      "width": 192,
+      "height": 192,
+      "bytes": 13938,
+      "source": "ACTIVE_REGIONAL/AS07/monster-slime.webp",
+      "sourceSha256": "ea17fa376ae1425a1ec588b9e6cd12aa663317d81d231b174ceeafad979b2e0b"
+    },
+    {
+      "path": "game/rpg/AS07/monster-stone-guardian.webp",
+      "sha256": "390949d4f8da5d988ce9bb9d2ee19fc617247b5f82922330a81981c925acd09c",
+      "width": 192,
+      "height": 192,
+      "bytes": 16770,
+      "source": "ACTIVE_REGIONAL/AS07/monster-stone-guardian.webp",
+      "sourceSha256": "390949d4f8da5d988ce9bb9d2ee19fc617247b5f82922330a81981c925acd09c"
+    },
+    {
+      "path": "game/rpg/AS07/monster-tiny-golem.webp",
+      "sha256": "481c65dd8b206ade64503cd9d8dd7fd7060c44a73ff32dec9090ec6aa59dc351",
+      "width": 192,
+      "height": 192,
+      "bytes": 16884,
+      "source": "ACTIVE_REGIONAL/AS07/monster-tiny-golem.webp",
+      "sourceSha256": "481c65dd8b206ade64503cd9d8dd7fd7060c44a73ff32dec9090ec6aa59dc351"
+    },
+    {
+      "path": "game/rpg/AS16/boss-ancient-forest-guardian-idle.webp",
+      "sha256": "03314b61f47245ca8c5a5f82e672a8877f88f871df0424f5420a7ba26c6373bb",
+      "width": 640,
+      "height": 640,
+      "bytes": 138992,
+      "source": "ACTIVE_REGIONAL/AS16/boss-ancient-forest-guardian-idle.webp",
+      "sourceSha256": "03314b61f47245ca8c5a5f82e672a8877f88f871df0424f5420a7ba26c6373bb"
+    },
+    {
+      "path": "game/rpg/AS16/boss-crystal-colossus-idle.webp",
+      "sha256": "12a2b6530bac6585d939e55e7d9d4059f713909257bc33d4827b583b55de28ae",
+      "width": 640,
+      "height": 640,
+      "bytes": 122464,
+      "source": "ACTIVE_REGIONAL/AS16/boss-crystal-colossus-idle.webp",
+      "sourceSha256": "12a2b6530bac6585d939e55e7d9d4059f713909257bc33d4827b583b55de28ae"
+    },
+    {
+      "path": "game/rpg/AS16/boss-desert-guardian-idle.webp",
+      "sha256": "86ccb1f1a0ba623aa6a29c9357a4c01280af3e8bbf4db1800d789dd734681f41",
+      "width": 640,
+      "height": 640,
+      "bytes": 138492,
+      "source": "ACTIVE_REGIONAL/AS16/boss-desert-guardian-idle.webp",
+      "sourceSha256": "86ccb1f1a0ba623aa6a29c9357a4c01280af3e8bbf4db1800d789dd734681f41"
+    },
+    {
+      "path": "game/rpg/AS16/boss-frost-dragon-idle.webp",
+      "sha256": "ec49c0bead045fd6909f10533af53ffaf3379f6a4bc12a544844afba1e1ad8a5",
+      "width": 640,
+      "height": 640,
+      "bytes": 139418,
+      "source": "ACTIVE_REGIONAL/AS16/boss-frost-dragon-idle.webp",
+      "sourceSha256": "ec49c0bead045fd6909f10533af53ffaf3379f6a4bc12a544844afba1e1ad8a5"
+    },
+    {
+      "path": "game/rpg/AS16/boss-king-slime-defeated.webp",
+      "sha256": "cfcf3fdf4336e3d0e422856b3dbe8321a859331fa7260f66b37ee7f5ae8d4869",
+      "width": 512,
+      "height": 512,
+      "bytes": 63318,
+      "source": "ACTIVE_REGIONAL/AS16/boss-king-slime-defeated.webp",
+      "sourceSha256": "cfcf3fdf4336e3d0e422856b3dbe8321a859331fa7260f66b37ee7f5ae8d4869"
+    },
+    {
+      "path": "game/rpg/AS16/boss-king-slime-friendly-resolution.webp",
+      "sha256": "cfb6e0b7c1d305b777d5ba5a48ebf318a16e8c8077d21d0f760343888d2bd02a",
+      "width": 512,
+      "height": 512,
+      "bytes": 38072,
+      "source": "ACTIVE_REGIONAL/AS16/boss-king-slime-friendly-resolution.webp",
+      "sourceSha256": "cfb6e0b7c1d305b777d5ba5a48ebf318a16e8c8077d21d0f760343888d2bd02a"
+    },
+    {
+      "path": "game/rpg/AS16/boss-king-slime-hit-reaction.webp",
+      "sha256": "3d4e5f2966a935b60262be73fad27a0cc96dbeae89c241dfe900d181e6bf442c",
+      "width": 512,
+      "height": 512,
+      "bytes": 39016,
+      "source": "ACTIVE_REGIONAL/AS16/boss-king-slime-hit-reaction.webp",
+      "sourceSha256": "3d4e5f2966a935b60262be73fad27a0cc96dbeae89c241dfe900d181e6bf442c"
+    },
+    {
+      "path": "game/rpg/AS16/boss-king-slime-idle.webp",
+      "sha256": "25219f46146604ca32f2bcaeae93e2fde7f494fd9ba694c0f3320020b49c79a5",
+      "width": 512,
+      "height": 512,
+      "bytes": 28618,
+      "source": "ACTIVE_REGIONAL/AS16/boss-king-slime-idle.webp",
+      "sourceSha256": "25219f46146604ca32f2bcaeae93e2fde7f494fd9ba694c0f3320020b49c79a5"
+    },
+    {
+      "path": "game/rpg/AS16/boss-numeria-grand-guardian-idle.webp",
+      "sha256": "358c36511cb54785fbcee0cff2c4e5bde6e035b9418ac2b40b671114141b0a25",
+      "width": 640,
+      "height": 640,
+      "bytes": 138656,
+      "source": "ACTIVE_REGIONAL/AS16/boss-numeria-grand-guardian-idle.webp",
+      "sourceSha256": "358c36511cb54785fbcee0cff2c4e5bde6e035b9418ac2b40b671114141b0a25"
+    },
+    {
+      "path": "game/rpg/AS18/chest-crystal-closed.webp",
+      "sha256": "1baf1e9b6eb9b27bae545927261a2a2a008722001bad0833d14192bc9e9e66c6",
+      "width": 384,
+      "height": 384,
+      "bytes": 11690,
+      "source": "OPTIONAL/AS18/chest-crystal-closed.webp",
+      "sourceSha256": "1baf1e9b6eb9b27bae545927261a2a2a008722001bad0833d14192bc9e9e66c6"
+    },
+    {
+      "path": "game/rpg/AS18/chest-crystal-opened.webp",
+      "sha256": "29f216c7bdb3ec4433b810bec1c69ec562528718e24016789bd0162da607d308",
+      "width": 384,
+      "height": 384,
+      "bytes": 24802,
+      "source": "OPTIONAL/AS18/chest-crystal-opened.webp",
+      "sourceSha256": "29f216c7bdb3ec4433b810bec1c69ec562528718e24016789bd0162da607d308"
+    },
+    {
+      "path": "game/rpg/AS18/chest-crystal-opening.webp",
+      "sha256": "82c00c1ba15f14811957e541ef3c99f3fd91ad454e2721a4c9c6103ba658abc7",
+      "width": 384,
+      "height": 384,
+      "bytes": 24062,
+      "source": "OPTIONAL/AS18/chest-crystal-opening.webp",
+      "sourceSha256": "82c00c1ba15f14811957e541ef3c99f3fd91ad454e2721a4c9c6103ba658abc7"
+    },
+    {
+      "path": "game/rpg/AS18/chest-golden-closed.webp",
+      "sha256": "f738a8bd7e02b9aba6f1768513fb6fbbeb05f8d9e3397d89b811ff86be69f825",
+      "width": 384,
+      "height": 384,
+      "bytes": 8420,
+      "source": "OPTIONAL/AS18/chest-golden-closed.webp",
+      "sourceSha256": "f738a8bd7e02b9aba6f1768513fb6fbbeb05f8d9e3397d89b811ff86be69f825"
+    },
+    {
+      "path": "game/rpg/AS18/chest-golden-opened.webp",
+      "sha256": "d44e15f076b6c3a4519dcd885aa54e38e502481eb83e2a37ab0621faed574660",
+      "width": 384,
+      "height": 384,
+      "bytes": 22824,
+      "source": "OPTIONAL/AS18/chest-golden-opened.webp",
+      "sourceSha256": "d44e15f076b6c3a4519dcd885aa54e38e502481eb83e2a37ab0621faed574660"
+    },
+    {
+      "path": "game/rpg/AS18/chest-golden-opening.webp",
+      "sha256": "b648e6e0911d0d48c1bf7fe6c8b26e4f17375a730996da86197b8edfb30d02ae",
+      "width": 384,
+      "height": 384,
+      "bytes": 21460,
+      "source": "OPTIONAL/AS18/chest-golden-opening.webp",
+      "sourceSha256": "b648e6e0911d0d48c1bf7fe6c8b26e4f17375a730996da86197b8edfb30d02ae"
+    },
+    {
+      "path": "game/rpg/AS18/chest-legendary-closed.webp",
+      "sha256": "42930bc2dfadc81937eea8124698b04a53eb14e6962583480ca7f12d3be87e70",
+      "width": 384,
+      "height": 384,
+      "bytes": 11462,
+      "source": "OPTIONAL/AS18/chest-legendary-closed.webp",
+      "sourceSha256": "42930bc2dfadc81937eea8124698b04a53eb14e6962583480ca7f12d3be87e70"
+    },
+    {
+      "path": "game/rpg/AS18/chest-legendary-opened.webp",
+      "sha256": "1f7809394eba8661f40385d46eeee952d8663190037b3da2dc8cc4152f15c482",
+      "width": 384,
+      "height": 384,
+      "bytes": 25114,
+      "source": "OPTIONAL/AS18/chest-legendary-opened.webp",
+      "sourceSha256": "1f7809394eba8661f40385d46eeee952d8663190037b3da2dc8cc4152f15c482"
+    },
+    {
+      "path": "game/rpg/AS18/chest-legendary-opening.webp",
+      "sha256": "b3498dbbcbbd43d93a1adad77f0637e1417922437df17ef6e1834286e2b52e41",
+      "width": 384,
+      "height": 384,
+      "bytes": 23792,
+      "source": "OPTIONAL/AS18/chest-legendary-opening.webp",
+      "sourceSha256": "b3498dbbcbbd43d93a1adad77f0637e1417922437df17ef6e1834286e2b52e41"
+    },
+    {
+      "path": "game/rpg/AS18/chest-silver-closed.webp",
+      "sha256": "43a03766d88577d312fbcb983b3d65f79b77edd198f986611978975b8f16743a",
+      "width": 384,
+      "height": 384,
+      "bytes": 8958,
+      "source": "OPTIONAL/AS18/chest-silver-closed.webp",
+      "sourceSha256": "43a03766d88577d312fbcb983b3d65f79b77edd198f986611978975b8f16743a"
+    },
+    {
+      "path": "game/rpg/AS18/chest-silver-opened.webp",
+      "sha256": "e0aa63eb3b8486371dc2b01f4010aa6c6219f5b8324d5e1a7ab15ca89b98d651",
+      "width": 384,
+      "height": 384,
+      "bytes": 22506,
+      "source": "OPTIONAL/AS18/chest-silver-opened.webp",
+      "sourceSha256": "e0aa63eb3b8486371dc2b01f4010aa6c6219f5b8324d5e1a7ab15ca89b98d651"
+    },
+    {
+      "path": "game/rpg/AS18/chest-silver-opening.webp",
+      "sha256": "66eb65221eb1cf3e83f408fef3e3b962d04dddf68aa339af40c19d11d360de9a",
+      "width": 384,
+      "height": 384,
+      "bytes": 21680,
+      "source": "OPTIONAL/AS18/chest-silver-opening.webp",
+      "sourceSha256": "66eb65221eb1cf3e83f408fef3e3b962d04dddf68aa339af40c19d11d360de9a"
+    },
+    {
+      "path": "game/rpg/AS18/chest-wooden-closed.webp",
+      "sha256": "12508300078ca908ff79f4726478f06bbc43acc275dbc27cee9fffd3cd7c656f",
+      "width": 384,
+      "height": 384,
+      "bytes": 8640,
+      "source": "OPTIONAL/AS18/chest-wooden-closed.webp",
+      "sourceSha256": "12508300078ca908ff79f4726478f06bbc43acc275dbc27cee9fffd3cd7c656f"
+    },
+    {
+      "path": "game/rpg/AS18/chest-wooden-opened.webp",
+      "sha256": "4c49a36bd909ead43cb08cc6467848321aae823a76d8044caabeb6d37b69660e",
+      "width": 384,
+      "height": 384,
+      "bytes": 22902,
+      "source": "OPTIONAL/AS18/chest-wooden-opened.webp",
+      "sourceSha256": "4c49a36bd909ead43cb08cc6467848321aae823a76d8044caabeb6d37b69660e"
+    },
+    {
+      "path": "game/rpg/AS18/chest-wooden-opening.webp",
+      "sha256": "1a51c191119b8a4a8941498a64ec82185166882ad1f07bd9cab1167da7e9b3d9",
+      "width": 384,
+      "height": 384,
+      "bytes": 21272,
+      "source": "OPTIONAL/AS18/chest-wooden-opening.webp",
+      "sourceSha256": "1a51c191119b8a4a8941498a64ec82185166882ad1f07bd9cab1167da7e9b3d9"
+    },
+    {
+      "path": "game/rpg/AS18/reward-victory-crown.webp",
+      "sha256": "d5fb51dbaee4fb4eace6cb5ad385cdbd73efe7a5ee4c55747dfc22617fdf0b2b",
+      "width": 256,
+      "height": 256,
+      "bytes": 7278,
+      "source": "OPTIONAL/AS18/reward-victory-crown.webp",
+      "sourceSha256": "d5fb51dbaee4fb4eace6cb5ad385cdbd73efe7a5ee4c55747dfc22617fdf0b2b"
+    },
+    {
+      "path": "game/rpg/AS18/reward-guardian-emblem.webp",
+      "sha256": "3693783e6f40afab33d2ffa352bcfc079bbb142e1865f9ecb5f3749ebc31d2e4",
+      "width": 256,
+      "height": 256,
+      "bytes": 5618,
+      "source": "OPTIONAL/AS18/reward-guardian-emblem.webp",
+      "sourceSha256": "3693783e6f40afab33d2ffa352bcfc079bbb142e1865f9ecb5f3749ebc31d2e4"
+    },
+    {
+      "path": "game/rpg/AS20/vfx-golden-slash.webp",
+      "sha256": "380c6680015639b2188f4c7465f5642c7bebe4d54e10d446bc933da91a60ea35",
+      "width": 256,
+      "height": 256,
+      "bytes": 3770,
+      "source": "OPTIONAL/AS20/vfx-golden-slash.webp",
+      "sourceSha256": "380c6680015639b2188f4c7465f5642c7bebe4d54e10d446bc933da91a60ea35"
+    },
+    {
+      "path": "game/rpg/AS20/vfx-correct-answer-sparkle.webp",
+      "sha256": "2dc2ed41f9628de73c13005558bcf6734564af577578dd237b12bb69a064f4ea",
+      "width": 256,
+      "height": 256,
+      "bytes": 14846,
+      "source": "OPTIONAL/AS20/vfx-correct-answer-sparkle.webp",
+      "sourceSha256": "2dc2ed41f9628de73c13005558bcf6734564af577578dd237b12bb69a064f4ea"
+    },
+    {
+      "path": "game/rpg/AS20/vfx-victory-burst.webp",
+      "sha256": "47243a4535e7bb9ad3cfebaffd5ba86dc822922bf224f9e512fb0af571574d32",
+      "width": 256,
+      "height": 256,
+      "bytes": 12830,
+      "source": "OPTIONAL/AS20/vfx-victory-burst.webp",
+      "sourceSha256": "47243a4535e7bb9ad3cfebaffd5ba86dc822922bf224f9e512fb0af571574d32"
+    },
+    {
+      "path": "game/rpg/AS20/vfx-boss-defeated-particles.webp",
+      "sha256": "545d2d7047bb3194b6840f011e1982b7aa617e1c8bbfa4dd2c002d70f3044d88",
+      "width": 384,
+      "height": 384,
+      "bytes": 21576,
+      "source": "OPTIONAL/AS20/vfx-boss-defeated-particles.webp",
+      "sourceSha256": "545d2d7047bb3194b6840f011e1982b7aa617e1c8bbfa4dd2c002d70f3044d88"
+    },
+    {
+      "path": "game/rpg/AS20/vfx-magic-projectile.webp",
+      "sha256": "7fe001aa89a4dda0085a72e7cc9d1c4e061511fcb1b83f57a56810c0b8f68794",
+      "width": 256,
+      "height": 256,
+      "bytes": 4202,
+      "source": "OPTIONAL/AS20/vfx-magic-projectile.webp",
+      "sourceSha256": "7fe001aa89a4dda0085a72e7cc9d1c4e061511fcb1b83f57a56810c0b8f68794"
+    },
+    {
+      "path": "game/rpg/AS08/equipment-starter-fantasy-sword.webp",
+      "sha256": "1f3e7dc1e857f14cd5c29bf4c8e707222bb2dc8b13a180fed2886ac76318e38f",
+      "width": 256,
+      "height": 256,
+      "bytes": 6362,
+      "source": "OPTIONAL/AS08/equipment-starter-fantasy-sword.webp",
+      "sourceSha256": "1f3e7dc1e857f14cd5c29bf4c8e707222bb2dc8b13a180fed2886ac76318e38f"
+    },
+    {
+      "path": "game/rpg/AS08/equipment-starter-shield.webp",
+      "sha256": "f0c622507f1dc314f63f4373569cb3ca774b1a230e823a9037a7da6356487736",
+      "width": 256,
+      "height": 256,
+      "bytes": 7448,
+      "source": "OPTIONAL/AS08/equipment-starter-shield.webp",
+      "sourceSha256": "f0c622507f1dc314f63f4373569cb3ca774b1a230e823a9037a7da6356487736"
+    },
+    {
+      "path": "game/rpg/AS08/equipment-bronze-armor.webp",
+      "sha256": "fe35388023c089654cf2c9295b50762144a4b9e710777e59941b77e679c8621e",
+      "width": 256,
+      "height": 256,
+      "bytes": 7704,
+      "source": "OPTIONAL/AS08/equipment-bronze-armor.webp",
+      "sourceSha256": "fe35388023c089654cf2c9295b50762144a4b9e710777e59941b77e679c8621e"
+    },
+    {
+      "path": "game/rpg/AS08/equipment-bronze-amulet.webp",
+      "sha256": "51f897986fb17856710add323a0b01021824858b2be35360bd4024b15e106966",
+      "width": 256,
+      "height": 256,
+      "bytes": 6234,
+      "source": "OPTIONAL/AS08/equipment-bronze-amulet.webp",
+      "sourceSha256": "51f897986fb17856710add323a0b01021824858b2be35360bd4024b15e106966"
+    },
+    {
+      "path": "game/rpg/AS15/hero-arden-defend.webp",
+      "bytes": 63290,
+      "sha256": "b65146f0b82dc22fc68e8b72aefb1922497ce7aae4683afaef2a776b722d0ffa",
+      "width": 512,
+      "height": 512,
+      "source": "CP08.6 approved supplement"
+    },
+    {
+      "path": "game/rpg/AS15/hero-elior-defend.webp",
+      "bytes": 89506,
+      "sha256": "f01d6c434b87235c6af07b70b7846504f3a2392279a1e9898ac7add9d82779b3",
+      "width": 512,
+      "height": 512,
+      "source": "CP08.6 approved supplement"
+    },
+    {
+      "path": "game/rpg/AS15/hero-liora-defend.webp",
+      "bytes": 59902,
+      "sha256": "d0b2312f78e152097038baf0b48b509d93567357d7c86c2aac9702e90c36892c",
+      "width": 512,
+      "height": 512,
+      "source": "CP08.6 approved supplement"
+    },
+    {
+      "path": "game/rpg/AS15/hero-seraph-defend.webp",
+      "bytes": 90470,
+      "sha256": "24fa8f8dafaf3df182a29062991325f6c32a67cdd4960bd204ddeb5c84578153",
+      "width": 512,
+      "height": 512,
+      "source": "CP08.6 approved supplement"
+    },
+    {
+      "path": "game/rpg/AS16/training-dummy.webp",
+      "bytes": 81900,
+      "sha256": "2c67de43bc4d614941198480dd1b80ad8ad136005ec898ad1f4ffbcbf9fb5a9d",
+      "width": 640,
+      "height": 585,
+      "source": "CP08.6 approved training dummy"
     }
   ]
 }
