@@ -1,0 +1,72 @@
+/* CP09.1 — family hub, welcome and dashboard; keep all routes and controls. */
+.header{position:relative;z-index:5;gap:8px}.header-actions{display:flex;gap:6px;align-items:center;flex:none}.header .rpg-wordmark{max-width:100%;height:auto}.header .brand{flex:1}.header .rpg-brand{min-width:0}.header .family-button{width:42px;height:44px;border-radius:13px;background:#fffaf0;border-color:#d8c49a;color:#42345a}.audio-toggle{display:flex;align-items:center;justify-content:center;gap:5px;min-height:44px;padding:8px;border:1px solid #bba36f;background:#272b4a;color:#ffedb8;border-radius:13px;font-weight:750;font-size:12px}.audio-toggle svg{flex:none}.audio-panel{position:absolute;right:0;top:100%;margin-top:6px;z-index:25;width:min(100%,350px);padding:16px;display:grid;gap:12px;border:1px solid #c6ac74;background:#fffdf7;color:#282442;border-radius:16px;box-shadow:0 10px 28px #22243e40}.audio-panel-head{display:flex;align-items:center;justify-content:space-between;gap:6px}.audio-panel h2{font-size:17px}.audio-panel label{font-size:14px;display:flex;align-items:center;gap:10px;font-weight:650;min-height:24px}.audio-panel input[type=checkbox]{width:20px;height:20px;accent-color:#5946a6}.audio-panel input[type=range]{width:100%;accent-color:#5946a6}.audio-panel small{color:#55516b;line-height:1.4}.audio-panel .text-action{padding:7px;font-size:12px;min-height:44px;white-space:nowrap}.shell[data-screen=choose-profile],.shell[data-screen=welcome-title]{background:linear-gradient(180deg,#f5f0ff,#f9f6f0 80%);min-height:100dvh;align-content:start}.family-home{gap:20px}.family-hero.hero{min-height:160px;padding:18px 16px;border:1px solid #c6a45b;border-radius:20px;background-color:#25294d;background-size:cover;background-position:center;box-shadow:0 4px 0 #d2b57355}.family-hero .eyebrow{color:#f9d782;text-transform:uppercase;letter-spacing:.11em}.family-hero h2{color:#fff3cb;font-size:clamp(22px,5vw,35px);line-height:1.15}.family-hero .hero-copy>p:last-child{color:#f0edf9;font-size:13px}.family-hero .hero-art{flex-basis:29%;max-width:138px;filter:drop-shadow(0 5px 4px #1118)}.family-home .profile-section-heading{gap:8px}.family-home .profile-section-heading h2{color:#2e294c;font-size:clamp(17px,4vw,24px)}.family-home .profile-section-heading .secondary{background:transparent;border:1px solid #cbbb9e;color:#4a3b65;font-size:12px;padding:9px 10px}.family-home .profile{background:linear-gradient(115deg,#fffdf7,#fff);border:1px solid #bfa977;border-left:4px solid var(--accent);border-radius:16px;min-height:106px;box-shadow:0 3px 0 #c3ac782e;padding:11px 12px;gap:10px}.family-home .profile .avatar{width:70px;height:70px;border-radius:14px;background:#f4ecdb;border:1px solid #d9c59e;object-fit:contain}.family-home .profile-copy strong{color:#2d274b;font-size:20px}.family-home .profile-action{color:#fff1c5;background:#2c2c4e;font-size:12px;padding:8px 10px;margin-top:3px}.family-home .add-profile{border-color:#bba36f;color:#44375e;background:#fffaf1;border-radius:16px}.shell[data-screen=choose-profile] .parent-entry .secondary,.shell[data-screen=welcome-title] .parent-entry .secondary{background:#fdfbf6;color:#524366;border:1px solid #d6c7ab;box-shadow:none;font-size:13px}.rpg-welcome.welcome{background:#25294d;border:1px solid #c6a45b;padding:10px;gap:12px;border-radius:20px;text-align:left;box-shadow:0 4px 0 #c2a97166}.rpg-welcome .rpg-splash{width:100%;height:auto;max-height:400px;object-fit:contain;border-radius:12px}.welcome-quest{display:flex;align-items:center;gap:10px;padding:6px 10px;min-width:0}.welcome-quest>div{min-width:0}.rpg-welcome .eyebrow{color:#f7d77e;font-size:10px;letter-spacing:.09em}.rpg-welcome h2{color:#fff1bb;font-size:24px}.rpg-welcome .welcome-subtitle{color:#f1edf7;font-size:13px}.rpg-welcome .primary{background:#f4ce68;color:#3d2c17;box-shadow:0 3px 0 #a16f23;width:100%;max-width:none}.rpg-welcome .welcome-note{color:#eee5d8;text-align:center;font-size:11px}.child-dashboard .child-nav .back{border:1px solid #c4ae7f;background:#fffaf1;color:#45365f;font-size:13px;padding:9px 12px}.child-dashboard .child-nav .grade-label{background:#fff8e6;border:1px solid #d6c199;border-radius:10px;padding:8px;color:#5a4326}.child-dashboard .rpg-lobby{border-radius:20px;border:1px solid #c6a45b;box-shadow:0 3px 0 #bfa05e44}.quest-kicker,.dashboard-section-title{text-transform:uppercase;letter-spacing:.11em;font-size:11px;font-weight:800}.quest-kicker{color:#f7d77e;display:flex;gap:7px;align-items:center}.dashboard-section-title{color:#5a4d69;margin:4px 0 -6px}.child-dashboard .child-main-action{border-radius:18px;box-shadow:0 3px 0 #bfa05e44}.child-dashboard .child-shortcuts button,.child-dashboard .game-shortcuts button{border-radius:16px;background:linear-gradient(145deg,#343456,#252943);color:#fff0c2}.child-dashboard .child-progress,.child-dashboard .child-adult{border-color:#c7b68e}.child-dashboard .child-adult summary{color:#554367}@media(min-width:680px){.family-home .profiles{grid-template-columns:repeat(2,minmax(0,1fr))}.family-hero.hero{min-height:205px}.family-hero .hero-art{max-width:180px}}@media(max-width:359px){.header-actions{gap:4px}.audio-toggle span{display:none}.audio-toggle{width:42px}.family-home .profile .avatar{width:58px;height:58px}.family-hero.hero{padding:13px}.welcome-quest{padding:4px}.welcome-quest .kiko-mascot{width:58px;height:58px}}@media(prefers-reduced-motion:reduce){.family-home .profile,.rpg-welcome{transition:none;animation:none}}
+
+/* R1 — responsive layout, including iPad landscape and shorter laptop windows.
+   Keep the document scrollable; only decorative backgrounds may crop. */
+.shell{width:100%;grid-template-columns:minmax(0,1fr);align-content:start;min-width:0}
+.shell>*:not(.header),.family-home,.family-home .profile-section,.child-dashboard,.child-dashboard>*{min-width:0;max-width:100%}
+.header .brand,.header .rpg-brand{min-width:0;max-width:100%}
+.header .rpg-brand p{overflow-wrap:anywhere}
+.family-home .profile-section-heading,.child-dashboard .child-nav{flex-wrap:wrap}
+.family-home .profile-action{gap:6px;overflow-wrap:anywhere;min-width:0}
+.family-home .profile-action span{flex:none}
+.rpg-welcome.welcome{min-width:0;max-width:min(100%,720px);margin-block:0}
+.rpg-welcome .rpg-splash{width:100%;height:auto;max-height:min(400px,52vh);object-fit:contain}
+.audio-panel{max-height:calc(100vh - 110px);max-height:calc(100dvh - 110px);overflow-y:auto;overscroll-behavior:contain;min-width:0}
+.audio-panel-head>div{min-width:0;overflow-wrap:anywhere}
+.child-dashboard .rpg-lobby{grid-template-rows:auto auto auto;min-height:0;align-content:start}
+.child-dashboard .rpg-lobby .dashboard-hero-art{width:min(66%,240px);height:clamp(150px,38vw,240px);max-height:none;object-fit:contain}
+.child-dashboard .child-main-action,.child-dashboard .child-main-action button{min-width:0;white-space:normal;overflow-wrap:anywhere}
+.child-dashboard .child-small progress{max-width:100%}
+.rpg-stage{width:100%;min-width:0}
+@media(min-width:680px){
+ .shell{padding-inline:max(22px,env(safe-area-inset-left)) max(22px,env(safe-area-inset-right))}
+ .family-home .profiles{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}
+ .family-home .profile{height:auto;min-height:112px}
+ .family-hero.hero{min-height:190px}
+}
+@media(min-width:900px){
+ .shell{max-width:1120px;gap:16px}
+ .child-dashboard.child-first{max-width:100%;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:start;gap:14px}
+ .child-dashboard>*{grid-column:1/-1}
+ .child-dashboard>.rpg-lobby{grid-column:1;align-self:stretch}
+ .child-dashboard>.child-main-action{grid-column:2;align-self:stretch;align-content:start}
+ .child-dashboard>.child-shortcuts{grid-column:1}
+ .child-dashboard>.game-shortcuts{grid-column:2}
+ .child-dashboard .rpg-lobby .dashboard-hero-art{height:clamp(165px,23vw,230px)}
+ .family-home .profile{min-height:124px}
+}
+@media(min-width:680px) and (max-height:800px){
+ .shell{padding-block:max(12px,env(safe-area-inset-top)) max(20px,env(safe-area-inset-bottom));gap:12px}
+ .family-hero.hero{min-height:148px;padding:14px 18px}
+ .rpg-welcome .rpg-splash{max-height:42vh}
+ .child-dashboard .rpg-lobby .dashboard-hero-art{height:clamp(140px,30vh,210px)}
+}
+@media(max-width:430px){.audio-panel{max-height:calc(100dvh - 96px)}.family-home .profile-section-heading h2{flex:1 1 155px}}
+
+/* CP09.1 R4: arena uses a bounded, explicit stage and a real HUD row.
+   The art fills its own cell without relying on intrinsic image dimensions. */
+.rpg-battle.battle-panel{container-type:inline-size;grid-template-columns:minmax(0,1fr);align-items:stretch}
+.rpg-battle .rpg-stage{
+ display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);
+ box-sizing:border-box;aspect-ratio:auto;width:100%;min-width:0;min-height:0;max-height:none;
+ height:clamp(168px,52vw,320px);height:clamp(168px,56.25cqw,320px);
+ padding:8px 8px 6px;gap:4px;
+}
+.rpg-battle .rpg-stage-hud{position:relative;inset:auto;gap:8px;align-items:start;min-width:0}
+.rpg-battle .rpg-stage-hud>div{min-width:0}
+.rpg-battle .rpg-fighters{
+ position:relative;inset:auto;width:100%;height:100%;min-width:0;min-height:0;
+ grid-template-columns:minmax(0,1fr) 24px minmax(0,1fr);grid-template-rows:minmax(0,1fr);
+ align-items:stretch;justify-items:stretch;gap:0;
+}
+.rpg-battle .rpg-hero,.rpg-battle .rpg-monster{
+ position:relative;display:block;width:100%;height:100%;min-width:0;min-height:0;
+}
+.rpg-battle .rpg-hero>img,.rpg-battle .rpg-monster>img{
+ position:absolute;inset:0;display:block;width:100%;height:100%;min-width:0;min-height:0;
+ max-width:100%;max-height:100%;object-fit:contain;object-position:center bottom;
+}
+.rpg-battle .rpg-vs{justify-self:center;align-self:center}
+@media(min-width:900px){.rpg-battle .rpg-stage{height:clamp(180px,42vh,300px);height:clamp(168px,min(56.25cqw,42vh),300px)}}
+@media(max-width:430px){.rpg-battle .rpg-stage{padding:5px 5px 4px;gap:2px}.rpg-battle .rpg-stage-hud{gap:5px}.rpg-battle .rpg-stage-hud>div{padding:3px 5px}.rpg-battle .rpg-fighters{grid-template-columns:minmax(0,1fr) 18px minmax(0,1fr)}}

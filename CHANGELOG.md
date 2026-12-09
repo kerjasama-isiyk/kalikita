@@ -1,3 +1,17 @@
+# v0.9.2-alpha — CP09.2 Immersive Audio
+
+- Integrate six original AS23 runtime effects and replace synthesized answer tones.
+- Per-profile SFX volume (60% default), independent BGM (25% default) and narration; duck BGM during feedback.
+- One-shot audio after answer persistence, no replay on reload, silent skip, cancellation on navigation/mute/background.
+- Preserve R4 layout, learning content, XP, database and backup format.
+
+# v0.9.1-alpha — Audio & Family Hub
+
+- Local looping Sunlit Adventure music; default on after browser-permitted interaction, shared volume, independent effect and narration switches.
+- R1: responsive laptop/iPad family hub and dashboard; audio panel stays scrollable.
+- R1: one continuous BGM across profiles and screens, stop on pagehide/background, exclusive same-origin Web Lock when available; effects and narration remain per-profile. Lower volume during narration.
+- Refresh welcome, family home and child dashboard while preserving learning and database contracts.
+
 # v0.9.0-alpha — CP09 Family Release Candidate
 
 - Quick Training Ground capped at 12 (grades 1/2) and 20 (grades 4/5); existing incomplete core sessions safely upgraded on reopen; no answer history removed.
@@ -144,3 +158,5 @@ Parent Center, PIN lokal, laporan aktual, pengaturan belajar per profil, petuala
 - Encrypted backup, atomic non-destructive import, integrity check and local single-use PIN recovery.
 - Master Content 1.1.4 runtime projection, compatible historical evidence and XP, preserved policy 1.1.2.
 - No database schema change. Conflict merge and candidate generated variants deferred.
+
+- CP09.1 R4: fix clipped arena sprites on wide and narrow displays; include R2/R3 test corrections and add arena geometry regression.

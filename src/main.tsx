@@ -10,3 +10,5 @@ createRoot(document.getElementById('root')!).render(<React.StrictMode><App /></R
 
 import './parent.css';
 import './rpg.css';
+
+import './family-rpg.css';

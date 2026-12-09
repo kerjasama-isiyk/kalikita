@@ -58,7 +58,7 @@ test('final release uses local resources and retains profiles offline',async({pa
  const outside:string[]=[];page.on('request',r=>{const u=new URL(r.url());if(['http:','https:'].includes(u.protocol)&&u.origin!=='http://localhost:4173')outside.push(r.url());});
  await two(page);await page.waitForFunction(()=>!!navigator.serviceWorker.controller);await context.setOffline(true);await page.reload();
  await expect(card(page,'Adik Uji')).toBeVisible();await expect(card(page,'Kakak Uji')).toBeVisible();await family(page).click();
- await expect(page.getByText('v0.9.0-alpha · CP09',{exact:true})).toBeVisible();
+ await expect(page.getByText('v0.9.1-alpha · CP09.1',{exact:true})).toBeVisible();
  await page.waitForFunction(()=>Array.from(document.images).every(i=>i.complete&&i.naturalWidth>0));expect(outside).toEqual([]);await context.setOffline(false);
 });
 
@@ -188,4 +188,76 @@ test('CP09 quick training caps grade 2 and 5 and unlocks practice positions offl
  test.setTimeout(120000);await first(page,'Dua Cepat',2);await page.getByRole('button',{name:'Tambah profil anak lainnya'}).click();await wizard(page,'Lima Cepat',5);await page.getByRole('button',{name:'Ke beranda keluarga'}).click();await page.waitForFunction(()=>!!navigator.serviceWorker.controller);await context.setOffline(true);
  for(const [name,cap,count] of [['Dua Cepat',12,11],['Lima Cepat',20,14]] as const){await card(page,name).click();await expect(page.getByRole('button',{name:'Buka peta petualangan'})).toBeDisabled();await page.getByRole('button',{name:'Mulai persiapan',exact:true}).click();for(let i=0;i<cap;i++){await expect(page.locator('.study-counter')).toContainText(`/${cap} maks.`);await page.getByRole('button',{name:'Lewati soal'}).click();await expect(page.getByText('Mari pelajari caranya.')).toBeVisible();await page.getByRole('button',{name:'Lanjut',exact:true}).click();}await expect(page.getByRole('heading',{name:'Pemetaan selesai!'})).toBeVisible();await expect(page.getByText(`${cap} soal dijawab`)).toBeVisible();await page.getByRole('button',{name:'Masuk petualangan'}).click();await expect(page.getByRole('button',{name:'Buka peta petualangan'})).toBeEnabled();await page.getByRole('button',{name:'Buka peta petualangan'}).click();await expect(page.locator('.center-topics details')).toHaveCount(count);await expect(page.locator('.center-topics summary').first()).toContainText('Pos 1');await expect(page.getByText(/Ketuntasan formal belum dinilai/)).toBeVisible();await page.getByRole('button',{name:'Ruang belajar'}).click();await page.getByRole('button',{name:'Ganti profil'}).click();}
  await context.setOffline(false);
+});
+
+test('CP09.1 R1 shared BGM stays single across profiles and offline reload',async({page,context})=>{
+ await page.addInitScript(()=>{const active=new Set<AudioBufferSourceNode>();const proto=AudioBufferSourceNode.prototype;const start=proto.start,stop=proto.stop;let starts=0,max=0;proto.start=function(...args:Parameters<AudioBufferSourceNode['start']>){start.apply(this,args);if(this.loop){active.add(this);starts++;max=Math.max(max,active.size);this.addEventListener('ended',()=>active.delete(this),{once:true});}};proto.stop=function(...args:Parameters<AudioBufferSourceNode['stop']>){stop.apply(this,args);active.delete(this);};Object.defineProperty(window,'__kkBgmStats',{value:()=>({active:active.size,starts,max})});});
+ const stats=()=>page.evaluate(()=>(window as unknown as Window & {__kkBgmStats:()=>{active:number;starts:number;max:number}}).__kkBgmStats());
+ const open=()=>page.getByRole('button',{name:'Pengaturan audio'}).click();const close=()=>page.getByRole('button',{name:'Tutup audio'}).click();const active=()=>expect(page.locator('#audio-panel').getByRole('status')).toContainText('Musik aktif',{timeout:15000});
+ await two(page);await page.waitForFunction(()=>!!navigator.serviceWorker.controller);await context.setOffline(true);
+ await open();await expect(page.getByLabel('Musik latar',{exact:true})).toBeChecked();await active();await page.locator('#bgm-volume').fill('40');await page.getByLabel('Efek suara',{exact:true}).uncheck();const initial=await stats();expect(initial.active).toBe(1);expect(initial.max).toBe(1);await close();
+ await card(page,'Adik Uji').click();await open();await active();await expect(page.getByLabel('Efek suara',{exact:true})).toBeChecked();await expect(page.getByLabel('Musik latar',{exact:true})).toBeChecked();await expect(page.locator('#bgm-volume')).toHaveValue('40');await page.getByLabel('Narasi soal',{exact:true}).uncheck();expect(await stats()).toEqual(initial);await close();
+ await page.getByRole('button',{name:/Ganti profil/}).click();await card(page,'Kakak Uji').click();await open();await active();await expect(page.getByLabel('Narasi soal',{exact:true})).toBeChecked();expect(await stats()).toEqual(initial);await close();
+ const audio=await page.evaluate(async()=>{const response=await fetch(new URL('audio/sunlit-adventure.mp3',location.href));return {ok:response.ok,size:(await response.arrayBuffer()).byteLength};});expect(audio.ok).toBeTruthy();expect(audio.size).toBeGreaterThan(600000);
+ await page.reload();await card(page,'Adik Uji').click();await open();await active();await expect(page.getByLabel('Narasi soal',{exact:true})).not.toBeChecked();await expect(page.locator('#bgm-volume')).toHaveValue('40');expect(await stats()).toEqual({active:1,starts:1,max:1});await page.getByLabel('Musik latar',{exact:true}).uncheck();await expect.poll(async()=>(await stats()).active).toBe(0);await close();
+ await page.getByRole('button',{name:/Ganti profil/}).click();await open();await expect(page.getByLabel('Musik latar',{exact:true})).not.toBeChecked();await page.reload();await open();await expect(page.getByLabel('Musik latar',{exact:true})).not.toBeChecked();expect((await stats()).active).toBe(0);await context.setOffline(false);
+});
+
+
+test('CP09.1 R1 family hub and dashboard remain reachable on laptop and iPad',async({page})=>{
+ test.setTimeout(120000);
+ await page.setViewportSize({width:1024,height:768});await page.goto('./');
+ const fit=async()=>{expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1)).toBeTruthy();};
+ const sizes=[{width:768,height:1024},{width:1024,height:768},{width:1180,height:820},{width:1366,height:768},{width:1440,height:900},{width:390,height:844}];
+ for(const size of sizes){await page.setViewportSize(size);await fit();const start=page.getByRole('button',{name:'Buat profil pertamamu'});await start.scrollIntoViewIfNeeded();await expect(start).toBeInViewport();}
+ await two(page);
+ for(const size of sizes){await page.setViewportSize(size);await fit();await page.getByRole('button',{name:'Pengaturan audio'}).click();const panel=page.locator('#audio-panel');await expect(panel).toBeVisible();const bounds=await panel.boundingBox();expect(bounds).not.toBeNull();expect(bounds!.x).toBeGreaterThanOrEqual(0);expect(bounds!.x+bounds!.width).toBeLessThanOrEqual(size.width+1);await page.getByRole('button',{name:'Tutup audio'}).click();await card(page,'Adik Uji').click();await fit();const quest=page.locator('#start-learning');await quest.scrollIntoViewIfNeeded();await expect(quest).toBeInViewport();const settings=page.locator('.child-adult summary').filter({hasText:'Untuk orang tua · pengaturan & riwayat'});await settings.scrollIntoViewIfNeeded();await expect(settings).toBeInViewport();await page.getByRole('button',{name:/Ganti profil/}).click();}
+});
+
+
+test('CP09.1 R4 arena keeps full hero and opponent inside stage at phone tablet and laptop sizes',async({page})=>{
+ test.setTimeout(120000);await page.emulateMedia({reducedMotion:'reduce'});
+ const sizes=[{width:320,height:640},{width:390,height:844},{width:768,height:1024},{width:1024,height:768},{width:1366,height:768},{width:1440,height:900}];
+ const stage=page.locator('.rpg-battle .rpg-stage');
+ const check=async()=>{for(const size of sizes){
+  await page.setViewportSize(size);await expect(stage).toBeVisible();
+  await expect.poll(()=>stage.evaluate(el=>{
+   const bounds=el.getBoundingClientRect(),panel=el.parentElement!.getBoundingClientRect();
+   const hud=el.querySelector('.rpg-stage-hud')!.getBoundingClientRect();
+   const imgs=Array.from(el.querySelectorAll<HTMLImageElement>('.rpg-hero>img,.rpg-monster>img'));
+   return imgs.length===2&&Math.abs(panel.width-bounds.width)<=3&&document.documentElement.scrollWidth<=innerWidth+1&&imgs.every(img=>{
+    const r=img.getBoundingClientRect();return img.complete&&img.naturalWidth>0&&getComputedStyle(img).objectFit==='contain'&&r.width>40&&r.height>40&&r.top>=hud.bottom-1&&r.bottom<=bounds.bottom+1&&r.left>=bounds.left-1&&r.right<=bounds.right+1;
+   });
+  })).toBeTruthy();
+  const skip=page.getByRole('button',{name:'Lewati soal'});await skip.scrollIntoViewIfNeeded();await expect(skip).toBeInViewport();
+ }};
+ await first(page,'Arena Responsif',1);await page.getByRole('button',{name:'Mulai belajar',exact:true}).click();await page.getByRole('button',{name:'Mulai belajar',exact:true}).click();
+ await expect(page.locator('.rpg-battle')).toHaveAttribute('data-training','true');await check();
+ await page.getByRole('button',{name:'Simpan & kembali'}).click();await page.getByRole('button',{name:'Latihan bebas',exact:true}).click();
+ await expect(page.locator('.rpg-battle')).toHaveAttribute('data-training','false');await check();
+});
+
+test('CP09.2 SFX play once on a saved answer offline and respect mute and profile volume',async({page,context})=>{
+ test.setTimeout(90000);
+ await page.addInitScript(()=>{const starts:number[]=[];const proto=AudioBufferSourceNode.prototype,original=proto.start;proto.start=function(...args:Parameters<AudioBufferSourceNode['start']>){original.apply(this,args);if(!this.loop&&this.buffer)starts.push(Math.round(this.buffer.duration*1000));};Object.defineProperty(window,'__kkSfxStarts',{value:()=>starts.slice()});});
+ const stats=()=>page.evaluate(()=>(window as unknown as {__kkSfxStarts:()=>number[]}).__kkSfxStarts());
+ const open=()=>page.getByRole('button',{name:'Pengaturan audio'}).click(),close=()=>page.getByRole('button',{name:'Tutup audio'}).click();
+ await first(page,'Efek Uji',1);await page.getByRole('button',{name:'Mulai belajar',exact:true}).click();await page.waitForFunction(()=>!!navigator.serviceWorker.controller);await context.setOffline(true);
+ await open();await expect(page.locator('#sfx-volume')).toHaveValue('60');await page.locator('#sfx-volume').fill('45');await close();
+ await page.getByRole('button',{name:'Latihan bebas',exact:true}).click();await page.locator('.real-answers').getByRole('button',{name:'8',exact:true}).click();await expect(page.getByText('Jawabanmu tepat!',{exact:true})).toBeVisible();
+ await expect.poll(async()=>(await stats()).length,{timeout:8000}).toBe(3);const durations=await stats();expect(durations[0]).toBeCloseTo(860,-1);expect(durations[1]).toBeCloseTo(390,-1);expect(durations[2]).toBeCloseTo(370,-1);
+ await page.reload();await card(page,'Efek Uji').click();await page.getByRole('button',{name:'Lanjutkan latihan'}).click();await expect(page.getByText('Jawabanmu tepat!',{exact:true})).toBeVisible();await open();await expect(page.locator('#sfx-volume')).toHaveValue('45');await close();expect(await stats()).toEqual([]);
+ await page.getByRole('button',{name:'Lanjut',exact:true}).click();await page.getByRole('button',{name:'Lewati soal'}).click();await expect(page.getByText('Mari pelajari caranya.',{exact:true})).toBeVisible();expect(await stats()).toEqual([]);
+ await open();await page.getByLabel('Efek suara',{exact:true}).uncheck();await expect(page.locator('#sfx-volume')).toBeDisabled();await close();await page.getByRole('button',{name:'Lanjut',exact:true}).click();
+ await expect(page.getByText('Mari pelajari caranya.',{exact:true})).not.toBeVisible({timeout:10000});
+const readyAnswer=page.locator('#number-answer:enabled:visible, .real-answers button:enabled:visible').first();
+await expect(readyAnswer).toBeVisible({timeout:10000});
+await expect(readyAnswer).toBeEnabled();
+if(await readyAnswer.evaluate(el=>el.tagName==='INPUT')){
+  await readyAnswer.fill('0',{timeout:10000});
+  await page.getByRole('button',{name:'Periksa jawaban',exact:true}).click();
+}else{
+  await readyAnswer.click({timeout:10000});
+}
+ await expect(page.locator('.arena-feedback')).toBeVisible();await page.waitForTimeout(1300);expect(await stats()).toEqual([]);await context.setOffline(false);
 });
