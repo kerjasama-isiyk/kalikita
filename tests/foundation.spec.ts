@@ -59,7 +59,9 @@ test('final release uses local resources and retains profiles offline',async({pa
  const outside:string[]=[];page.on('request',r=>{const u=new URL(r.url());if(['http:','https:'].includes(u.protocol)&&u.origin!=='http://localhost:4173')outside.push(r.url());});
  await two(page);await page.waitForFunction(()=>!!navigator.serviceWorker.controller);await context.setOffline(true);await page.reload();
  await expect(card(page,'Adik Uji')).toBeVisible();await expect(card(page,'Kakak Uji')).toBeVisible();await family(page).click();
- await expect(page.getByText('v0.9.3-alpha · CP09.3',{exact:true})).toBeVisible();
+ await expect(page.getByText('v0.9.4-alpha · CP09.4',{exact:true})).toBeVisible();
+ await expect(page.locator('#family-info')).toContainText('4.600 soal tersedia · 50 topik.');
+ await expect(page.locator('#family-info')).toContainText('Ketuntasan formal tersedia untuk kelas 1, 2, 4, 5.');
  await page.waitForFunction(()=>Array.from(document.images).every(i=>i.complete&&i.naturalWidth>0));expect(outside).toEqual([]);await context.setOffline(false);
 });
 
