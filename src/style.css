@@ -60,3 +60,6 @@ button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{ou
 html[data-input="keyboard"] [tabindex="-1"]:focus{outline:2px solid #4338ca;outline-offset:4px}
 .mission-detail .secondary{width:100%;margin-top:8px}
 html[data-input="pointer"] [tabindex="-1"]:focus{outline:none}
+
+/* CP09.4 explicit persisted answer states; text and icon distinguish without colour. */
+.arena-feedback .feedback-title{display:block;font-size:clamp(18px,4vw,23px);line-height:1.25;font-weight:800}.feedback-title>span[aria-hidden]{display:inline-flex;justify-content:center;align-items:center;width:1.35em;height:1.35em;border:2px solid currentColor;border-radius:50%;line-height:1;margin-right:.15em}.arena-feedback[data-kind=retry]{background:#fff1f2;color:#9f1239;border-color:#e11d48}.arena-feedback[data-kind=assisted]{background:#fffbeb;color:#78350f;border-color:#d97706}.arena-feedback[data-kind=skipped]{background:#f1f5f9;color:#334155;border-color:#94a3b8}.arena-feedback[data-kind=retry] p,.arena-feedback[data-kind=skipped] p{overflow-wrap:anywhere}.arena-answer[data-state=retry]{border-color:#e11d48!important;background:#fff1f2!important;color:#9f1239!important}

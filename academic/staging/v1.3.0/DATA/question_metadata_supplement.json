@@ -1,0 +1,2690 @@
+[
+  {
+    "question_id": "AP-G2-C06-D01",
+    "content_version": "1.3.0-academic-supplement",
+    "bank": "diagnostic",
+    "quality_status": "candidate",
+    "release_status": "candidate_pending_human_and_runtime",
+    "competency_id": "G2-C06",
+    "fact_ids": [],
+    "recall_fact_id": null,
+    "difficulty": 1,
+    "equivalence_group_id": "b11c34f3d927b8e09f4d8a",
+    "canonical_task": [
+      "G2-C06",
+      "equal_parts",
+      "Roti dibagi menjadi dua bagian sama besar. Satu bagian disebut apa?"
+    ],
+    "representation": "text",
+    "strategy_tag": "equal_parts",
+    "allowed_purposes": [
+      "diagnostic"
+    ],
+    "hint_scoring": {
+      "1": "assisted",
+      "2": "assisted",
+      "3": "assisted_possible_reveal"
+    },
+    "answer_revealed": {
+      "hint_3": false,
+      "unknown_requires_assisted": true
+    },
+    "visual_runtime_gate": false,
+    "optional": false,
+    "hint_3_answer_reveal_status": "not_proven_no_reveal"
+  },
+  {
+    "question_id": "AP-G2-C06-D02",
+    "content_version": "1.3.0-academic-supplement",
+    "bank": "diagnostic",
+    "quality_status": "candidate",
+    "release_status": "candidate_pending_human_and_runtime",
+    "competency_id": "G2-C06",
+    "fact_ids": [],
+    "recall_fact_id": null,
+    "difficulty": 1,
+    "equivalence_group_id": "f447cb9710f626ce45fda4",
+    "canonical_task": [
+      "G2-C06",
+      "equal_parts",
+      "Kertas dibagi menjadi empat bagian sama besar. Satu bagian disebut apa?"
+    ],
+    "representation": "text",
+    "strategy_tag": "equal_parts",
+    "allowed_purposes": [
+      "diagnostic"
+    ],
+    "hint_scoring": {
+      "1": "assisted",
+      "2": "assisted",
+      "3": "assisted_possible_reveal"
+    },
+    "answer_revealed": {
+      "hint_3": false,
+      "unknown_requires_assisted": true
+    },
+    "visual_runtime_gate": false,
+    "optional": false,
+    "hint_3_answer_reveal_status": "not_proven_no_reveal"
+  },
+  {
+    "question_id": "AP-G2-C06-D03",
+    "content_version": "1.3.0-academic-supplement",
+    "bank": "diagnostic",
+    "quality_status": "candidate",
+    "release_status": "candidate_pending_human_and_runtime",
+    "competency_id": "G2-C06",
+    "fact_ids": [],
+    "recall_fact_id": null,
+    "difficulty": 2,
+    "equivalence_group_id": "098b699dfa0b687bb31a8f",
+    "canonical_task": [
+      "G2-C06",
+      "unequal_parts",
+      "Dua potong kue berbeda ukuran. Apakah masing-masing pasti setengah dari kue?"
+    ],
+    "representation": "text",
+    "strategy_tag": "unequal_parts",
+    "allowed_purposes": [
+      "diagnostic"
+    ],
+    "hint_scoring": {
+      "1": "assisted",
+      "2": "assisted",
+      "3": "assisted_possible_reveal"
+    },
+    "answer_revealed": {
+      "hint_3": false,
+      "unknown_requires_assisted": true
+    },
+    "visual_runtime_gate": false,
+    "optional": false,
+    "hint_3_answer_reveal_status": "not_proven_no_reveal"
+  },
+  {
+    "question_id": "AP-G2-C06-D04",
+    "content_version": "1.3.0-academic-supplement",
+    "bank": "diagnostic",
+    "quality_status": "candidate",
+    "release_status": "candidate_pending_human_and_runtime",
+    "competency_id": "G2-C06",
+    "fact_ids": [],
+    "recall_fact_id": null,
+    "difficulty": 2,
+    "equivalence_group_id": "54246b4526a5571f138ace",
+    "canonical_task": [
+      "G2-C06",
+      "whole_reconstruction",
+      "Separuh isi kantong adalah 4 kelereng. Berapa kelereng isi kantong semula?"
+    ],
+    "representation": "text",
+    "strategy_tag": "whole_reconstruction",
+    "allowed_purposes": [
+      "diagnostic"
+    ],
+    "hint_scoring": {
+      "1": "assisted",
+      "2": "assisted",
+      "3": "assisted_possible_reveal"
+    },
+    "answer_revealed": {
+      "hint_3": false,
+      "unknown_requires_assisted": true
+    },
+    "visual_runtime_gate": false,
+    "optional": false,
+    "hint_3_answer_reveal_status": "not_proven_no_reveal"
+  },
+  {
+    "question_id": "AP-G2-C06-D05",
+    "content_version": "1.3.0-academic-supplement",
+    "bank": "diagnostic",
+    "quality_status": "candidate",
+    "release_status": "candidate_pending_human_and_runtime",
+    "competency_id": "G2-C06",
+    "fact_ids": [],
+    "recall_fact_id": null,
+    "difficulty": 2,
+    "equivalence_group_id": "a0fdc3e297cf4237642bc7",
+    "canonical_task": [
+      "G2-C06",
+      "quarter_count",
+      "Empat anak berbagi 12 stiker sama banyak. Satu anak memperoleh bagian apa dari semua stiker?"
+    ],
+    "representation": "text",
+    "strategy_tag": "quarter_count",
+    "allowed_purposes": [
+      "diagnostic"
+    ],
+    "hint_scoring": {
+      "1": "assisted",
+      "2": "assisted",
+      "3": "assisted_possible_reveal"
+    },
+    "answer_revealed": {
+      "hint_3": false,
+      "unknown_requires_assisted": true
+    },
+    "visual_runtime_gate": false,
+    "optional": false,
+    "hint_3_answer_reveal_status": "not_proven_no_reveal"
+  },
+  {
+    "question_id": "AP-G2-C06-D06",
+    "content_version": "1.3.0-academic-supplement",
+    "bank": "diagnostic",
+    "quality_status": "candidate",
+    "release_status": "candidate_pending_human_and_runtime",
+    "competency_id": "G2-C06",
+    "fact_ids": [],
+    "recall_fact_id": null,
+    "difficulty": 3,
+    "equivalence_group_id": "3e3d702556e11645428c79",
+    "canonical_task": [
+      "G2-C06",
+      "compare_parts",
+      "Dua roti sama besar. Rani mendapat setengah roti, Bima mendapat seperempat roti. Siapa mendapat lebih banyak?"
+    ],
+    "representation": "text",
+    "strategy_tag": "compare_parts",
+    "allowed_purposes": [
+      "diagnostic"
+    ],
+    "hint_scoring": {
+      "1": "assisted",
+      "2": "assisted",
+      "3": "assisted_possible_reveal"
+    },
+    "answer_revealed": {
+      "hint_3": false,
+      "unknown_requires_assisted": true
+    },
+    "visual_runtime_gate": false,
+    "optional": false,
+    "hint_3_answer_reveal_status": "not_proven_no_reveal"
+  },
+  {
+    "question_id": "AP-G2-C06-D07",
+    "content_version": "1.3.0-academic-supplement",
+    "bank": "diagnostic",
+    "quality_status": "candidate",
+    "release_status": "candidate_pending_human_and_runtime",
+    "competency_id": "G2-C06",
+    "fact_ids": [],
+    "recall_fact_id": null,
+    "difficulty": 3,
+    "equivalence_group_id": "f2120604c86028b0e556ac",
+    "canonical_task": [
+      "G2-C06",
+      "whole_reconstruction",
+      "Seperempat jumlah pensil adalah 2 batang. Berapa jumlah pensil seluruhnya?"
+    ],
+    "representation": "text",
+    "strategy_tag": "whole_reconstruction",
+    "allowed_purposes": [
+      "diagnostic"
+    ],
+    "hint_scoring": {
+      "1": "assisted",
+      "2": "assisted",
+      "3": "assisted_possible_reveal"
+    },
+    "answer_revealed": {
+      "hint_3": false,
+      "unknown_requires_assisted": true
+    },
+    "visual_runtime_gate": false,
+    "optional": false,
+    "hint_3_answer_reveal_status": "not_proven_no_reveal"
+  },
+  {
+    "question_id": "AP-G2-C06-D08",
+    "content_version": "1.3.0-academic-supplement",
+    "bank": "diagnostic",
+    "quality_status": "candidate",
+    "release_status": "candidate_pending_human_and_runtime",
+    "competency_id": "G2-C06",
+    "fact_ids": [],
+    "recall_fact_id": null,
+    "difficulty": 3,
+    "equivalence_group_id": "347d866788a49953877f47",
+    "canonical_task": [
+      "G2-C06",
+      "combine_parts",
+      "Kue dipotong menjadi empat bagian sama besar. Dua potong sama dengan bagian apa?"
+    ],
+    "representation": "text",
+    "strategy_tag": "combine_parts",
+    "allowed_purposes": [
+      "diagnostic"
+    ],
+    "hint_scoring": {
+      "1": "assisted",
+      "2": "assisted",
+      "3": "assisted_possible_reveal"
+    },
+    "answer_revealed": {
+      "hint_3": false,
+      "unknown_requires_assisted": true
+    },
+    "visual_runtime_gate": false,
+    "optional": false,
+    "hint_3_answer_reveal_status": "not_proven_no_reveal"
+  },
+  {
+    "question_id": "AP-G2-C09-D01",
+    "content_version": "1.3.0-academic-supplement",
+    "bank": "diagnostic",
+    "quality_status": "candidate",
+    "release_status": "candidate_pending_human_and_runtime",
+    "competency_id": "G2-C09",
+    "fact_ids": [],
+    "recall_fact_id": null,
+    "difficulty": 1,
+    "equivalence_group_id": "5fc4ee38addbb921f4c0fa",
+    "canonical_task": [
+      "G2-C09",
+      "flat_space",
+      "Manakah yang merupakan bangun datar?"
+    ],
+    "representation": "text",
+    "strategy_tag": "flat_space",
+    "allowed_purposes": [
+      "diagnostic"
+    ],
+    "hint_scoring": {
+      "1": "assisted",
+      "2": "assisted",
+      "3": "assisted_possible_reveal"
+    },
+    "answer_revealed": {
+      "hint_3": false,
+      "unknown_requires_assisted": true
+    },
+    "visual_runtime_gate": false,
+    "optional": false,
+    "hint_3_answer_reveal_status": "not_proven_no_reveal"
+  },
+  {
+    "question_id": "AP-G2-C09-D02",
+    "content_version": "1.3.0-academic-supplement",
+    "bank": "diagnostic",
+    "quality_status": "candidate",
+    "release_status": "candidate_pending_human_and_runtime",
+    "competency_id": "G2-C09",
+    "fact_ids": [],
+    "recall_fact_id": null,
+    "difficulty": 1,
+    "equivalence_group_id": "d7d927a556928ba01c0615",
+    "canonical_task": [
+      "G2-C09",
+      "flat_space",
+      "Manakah yang merupakan bangun ruang?"
+    ],
+    "representation": "text",
+    "strategy_tag": "flat_space",
+    "allowed_purposes": [
+      "diagnostic"
+    ],
+    "hint_scoring": {
+      "1": "assisted",
+      "2": "assisted",
+      "3": "assisted_possible_reveal"
+    },
+    "answer_revealed": {
+      "hint_3": false,
+      "unknown_requires_assisted": true
+    },
+    "visual_runtime_gate": false,
+    "optional": false,
+    "hint_3_answer_reveal_status": "not_proven_no_reveal"
+  },
+  {
+    "question_id": "AP-G2-C09-D03",
+    "content_version": "1.3.0-academic-supplement",
+    "bank": "diagnostic",
+    "quality_status": "candidate",
+    "release_status": "candidate_pending_human_and_runtime",
+    "competency_id": "G2-C09",
+    "fact_ids": [],
+    "recall_fact_id": null,
+    "difficulty": 1,
+    "equivalence_group_id": "e7e3341c1a6e9e26358863",
+    "canonical_task": [
+      "G2-C09",
+      "object_shape",
+      "Kaleng minuman berbentuk seperti apa?"
+    ],
+    "representation": "text",
+    "strategy_tag": "object_shape",
+    "allowed_purposes": [
+      "diagnostic"
+    ],
+    "hint_scoring": {
+      "1": "assisted",
+      "2": "assisted",
+      "3": "assisted_possible_reveal"
+    },
+    "answer_revealed": {
+      "hint_3": false,
+      "unknown_requires_assisted": true
+    },
+    "visual_runtime_gate": false,
+    "optional": false,
+    "hint_3_answer_reveal_status": "not_proven_no_reveal"
+  },
+  {
+    "question_id": "AP-G2-C09-D04",
+    "content_version": "1.3.0-academic-supplement",
+    "bank": "diagnostic",
+    "quality_status": "candidate",
+    "release_status": "candidate_pending_human_and_runtime",
+    "competency_id": "G2-C09",
+    "fact_ids": [],
+    "recall_fact_id": null,
+    "difficulty": 2,
+    "equivalence_group_id": "561a4619fe07e0ba28b55c",
+    "canonical_task": [
+      "G2-C09",
+      "properties",
+      "Bangun ruang mana yang dapat menggelinding ke berbagai arah tanpa sisi datar?"
+    ],
+    "representation": "text",
+    "strategy_tag": "properties",
+    "allowed_purposes": [
+      "diagnostic"
+    ],
+    "hint_scoring": {
+      "1": "assisted",
+      "2": "assisted",
+      "3": "assisted_possible_reveal"
+    },
+    "answer_revealed": {
+      "hint_3": false,
+      "unknown_requires_assisted": true
+    },
+    "visual_runtime_gate": false,
+    "optional": false,
+    "hint_3_answer_reveal_status": "not_proven_no_reveal"
+  },
+  {
+    "question_id": "AP-G2-C09-D05",
+    "content_version": "1.3.0-academic-supplement",
+    "bank": "diagnostic",
+    "quality_status": "candidate",
+    "release_status": "candidate_pending_human_and_runtime",
+    "competency_id": "G2-C09",
+    "fact_ids": [],
+    "recall_fact_id": null,
+    "difficulty": 2,
+    "equivalence_group_id": "20ba7faa800eefec91f689",
+    "canonical_task": [
+      "G2-C09",
+      "properties",
+      "Berapa sudut pada sebuah persegi panjang?"
+    ],
+    "representation": "text",
+    "strategy_tag": "properties",
+    "allowed_purposes": [
+      "diagnostic"
+    ],
+    "hint_scoring": {
+      "1": "assisted",
+      "2": "assisted",
+      "3": "assisted_possible_reveal"
+    },
+    "answer_revealed": {
+      "hint_3": false,
+      "unknown_requires_assisted": true
+    },
+    "visual_runtime_gate": false,
+    "optional": false,
+    "hint_3_answer_reveal_status": "not_proven_no_reveal"
+  },
+  {
+    "question_id": "AP-G2-C09-D06",
+    "content_version": "1.3.0-academic-supplement",
+    "bank": "diagnostic",
+    "quality_status": "candidate",
+    "release_status": "candidate_pending_human_and_runtime",
+    "competency_id": "G2-C09",
+    "fact_ids": [],
+    "recall_fact_id": null,
+    "difficulty": 2,
+    "equivalence_group_id": "2eab0805fb5e0d2e24b1c3",
+    "canonical_task": [
+      "G2-C09",
+      "properties",
+      "Manakah yang memiliki lebih banyak sisi lurus: segitiga atau persegi panjang?"
+    ],
+    "representation": "text",
+    "strategy_tag": "properties",
+    "allowed_purposes": [
+      "diagnostic"
+    ],
+    "hint_scoring": {
+      "1": "assisted",
+      "2": "assisted",
+      "3": "assisted_possible_reveal"
+    },
+    "answer_revealed": {
+      "hint_3": false,
+      "unknown_requires_assisted": true
+    },
+    "visual_runtime_gate": false,
+    "optional": false,
+    "hint_3_answer_reveal_status": "not_proven_no_reveal"
+  },
+  {
+    "question_id": "AP-G2-C09-D07",
+    "content_version": "1.3.0-academic-supplement",
+    "bank": "diagnostic",
+    "quality_status": "candidate",
+    "release_status": "candidate_pending_human_and_runtime",
+    "competency_id": "G2-C09",
+    "fact_ids": [],
+    "recall_fact_id": null,
+    "difficulty": 3,
+    "equivalence_group_id": "2cfd9935fbdd7890c7a876",
+    "canonical_task": [
+      "G2-C09",
+      "decomposition",
+      "Persegi dipotong dari satu sudut ke sudut yang berseberangan. Terbentuk dua bangun apa?"
+    ],
+    "representation": "text",
+    "strategy_tag": "decomposition",
+    "allowed_purposes": [
+      "diagnostic"
+    ],
+    "hint_scoring": {
+      "1": "assisted",
+      "2": "assisted",
+      "3": "assisted_possible_reveal"
+    },
+    "answer_revealed": {
+      "hint_3": false,
+      "unknown_requires_assisted": true
+    },
+    "visual_runtime_gate": false,
+    "optional": false,
+    "hint_3_answer_reveal_status": "not_proven_no_reveal"
+  },
+  {
+    "question_id": "AP-G2-C09-D08",
+    "content_version": "1.3.0-academic-supplement",
+    "bank": "diagnostic",
+    "quality_status": "candidate",
+    "release_status": "candidate_pending_human_and_runtime",
+    "competency_id": "G2-C09",
+    "fact_ids": [],
+    "recall_fact_id": null,
+    "difficulty": 3,
+    "equivalence_group_id": "7925056340721fff953f2e",
+    "canonical_task": [
+      "G2-C09",
+      "properties",
+      "Apa ciri yang sama pada persegi dan persegi panjang?"
+    ],
+    "representation": "text",
+    "strategy_tag": "properties",
+    "allowed_purposes": [
+      "diagnostic"
+    ],
+    "hint_scoring": {
+      "1": "assisted",
+      "2": "assisted",
+      "3": "assisted_possible_reveal"
+    },
+    "answer_revealed": {
+      "hint_3": false,
+      "unknown_requires_assisted": true
+    },
+    "visual_runtime_gate": false,
+    "optional": false,
+    "hint_3_answer_reveal_status": "not_proven_no_reveal"
+  },
+  {
+    "question_id": "AP-G2-C10-D01",
+    "content_version": "1.3.0-academic-supplement",
+    "bank": "diagnostic",
+    "quality_status": "candidate",
+    "release_status": "candidate_pending_human_and_runtime",
+    "competency_id": "G2-C10",
+    "fact_ids": [],
+    "recall_fact_id": null,
+    "difficulty": 1,
+    "equivalence_group_id": "607284adec95ba386f618e",
+    "canonical_task": [
+      "G2-C10",
+      "direct",
+      "Dita memasukkan tas ke lemari lalu menutup pintunya. Di mana tas sekarang?"
+    ],
+    "representation": "text",
+    "strategy_tag": "direct",
+    "allowed_purposes": [
+      "diagnostic"
+    ],
+    "hint_scoring": {
+      "1": "assisted",
+      "2": "assisted",
+      "3": "assisted_possible_reveal"
+    },
+    "answer_revealed": {
+      "hint_3": false,
+      "unknown_requires_assisted": true
+    },
+    "visual_runtime_gate": false,
+    "optional": false,
+    "hint_3_answer_reveal_status": "not_proven_no_reveal"
+  },
+  {
+    "question_id": "AP-G2-C10-D02",
+    "content_version": "1.3.0-academic-supplement",
+    "bank": "diagnostic",
+    "quality_status": "candidate",
+    "release_status": "candidate_pending_human_and_runtime",
+    "competency_id": "G2-C10",
+    "fact_ids": [],
+    "recall_fact_id": null,
+    "difficulty": 1,
+    "equivalence_group_id": "a9588909a5132b2bad7bf5",
+    "canonical_task": [
+      "G2-C10",
+      "direct",
+      "Nina membawa sepatu keluar rumah dan menaruhnya di teras. Di mana sepatu terhadap rumah?"
+    ],
+    "representation": "text",
+    "strategy_tag": "direct",
+    "allowed_purposes": [
+      "diagnostic"
+    ],
+    "hint_scoring": {
+      "1": "assisted",
+      "2": "assisted",
+      "3": "assisted_possible_reveal"
+    },
+    "answer_revealed": {
+      "hint_3": false,
+      "unknown_requires_assisted": true
+    },
+    "visual_runtime_gate": false,
+    "optional": false,
+    "hint_3_answer_reveal_status": "not_proven_no_reveal"
+  },
+  {
+    "question_id": "AP-G2-C10-D03",
+    "content_version": "1.3.0-academic-supplement",
+    "bank": "diagnostic",
+    "quality_status": "candidate",
+    "release_status": "candidate_pending_human_and_runtime",
+    "competency_id": "G2-C10",
+    "fact_ids": [],
+    "recall_fact_id": null,
+    "difficulty": 2,
+    "equivalence_group_id": "58abb223fd8ce279e3e1b1",
+    "canonical_task": [
+      "G2-C10",
+      "between",
+      "Urutan dari kiri ke kanan: apel, pisang, jeruk. Buah apa di tengah?"
+    ],
+    "representation": "text",
+    "strategy_tag": "between",
+    "allowed_purposes": [
+      "diagnostic"
+    ],
+    "hint_scoring": {
+      "1": "assisted",
+      "2": "assisted",
+      "3": "assisted_possible_reveal"
+    },
+    "answer_revealed": {
+      "hint_3": false,
+      "unknown_requires_assisted": true
+    },
+    "visual_runtime_gate": false,
+    "optional": false,
+    "hint_3_answer_reveal_status": "not_proven_no_reveal"
+  },
+  {
+    "question_id": "AP-G2-C10-D04",
+    "content_version": "1.3.0-academic-supplement",
+    "bank": "diagnostic",
+    "quality_status": "candidate",
+    "release_status": "candidate_pending_human_and_runtime",
+    "competency_id": "G2-C10",
+    "fact_ids": [],
+    "recall_fact_id": null,
+    "difficulty": 2,
+    "equivalence_group_id": "555dec95f76d84748f37a9",
+    "canonical_task": [
+      "G2-C10",
+      "two_relations",
+      "Roti ada di atas piring. Piring ada di atas meja. Benda mana paling atas?"
+    ],
+    "representation": "text",
+    "strategy_tag": "two_relations",
+    "allowed_purposes": [
+      "diagnostic"
+    ],
+    "hint_scoring": {
+      "1": "assisted",
+      "2": "assisted",
+      "3": "assisted_possible_reveal"
+    },
+    "answer_revealed": {
+      "hint_3": false,
+      "unknown_requires_assisted": true
+    },
+    "visual_runtime_gate": false,
+    "optional": false,
+    "hint_3_answer_reveal_status": "not_proven_no_reveal"
+  },
+  {
+    "question_id": "AP-G2-C10-D05",
+    "content_version": "1.3.0-academic-supplement",
+    "bank": "diagnostic",
+    "quality_status": "candidate",
+    "release_status": "candidate_pending_human_and_runtime",
+    "competency_id": "G2-C10",
+    "fact_ids": [],
+    "recall_fact_id": null,
+    "difficulty": 2,
+    "equivalence_group_id": "dd5d0be167ceeeb7ba09a6",
+    "canonical_task": [
+      "G2-C10",
+      "order",
+      "Tiga anak menghadap papan tulis. Urutan dari depan ke belakang: Rani, Budi, Sita. Siapa paling belakang?"
+    ],
+    "representation": "text",
+    "strategy_tag": "order",
+    "allowed_purposes": [
+      "diagnostic"
+    ],
+    "hint_scoring": {
+      "1": "assisted",
+      "2": "assisted",
+      "3": "assisted_possible_reveal"
+    },
+    "answer_revealed": {
+      "hint_3": false,
+      "unknown_requires_assisted": true
+    },
+    "visual_runtime_gate": false,
+    "optional": false,
+    "hint_3_answer_reveal_status": "not_proven_no_reveal"
+  },
+  {
+    "question_id": "AP-G2-C10-D06",
+    "content_version": "1.3.0-academic-supplement",
+    "bank": "diagnostic",
+    "quality_status": "candidate",
+    "release_status": "candidate_pending_human_and_runtime",
+    "competency_id": "G2-C10",
+    "fact_ids": [],
+    "recall_fact_id": null,
+    "difficulty": 3,
+    "equivalence_group_id": "fe26026b8f5e540fe9560b",
+    "canonical_task": [
+      "G2-C10",
+      "two_relations",
+      "Dari kiri ke kanan: bola, kotak, buku. Benda mana di kanan bola sekaligus di kiri buku?"
+    ],
+    "representation": "text",
+    "strategy_tag": "two_relations",
+    "allowed_purposes": [
+      "diagnostic"
+    ],
+    "hint_scoring": {
+      "1": "assisted",
+      "2": "assisted",
+      "3": "assisted_possible_reveal"
+    },
+    "answer_revealed": {
+      "hint_3": false,
+      "unknown_requires_assisted": true
+    },
+    "visual_runtime_gate": false,
+    "optional": false,
+    "hint_3_answer_reveal_status": "not_proven_no_reveal"
+  },
+  {
+    "question_id": "AP-G2-C10-D07",
+    "content_version": "1.3.0-academic-supplement",
+    "bank": "diagnostic",
+    "quality_status": "candidate",
+    "release_status": "candidate_pending_human_and_runtime",
+    "competency_id": "G2-C10",
+    "fact_ids": [],
+    "recall_fact_id": null,
+    "difficulty": 3,
+    "equivalence_group_id": "a6700eb55b38f042050467",
+    "canonical_task": [
+      "G2-C10",
+      "order",
+      "Dari bawah ke atas: buku merah, buku biru, buku hijau. Buku mana tepat di bawah buku hijau?"
+    ],
+    "representation": "text",
+    "strategy_tag": "order",
+    "allowed_purposes": [
+      "diagnostic"
+    ],
+    "hint_scoring": {
+      "1": "assisted",
+      "2": "assisted",
+      "3": "assisted_possible_reveal"
+    },
+    "answer_revealed": {
+      "hint_3": false,
+      "unknown_requires_assisted": true
+    },
+    "visual_runtime_gate": false,
+    "optional": false,
+    "hint_3_answer_reveal_status": "not_proven_no_reveal"
+  },
+  {
+    "question_id": "AP-G2-C10-D08",
+    "content_version": "1.3.0-academic-supplement",
+    "bank": "diagnostic",
+    "quality_status": "candidate",
+    "release_status": "candidate_pending_human_and_runtime",
+    "competency_id": "G2-C10",
+    "fact_ids": [],
+    "recall_fact_id": null,
+    "difficulty": 3,
+    "equivalence_group_id": "22bf9dd7631dbbe9b1a0bb",
+    "canonical_task": [
+      "G2-C10",
+      "movement",
+      "Dari posisi tengah, Raka melangkah satu kali ke kanan lalu satu kali ke kiri. Di mana ia sekarang?"
+    ],
+    "representation": "text",
+    "strategy_tag": "movement",
+    "allowed_purposes": [
+      "diagnostic"
+    ],
+    "hint_scoring": {
+      "1": "assisted",
+      "2": "assisted",
+      "3": "assisted_possible_reveal"
+    },
+    "answer_revealed": {
+      "hint_3": false,
+      "unknown_requires_assisted": true
+    },
+    "visual_runtime_gate": false,
+    "optional": false,
+    "hint_3_answer_reveal_status": "not_proven_no_reveal"
+  },
+  {
+    "question_id": "AP-G2-C06-P01",
+    "content_version": "1.3.0-academic-supplement",
+    "bank": "practice",
+    "quality_status": "candidate",
+    "release_status": "candidate_pending_human_and_runtime",
+    "competency_id": "G2-C06",
+    "fact_ids": [],
+    "recall_fact_id": null,
+    "difficulty": 1,
+    "equivalence_group_id": "1b7c491a107926080ec97f",
+    "canonical_task": [
+      "G2-C06",
+      "equal_parts",
+      "Pita dipotong menjadi 2 bagian sama panjang. Apa nama satu potongan dari pita utuh?"
+    ],
+    "representation": "text",
+    "strategy_tag": "equal_parts",
+    "allowed_purposes": [
+      "practice",
+      "reinforcement",
+      "remediation"
+    ],
+    "hint_scoring": {
+      "1": "assisted",
+      "2": "assisted",
+      "3": "assisted_possible_reveal"
+    },
+    "answer_revealed": {
+      "hint_3": false,
+      "unknown_requires_assisted": true
+    },
+    "visual_runtime_gate": false,
+    "optional": false,
+    "hint_3_answer_reveal_status": "not_proven_no_reveal"
+  },
+  {
+    "question_id": "AP-G2-C06-P02",
+    "content_version": "1.3.0-academic-supplement",
+    "bank": "practice",
+    "quality_status": "candidate",
+    "release_status": "candidate_pending_human_and_runtime",
+    "competency_id": "G2-C06",
+    "fact_ids": [],
+    "recall_fact_id": null,
+    "difficulty": 2,
+    "equivalence_group_id": "9c9e725bcc60f503e679f7",
+    "canonical_task": [
+      "G2-C06",
+      "unequal_parts",
+      "Sebuah apel dipotong menjadi empat bagian yang tidak sama besar. Apakah setiap bagian pasti seperempat?"
+    ],
+    "representation": "text",
+    "strategy_tag": "unequal_parts",
+    "allowed_purposes": [
+      "practice",
+      "reinforcement",
+      "remediation"
+    ],
+    "hint_scoring": {
+      "1": "assisted",
+      "2": "assisted",
+      "3": "assisted_possible_reveal"
+    },
+    "answer_revealed": {
+      "hint_3": false,
+      "unknown_requires_assisted": true
+    },
+    "visual_runtime_gate": false,
+    "optional": false,
+    "hint_3_answer_reveal_status": "not_proven_no_reveal"
+  },
+  {
+    "question_id": "AP-G2-C06-P03",
+    "content_version": "1.3.0-academic-supplement",
+    "bank": "practice",
+    "quality_status": "candidate",
+    "release_status": "candidate_pending_human_and_runtime",
+    "competency_id": "G2-C06",
+    "fact_ids": [],
+    "recall_fact_id": null,
+    "difficulty": 2,
+    "equivalence_group_id": "c5eaa8a8ea7e5d422a8aab",
+    "canonical_task": [
+      "G2-C06",
+      "compare_parts",
+      "Dua kertas sama besar. Mana bagian lebih kecil: setengah atau seperempat?"
+    ],
+    "representation": "text",
+    "strategy_tag": "compare_parts",
+    "allowed_purposes": [
+      "practice",
+      "reinforcement",
+      "remediation"
+    ],
+    "hint_scoring": {
+      "1": "assisted",
+      "2": "assisted",
+      "3": "assisted_possible_reveal"
+    },
+    "answer_revealed": {
+      "hint_3": false,
+      "unknown_requires_assisted": true
+    },
+    "visual_runtime_gate": false,
+    "optional": false,
+    "hint_3_answer_reveal_status": "not_proven_no_reveal"
+  },
+  {
+    "question_id": "AP-G2-C06-P04",
+    "content_version": "1.3.0-academic-supplement",
+    "bank": "practice",
+    "quality_status": "candidate",
+    "release_status": "candidate_pending_human_and_runtime",
+    "competency_id": "G2-C06",
+    "fact_ids": [],
+    "recall_fact_id": null,
+    "difficulty": 3,
+    "equivalence_group_id": "71dfe297e98342e25f172a",
+    "canonical_task": [
+      "G2-C06",
+      "whole_reconstruction",
+      "Setengah jumlah balon adalah 6. Berapa balon semuanya?"
+    ],
+    "representation": "text",
+    "strategy_tag": "whole_reconstruction",
+    "allowed_purposes": [
+      "practice",
+      "reinforcement",
+      "remediation"
+    ],
+    "hint_scoring": {
+      "1": "assisted",
+      "2": "assisted",
+      "3": "assisted_possible_reveal"
+    },
+    "answer_revealed": {
+      "hint_3": false,
+      "unknown_requires_assisted": true
+    },
+    "visual_runtime_gate": false,
+    "optional": false,
+    "hint_3_answer_reveal_status": "not_proven_no_reveal"
+  },
+  {
+    "question_id": "AP-G2-C06-P05",
+    "content_version": "1.3.0-academic-supplement",
+    "bank": "practice",
+    "quality_status": "candidate",
+    "release_status": "candidate_pending_human_and_runtime",
+    "competency_id": "G2-C06",
+    "fact_ids": [],
+    "recall_fact_id": null,
+    "difficulty": 3,
+    "equivalence_group_id": "0e78e8a8e0a73a65fcdac7",
+    "canonical_task": [
+      "G2-C06",
+      "combine_parts",
+      "Empat bagian sama besar membentuk satu pizza. Berapa bagian untuk membentuk setengah pizza?"
+    ],
+    "representation": "text",
+    "strategy_tag": "combine_parts",
+    "allowed_purposes": [
+      "practice",
+      "reinforcement",
+      "remediation"
+    ],
+    "hint_scoring": {
+      "1": "assisted",
+      "2": "assisted",
+      "3": "assisted_possible_reveal"
+    },
+    "answer_revealed": {
+      "hint_3": false,
+      "unknown_requires_assisted": true
+    },
+    "visual_runtime_gate": false,
+    "optional": false,
+    "hint_3_answer_reveal_status": "not_proven_no_reveal"
+  },
+  {
+    "question_id": "AP-G2-C10-P01",
+    "content_version": "1.3.0-academic-supplement",
+    "bank": "practice",
+    "quality_status": "candidate",
+    "release_status": "candidate_pending_human_and_runtime",
+    "competency_id": "G2-C10",
+    "fact_ids": [],
+    "recall_fact_id": null,
+    "difficulty": 1,
+    "equivalence_group_id": "74ae514e7695c53daca911",
+    "canonical_task": [
+      "G2-C10",
+      "between",
+      "Dari kiri ke kanan ada cangkir, mangkuk, dan botol. Mana yang di tengah?"
+    ],
+    "representation": "text",
+    "strategy_tag": "between",
+    "allowed_purposes": [
+      "practice",
+      "reinforcement",
+      "remediation"
+    ],
+    "hint_scoring": {
+      "1": "assisted",
+      "2": "assisted",
+      "3": "assisted_possible_reveal"
+    },
+    "answer_revealed": {
+      "hint_3": false,
+      "unknown_requires_assisted": true
+    },
+    "visual_runtime_gate": false,
+    "optional": false,
+    "hint_3_answer_reveal_status": "not_proven_no_reveal"
+  },
+  {
+    "question_id": "AP-G2-C10-P02",
+    "content_version": "1.3.0-academic-supplement",
+    "bank": "practice",
+    "quality_status": "candidate",
+    "release_status": "candidate_pending_human_and_runtime",
+    "competency_id": "G2-C10",
+    "fact_ids": [],
+    "recall_fact_id": null,
+    "difficulty": 1,
+    "equivalence_group_id": "89ec6525a8bd358f6403c2",
+    "canonical_task": [
+      "G2-C10",
+      "direct",
+      "Kucing masuk ke kardus dan tidur di sana. Di mana kucing sekarang?"
+    ],
+    "representation": "text",
+    "strategy_tag": "direct",
+    "allowed_purposes": [
+      "practice",
+      "reinforcement",
+      "remediation"
+    ],
+    "hint_scoring": {
+      "1": "assisted",
+      "2": "assisted",
+      "3": "assisted_possible_reveal"
+    },
+    "answer_revealed": {
+      "hint_3": false,
+      "unknown_requires_assisted": true
+    },
+    "visual_runtime_gate": false,
+    "optional": false,
+    "hint_3_answer_reveal_status": "not_proven_no_reveal"
+  },
+  {
+    "question_id": "AP-G2-C10-P03",
+    "content_version": "1.3.0-academic-supplement",
+    "bank": "practice",
+    "quality_status": "candidate",
+    "release_status": "candidate_pending_human_and_runtime",
+    "competency_id": "G2-C10",
+    "fact_ids": [],
+    "recall_fact_id": null,
+    "difficulty": 2,
+    "equivalence_group_id": "28d4f35ef5b74c3962f73a",
+    "canonical_task": [
+      "G2-C10",
+      "two_relations",
+      "Topi ada di atas boneka. Boneka ada di atas kursi. Benda mana paling bawah?"
+    ],
+    "representation": "text",
+    "strategy_tag": "two_relations",
+    "allowed_purposes": [
+      "practice",
+      "reinforcement",
+      "remediation"
+    ],
+    "hint_scoring": {
+      "1": "assisted",
+      "2": "assisted",
+      "3": "assisted_possible_reveal"
+    },
+    "answer_revealed": {
+      "hint_3": false,
+      "unknown_requires_assisted": true
+    },
+    "visual_runtime_gate": false,
+    "optional": false,
+    "hint_3_answer_reveal_status": "not_proven_no_reveal"
+  },
+  {
+    "question_id": "AP-G2-C10-P04",
+    "content_version": "1.3.0-academic-supplement",
+    "bank": "practice",
+    "quality_status": "candidate",
+    "release_status": "candidate_pending_human_and_runtime",
+    "competency_id": "G2-C10",
+    "fact_ids": [],
+    "recall_fact_id": null,
+    "difficulty": 2,
+    "equivalence_group_id": "d76bff11f404cdbd4bc151",
+    "canonical_task": [
+      "G2-C10",
+      "order",
+      "Dari depan ke belakang: bus, mobil, sepeda. Kendaraan mana tepat di belakang bus?"
+    ],
+    "representation": "text",
+    "strategy_tag": "order",
+    "allowed_purposes": [
+      "practice",
+      "reinforcement",
+      "remediation"
+    ],
+    "hint_scoring": {
+      "1": "assisted",
+      "2": "assisted",
+      "3": "assisted_possible_reveal"
+    },
+    "answer_revealed": {
+      "hint_3": false,
+      "unknown_requires_assisted": true
+    },
+    "visual_runtime_gate": false,
+    "optional": false,
+    "hint_3_answer_reveal_status": "not_proven_no_reveal"
+  },
+  {
+    "question_id": "AP-G2-C10-P05",
+    "content_version": "1.3.0-academic-supplement",
+    "bank": "practice",
+    "quality_status": "candidate",
+    "release_status": "candidate_pending_human_and_runtime",
+    "competency_id": "G2-C10",
+    "fact_ids": [],
+    "recall_fact_id": null,
+    "difficulty": 2,
+    "equivalence_group_id": "0306bbe6aca856e095a169",
+    "canonical_task": [
+      "G2-C10",
+      "two_relations",
+      "Dari kiri ke kanan: pensil, penggaris, penghapus. Mana di kiri penghapus dan kanan pensil?"
+    ],
+    "representation": "text",
+    "strategy_tag": "two_relations",
+    "allowed_purposes": [
+      "practice",
+      "reinforcement",
+      "remediation"
+    ],
+    "hint_scoring": {
+      "1": "assisted",
+      "2": "assisted",
+      "3": "assisted_possible_reveal"
+    },
+    "answer_revealed": {
+      "hint_3": false,
+      "unknown_requires_assisted": true
+    },
+    "visual_runtime_gate": false,
+    "optional": false,
+    "hint_3_answer_reveal_status": "not_proven_no_reveal"
+  },
+  {
+    "question_id": "AP-G2-C10-P06",
+    "content_version": "1.3.0-academic-supplement",
+    "bank": "practice",
+    "quality_status": "candidate",
+    "release_status": "candidate_pending_human_and_runtime",
+    "competency_id": "G2-C10",
+    "fact_ids": [],
+    "recall_fact_id": null,
+    "difficulty": 3,
+    "equivalence_group_id": "e92c0bf72abdc5b6f78d0e",
+    "canonical_task": [
+      "G2-C10",
+      "movement",
+      "Dina berdiri di kotak tengah. Ia maju satu langkah, lalu maju satu langkah lagi. Ia telah bergerak ke arah mana?"
+    ],
+    "representation": "text",
+    "strategy_tag": "movement",
+    "allowed_purposes": [
+      "practice",
+      "reinforcement",
+      "remediation"
+    ],
+    "hint_scoring": {
+      "1": "assisted",
+      "2": "assisted",
+      "3": "assisted_possible_reveal"
+    },
+    "answer_revealed": {
+      "hint_3": false,
+      "unknown_requires_assisted": true
+    },
+    "visual_runtime_gate": false,
+    "optional": false,
+    "hint_3_answer_reveal_status": "not_proven_no_reveal"
+  },
+  {
+    "question_id": "AP-G2-C10-P07",
+    "content_version": "1.3.0-academic-supplement",
+    "bank": "practice",
+    "quality_status": "candidate",
+    "release_status": "candidate_pending_human_and_runtime",
+    "competency_id": "G2-C10",
+    "fact_ids": [],
+    "recall_fact_id": null,
+    "difficulty": 2,
+    "equivalence_group_id": "b2aa9460147bb67b45fc69",
+    "canonical_task": [
+      "G2-C10",
+      "containment",
+      "Bola ada di dalam tas, tas ada di dalam lemari. Apakah bola juga ada di dalam lemari?"
+    ],
+    "representation": "text",
+    "strategy_tag": "containment",
+    "allowed_purposes": [
+      "practice",
+      "reinforcement",
+      "remediation"
+    ],
+    "hint_scoring": {
+      "1": "assisted",
+      "2": "assisted",
+      "3": "assisted_possible_reveal"
+    },
+    "answer_revealed": {
+      "hint_3": false,
+      "unknown_requires_assisted": true
+    },
+    "visual_runtime_gate": false,
+    "optional": false,
+    "hint_3_answer_reveal_status": "not_proven_no_reveal"
+  },
+  {
+    "question_id": "AP-G2-C10-P08",
+    "content_version": "1.3.0-academic-supplement",
+    "bank": "practice",
+    "quality_status": "candidate",
+    "release_status": "candidate_pending_human_and_runtime",
+    "competency_id": "G2-C10",
+    "fact_ids": [],
+    "recall_fact_id": null,
+    "difficulty": 3,
+    "equivalence_group_id": "d2681c8df18cd1447d0c92",
+    "canonical_task": [
+      "G2-C10",
+      "order",
+      "Dari bawah ke atas: balok A, balok B, balok C. Balok mana tepat di atas A?"
+    ],
+    "representation": "text",
+    "strategy_tag": "order",
+    "allowed_purposes": [
+      "practice",
+      "reinforcement",
+      "remediation"
+    ],
+    "hint_scoring": {
+      "1": "assisted",
+      "2": "assisted",
+      "3": "assisted_possible_reveal"
+    },
+    "answer_revealed": {
+      "hint_3": false,
+      "unknown_requires_assisted": true
+    },
+    "visual_runtime_gate": false,
+    "optional": false,
+    "hint_3_answer_reveal_status": "not_proven_no_reveal"
+  },
+  {
+    "question_id": "AP-G5-C13-P01",
+    "content_version": "1.3.0-academic-supplement",
+    "bank": "practice",
+    "quality_status": "candidate",
+    "release_status": "candidate_pending_human_and_runtime",
+    "competency_id": "G5-C13",
+    "fact_ids": [],
+    "recall_fact_id": null,
+    "difficulty": 1,
+    "equivalence_group_id": "2d71eca2fd12b37364e01a",
+    "canonical_task": [
+      "G5-C13",
+      "solid_properties",
+      "Berapa jumlah sisi datar pada kubus?"
+    ],
+    "representation": "text",
+    "strategy_tag": "solid_properties",
+    "allowed_purposes": [
+      "practice",
+      "reinforcement",
+      "remediation"
+    ],
+    "hint_scoring": {
+      "1": "assisted",
+      "2": "assisted",
+      "3": "assisted_possible_reveal"
+    },
+    "answer_revealed": {
+      "hint_3": false,
+      "unknown_requires_assisted": true
+    },
+    "visual_runtime_gate": false,
+    "optional": false,
+    "hint_3_answer_reveal_status": "not_proven_no_reveal"
+  },
+  {
+    "question_id": "AP-G5-C13-P02",
+    "content_version": "1.3.0-academic-supplement",
+    "bank": "practice",
+    "quality_status": "candidate",
+    "release_status": "candidate_pending_human_and_runtime",
+    "competency_id": "G5-C13",
+    "fact_ids": [],
+    "recall_fact_id": null,
+    "difficulty": 1,
+    "equivalence_group_id": "2fc6cc0b876c852429894d",
+    "canonical_task": [
+      "G5-C13",
+      "solid_properties",
+      "Berapa jumlah rusuk balok?"
+    ],
+    "representation": "text",
+    "strategy_tag": "solid_properties",
+    "allowed_purposes": [
+      "practice",
+      "reinforcement",
+      "remediation"
+    ],
+    "hint_scoring": {
+      "1": "assisted",
+      "2": "assisted",
+      "3": "assisted_possible_reveal"
+    },
+    "answer_revealed": {
+      "hint_3": false,
+      "unknown_requires_assisted": true
+    },
+    "visual_runtime_gate": false,
+    "optional": false,
+    "hint_3_answer_reveal_status": "not_proven_no_reveal"
+  },
+  {
+    "question_id": "AP-G5-C13-P03",
+    "content_version": "1.3.0-academic-supplement",
+    "bank": "practice",
+    "quality_status": "candidate",
+    "release_status": "candidate_pending_human_and_runtime",
+    "competency_id": "G5-C13",
+    "fact_ids": [],
+    "recall_fact_id": null,
+    "difficulty": 2,
+    "equivalence_group_id": "90e753b78db1968b6b2631",
+    "canonical_task": [
+      "G5-C13",
+      "solid_properties",
+      "Apa perbedaan utama kubus dan balok pada panjang rusuk?"
+    ],
+    "representation": "text",
+    "strategy_tag": "solid_properties",
+    "allowed_purposes": [
+      "practice",
+      "reinforcement",
+      "remediation"
+    ],
+    "hint_scoring": {
+      "1": "assisted",
+      "2": "assisted",
+      "3": "assisted_possible_reveal"
+    },
+    "answer_revealed": {
+      "hint_3": false,
+      "unknown_requires_assisted": true
+    },
+    "visual_runtime_gate": false,
+    "optional": false,
+    "hint_3_answer_reveal_status": "not_proven_no_reveal"
+  },
+  {
+    "question_id": "AP-G5-C13-P04",
+    "content_version": "1.3.0-academic-supplement",
+    "bank": "practice",
+    "quality_status": "candidate",
+    "release_status": "candidate_pending_human_and_runtime",
+    "competency_id": "G5-C13",
+    "fact_ids": [],
+    "recall_fact_id": null,
+    "difficulty": 2,
+    "equivalence_group_id": "30675429b2ab3979cbcf13",
+    "canonical_task": [
+      "G5-C13",
+      "solid_properties",
+      "Sebuah kotak berbentuk balok. Berapa titik sudutnya?"
+    ],
+    "representation": "text",
+    "strategy_tag": "solid_properties",
+    "allowed_purposes": [
+      "practice",
+      "reinforcement",
+      "remediation"
+    ],
+    "hint_scoring": {
+      "1": "assisted",
+      "2": "assisted",
+      "3": "assisted_possible_reveal"
+    },
+    "answer_revealed": {
+      "hint_3": false,
+      "unknown_requires_assisted": true
+    },
+    "visual_runtime_gate": false,
+    "optional": false,
+    "hint_3_answer_reveal_status": "not_proven_no_reveal"
+  },
+  {
+    "question_id": "AP-G5-C13-P05",
+    "content_version": "1.3.0-academic-supplement",
+    "bank": "practice",
+    "quality_status": "candidate",
+    "release_status": "candidate_pending_human_and_runtime",
+    "competency_id": "G5-C13",
+    "fact_ids": [],
+    "recall_fact_id": null,
+    "difficulty": 3,
+    "equivalence_group_id": "1b2fc5b97f0fe871ebc6f9",
+    "canonical_task": [
+      "G5-C13",
+      "solid_properties",
+      "Sebuah kubus memiliki rusuk 4 cm. Berapa total panjang seluruh rusuknya dalam cm?"
+    ],
+    "representation": "text",
+    "strategy_tag": "solid_properties",
+    "allowed_purposes": [
+      "practice",
+      "reinforcement",
+      "remediation"
+    ],
+    "hint_scoring": {
+      "1": "assisted",
+      "2": "assisted",
+      "3": "assisted_possible_reveal"
+    },
+    "answer_revealed": {
+      "hint_3": false,
+      "unknown_requires_assisted": true
+    },
+    "visual_runtime_gate": false,
+    "optional": false,
+    "hint_3_answer_reveal_status": "not_proven_no_reveal"
+  },
+  {
+    "question_id": "AP-G5-C13-P06",
+    "content_version": "1.3.0-academic-supplement",
+    "bank": "practice",
+    "quality_status": "candidate",
+    "release_status": "candidate_pending_human_and_runtime",
+    "competency_id": "G5-C13",
+    "fact_ids": [],
+    "recall_fact_id": null,
+    "difficulty": 2,
+    "equivalence_group_id": "f80a0c1a4947151cdbd660",
+    "canonical_task": [
+      "G5-C13",
+      "grid_multistep",
+      "Pada petak, kolom A–H dari kiri ke kanan dan baris 1–8 dari atas ke bawah. Dari C3 bergerak dua petak ke kanan lalu satu ke bawah. Di mana posisi akhir?"
+    ],
+    "representation": "text",
+    "strategy_tag": "grid_multistep",
+    "allowed_purposes": [
+      "practice",
+      "reinforcement",
+      "remediation"
+    ],
+    "hint_scoring": {
+      "1": "assisted",
+      "2": "assisted",
+      "3": "assisted_possible_reveal"
+    },
+    "answer_revealed": {
+      "hint_3": false,
+      "unknown_requires_assisted": true
+    },
+    "visual_runtime_gate": false,
+    "optional": false,
+    "hint_3_answer_reveal_status": "not_proven_no_reveal"
+  },
+  {
+    "question_id": "AP-G5-C13-P07",
+    "content_version": "1.3.0-academic-supplement",
+    "bank": "practice",
+    "quality_status": "candidate",
+    "release_status": "candidate_pending_human_and_runtime",
+    "competency_id": "G5-C13",
+    "fact_ids": [],
+    "recall_fact_id": null,
+    "difficulty": 3,
+    "equivalence_group_id": "d31bb753d8beb7335b3796",
+    "canonical_task": [
+      "G5-C13",
+      "grid_multistep",
+      "Kolom A–H dari kiri ke kanan, baris 1–8 dari atas ke bawah. Dari F5 bergerak dua petak ke kiri dan tiga petak ke atas. Posisi akhir?"
+    ],
+    "representation": "text",
+    "strategy_tag": "grid_multistep",
+    "allowed_purposes": [
+      "practice",
+      "reinforcement",
+      "remediation"
+    ],
+    "hint_scoring": {
+      "1": "assisted",
+      "2": "assisted",
+      "3": "assisted_possible_reveal"
+    },
+    "answer_revealed": {
+      "hint_3": false,
+      "unknown_requires_assisted": true
+    },
+    "visual_runtime_gate": false,
+    "optional": false,
+    "hint_3_answer_reveal_status": "not_proven_no_reveal"
+  },
+  {
+    "question_id": "AP-G5-C01-P01",
+    "content_version": "1.3.0-academic-supplement",
+    "bank": "practice",
+    "quality_status": "candidate",
+    "release_status": "candidate_pending_human_and_runtime",
+    "competency_id": "G5-C01",
+    "fact_ids": [],
+    "recall_fact_id": null,
+    "difficulty": 1,
+    "equivalence_group_id": "6342c33651d4f84fd653cd",
+    "canonical_task": [
+      "G5-C01",
+      "number_read",
+      "Bilangan 900.000 + 8.000 + 60 + 3 ditulis bagaimana?"
+    ],
+    "representation": "text",
+    "strategy_tag": "number_read",
+    "allowed_purposes": [
+      "practice",
+      "reinforcement",
+      "remediation"
+    ],
+    "hint_scoring": {
+      "1": "assisted",
+      "2": "assisted",
+      "3": "assisted_possible_reveal"
+    },
+    "answer_revealed": {
+      "hint_3": false,
+      "unknown_requires_assisted": true
+    },
+    "visual_runtime_gate": false,
+    "optional": false,
+    "hint_3_answer_reveal_status": "not_proven_no_reveal"
+  },
+  {
+    "question_id": "AP-G5-C01-P02",
+    "content_version": "1.3.0-academic-supplement",
+    "bank": "practice",
+    "quality_status": "candidate",
+    "release_status": "candidate_pending_human_and_runtime",
+    "competency_id": "G5-C01",
+    "fact_ids": [],
+    "recall_fact_id": null,
+    "difficulty": 2,
+    "equivalence_group_id": "6430f45691f8f7e81c7ec6",
+    "canonical_task": [
+      "G5-C01",
+      "compare",
+      "Mana bilangan yang lebih besar?"
+    ],
+    "representation": "text",
+    "strategy_tag": "compare",
+    "allowed_purposes": [
+      "practice",
+      "reinforcement",
+      "remediation"
+    ],
+    "hint_scoring": {
+      "1": "assisted",
+      "2": "assisted",
+      "3": "assisted_possible_reveal"
+    },
+    "answer_revealed": {
+      "hint_3": false,
+      "unknown_requires_assisted": true
+    },
+    "visual_runtime_gate": false,
+    "optional": false,
+    "hint_3_answer_reveal_status": "not_proven_no_reveal"
+  },
+  {
+    "question_id": "AP-G5-C01-P03",
+    "content_version": "1.3.0-academic-supplement",
+    "bank": "practice",
+    "quality_status": "candidate",
+    "release_status": "candidate_pending_human_and_runtime",
+    "competency_id": "G5-C01",
+    "fact_ids": [],
+    "recall_fact_id": null,
+    "difficulty": 3,
+    "equivalence_group_id": "8480164edad825cff344d3",
+    "canonical_task": [
+      "G5-C01",
+      "order",
+      "Urutan dari kecil ke besar yang benar untuk 450.900, 450.090, 405.900 adalah?"
+    ],
+    "representation": "text",
+    "strategy_tag": "order",
+    "allowed_purposes": [
+      "practice",
+      "reinforcement",
+      "remediation"
+    ],
+    "hint_scoring": {
+      "1": "assisted",
+      "2": "assisted",
+      "3": "assisted_possible_reveal"
+    },
+    "answer_revealed": {
+      "hint_3": false,
+      "unknown_requires_assisted": true
+    },
+    "visual_runtime_gate": false,
+    "optional": false,
+    "hint_3_answer_reveal_status": "not_proven_no_reveal"
+  },
+  {
+    "question_id": "AP-G5-C04-P01",
+    "content_version": "1.3.0-academic-supplement",
+    "bank": "practice",
+    "quality_status": "candidate",
+    "release_status": "candidate_pending_human_and_runtime",
+    "competency_id": "G5-C04",
+    "fact_ids": [],
+    "recall_fact_id": null,
+    "difficulty": 1,
+    "equivalence_group_id": "e7f328df91a4a2d5a4ccc6",
+    "canonical_task": [
+      "G5-C04",
+      "total_price",
+      "Harga 2 buku masing-masing Rp8.000 dan 1 pensil Rp3.500. Berapa total harganya?"
+    ],
+    "representation": "text",
+    "strategy_tag": "total_price",
+    "allowed_purposes": [
+      "practice",
+      "reinforcement",
+      "remediation"
+    ],
+    "hint_scoring": {
+      "1": "assisted",
+      "2": "assisted",
+      "3": "assisted_possible_reveal"
+    },
+    "answer_revealed": {
+      "hint_3": false,
+      "unknown_requires_assisted": true
+    },
+    "visual_runtime_gate": false,
+    "optional": false,
+    "hint_3_answer_reveal_status": "not_proven_no_reveal"
+  },
+  {
+    "question_id": "AP-G5-C04-P02",
+    "content_version": "1.3.0-academic-supplement",
+    "bank": "practice",
+    "quality_status": "candidate",
+    "release_status": "candidate_pending_human_and_runtime",
+    "competency_id": "G5-C04",
+    "fact_ids": [],
+    "recall_fact_id": null,
+    "difficulty": 2,
+    "equivalence_group_id": "4afa42f0ba09fc16f41ffd",
+    "canonical_task": [
+      "G5-C04",
+      "budget",
+      "Uang Sari Rp50.000. Ia membeli penggaris Rp12.500 dan buku Rp27.000. Berapa sisa uangnya?"
+    ],
+    "representation": "text",
+    "strategy_tag": "budget",
+    "allowed_purposes": [
+      "practice",
+      "reinforcement",
+      "remediation"
+    ],
+    "hint_scoring": {
+      "1": "assisted",
+      "2": "assisted",
+      "3": "assisted_possible_reveal"
+    },
+    "answer_revealed": {
+      "hint_3": false,
+      "unknown_requires_assisted": true
+    },
+    "visual_runtime_gate": false,
+    "optional": false,
+    "hint_3_answer_reveal_status": "not_proven_no_reveal"
+  },
+  {
+    "question_id": "AP-G5-C04-P03",
+    "content_version": "1.3.0-academic-supplement",
+    "bank": "practice",
+    "quality_status": "candidate",
+    "release_status": "candidate_pending_human_and_runtime",
+    "competency_id": "G5-C04",
+    "fact_ids": [],
+    "recall_fact_id": null,
+    "difficulty": 3,
+    "equivalence_group_id": "5308186c521cd59a5d9b7d",
+    "canonical_task": [
+      "G5-C04",
+      "compare_cost",
+      "Toko A menjual 3 buku seharga Rp24.000. Toko B menjual 3 buku seharga Rp27.000. Berapa selisih harga satu buku?"
+    ],
+    "representation": "text",
+    "strategy_tag": "compare_cost",
+    "allowed_purposes": [
+      "practice",
+      "reinforcement",
+      "remediation"
+    ],
+    "hint_scoring": {
+      "1": "assisted",
+      "2": "assisted",
+      "3": "assisted_possible_reveal"
+    },
+    "answer_revealed": {
+      "hint_3": false,
+      "unknown_requires_assisted": true
+    },
+    "visual_runtime_gate": false,
+    "optional": false,
+    "hint_3_answer_reveal_status": "not_proven_no_reveal"
+  },
+  {
+    "question_id": "AP-G5-C09-P01",
+    "content_version": "1.3.0-academic-supplement",
+    "bank": "practice",
+    "quality_status": "candidate",
+    "release_status": "candidate_pending_human_and_runtime",
+    "competency_id": "G5-C09",
+    "fact_ids": [],
+    "recall_fact_id": null,
+    "difficulty": 2,
+    "equivalence_group_id": "bc7ca101226816d15a7ffc",
+    "canonical_task": [
+      "G5-C09",
+      "equation_add",
+      "N + 275 = 600. Berapa N?"
+    ],
+    "representation": "text",
+    "strategy_tag": "equation_add",
+    "allowed_purposes": [
+      "practice",
+      "reinforcement",
+      "remediation"
+    ],
+    "hint_scoring": {
+      "1": "assisted",
+      "2": "assisted",
+      "3": "assisted_possible_reveal"
+    },
+    "answer_revealed": {
+      "hint_3": false,
+      "unknown_requires_assisted": true
+    },
+    "visual_runtime_gate": false,
+    "optional": false,
+    "hint_3_answer_reveal_status": "not_proven_no_reveal"
+  },
+  {
+    "question_id": "AP-G5-C09-P02",
+    "content_version": "1.3.0-academic-supplement",
+    "bank": "practice",
+    "quality_status": "candidate",
+    "release_status": "candidate_pending_human_and_runtime",
+    "competency_id": "G5-C09",
+    "fact_ids": [],
+    "recall_fact_id": null,
+    "difficulty": 1,
+    "equivalence_group_id": "56fbfbc64833c6bfcb1b0a",
+    "canonical_task": [
+      "G5-C09",
+      "pattern_add",
+      "Pola 18, 25, 32, 39, … . Berapa suku berikutnya?"
+    ],
+    "representation": "text",
+    "strategy_tag": "pattern_add",
+    "allowed_purposes": [
+      "practice",
+      "reinforcement",
+      "remediation"
+    ],
+    "hint_scoring": {
+      "1": "assisted",
+      "2": "assisted",
+      "3": "assisted_possible_reveal"
+    },
+    "answer_revealed": {
+      "hint_3": false,
+      "unknown_requires_assisted": true
+    },
+    "visual_runtime_gate": false,
+    "optional": false,
+    "hint_3_answer_reveal_status": "not_proven_no_reveal"
+  },
+  {
+    "question_id": "AP-G5-C09-P03",
+    "content_version": "1.3.0-academic-supplement",
+    "bank": "practice",
+    "quality_status": "candidate",
+    "release_status": "candidate_pending_human_and_runtime",
+    "competency_id": "G5-C09",
+    "fact_ids": [],
+    "recall_fact_id": null,
+    "difficulty": 2,
+    "equivalence_group_id": "2dd7ef63d7d4c54ace29f8",
+    "canonical_task": [
+      "G5-C09",
+      "pattern_div",
+      "Pola 160, 80, 40, 20, … . Berapa suku berikutnya?"
+    ],
+    "representation": "text",
+    "strategy_tag": "pattern_div",
+    "allowed_purposes": [
+      "practice",
+      "reinforcement",
+      "remediation"
+    ],
+    "hint_scoring": {
+      "1": "assisted",
+      "2": "assisted",
+      "3": "assisted_possible_reveal"
+    },
+    "answer_revealed": {
+      "hint_3": false,
+      "unknown_requires_assisted": true
+    },
+    "visual_runtime_gate": false,
+    "optional": false,
+    "hint_3_answer_reveal_status": "not_proven_no_reveal"
+  },
+  {
+    "question_id": "AP-G5-C10-P01",
+    "content_version": "1.3.0-academic-supplement",
+    "bank": "practice",
+    "quality_status": "candidate",
+    "release_status": "candidate_pending_human_and_runtime",
+    "competency_id": "G5-C10",
+    "fact_ids": [],
+    "recall_fact_id": null,
+    "difficulty": 2,
+    "equivalence_group_id": "78ff5b6779e6ba3aa91771",
+    "canonical_task": [
+      "G5-C10",
+      "perimeter_polygon",
+      "Segitiga memiliki sisi 7 cm, 9 cm, dan 10 cm. Berapa kelilingnya dalam cm?"
+    ],
+    "representation": "text",
+    "strategy_tag": "perimeter_polygon",
+    "allowed_purposes": [
+      "practice",
+      "reinforcement",
+      "remediation"
+    ],
+    "hint_scoring": {
+      "1": "assisted",
+      "2": "assisted",
+      "3": "assisted_possible_reveal"
+    },
+    "answer_revealed": {
+      "hint_3": false,
+      "unknown_requires_assisted": true
+    },
+    "visual_runtime_gate": false,
+    "optional": false,
+    "hint_3_answer_reveal_status": "not_proven_no_reveal"
+  },
+  {
+    "question_id": "AP-G5-C10-P02",
+    "content_version": "1.3.0-academic-supplement",
+    "bank": "practice",
+    "quality_status": "candidate",
+    "release_status": "candidate_pending_human_and_runtime",
+    "competency_id": "G5-C10",
+    "fact_ids": [],
+    "recall_fact_id": null,
+    "difficulty": 3,
+    "equivalence_group_id": "e3a5b105f1d18fd89abc03",
+    "canonical_task": [
+      "G5-C10",
+      "missing_side",
+      "Keliling persegi panjang 34 cm dan panjang 10 cm. Berapa lebarnya dalam cm?"
+    ],
+    "representation": "text",
+    "strategy_tag": "missing_side",
+    "allowed_purposes": [
+      "practice",
+      "reinforcement",
+      "remediation"
+    ],
+    "hint_scoring": {
+      "1": "assisted",
+      "2": "assisted",
+      "3": "assisted_possible_reveal"
+    },
+    "answer_revealed": {
+      "hint_3": false,
+      "unknown_requires_assisted": true
+    },
+    "visual_runtime_gate": false,
+    "optional": false,
+    "hint_3_answer_reveal_status": "not_proven_no_reveal"
+  },
+  {
+    "question_id": "AP-G5-C10-P03",
+    "content_version": "1.3.0-academic-supplement",
+    "bank": "practice",
+    "quality_status": "candidate",
+    "release_status": "candidate_pending_human_and_runtime",
+    "competency_id": "G5-C10",
+    "fact_ids": [],
+    "recall_fact_id": null,
+    "difficulty": 2,
+    "equivalence_group_id": "260e753e6b29ec8f6d02ce",
+    "canonical_task": [
+      "G5-C10",
+      "context_perimeter",
+      "Taman persegi bersisi 12 m akan dipagari seluruh tepinya. Berapa meter pagar diperlukan?"
+    ],
+    "representation": "text",
+    "strategy_tag": "context_perimeter",
+    "allowed_purposes": [
+      "practice",
+      "reinforcement",
+      "remediation"
+    ],
+    "hint_scoring": {
+      "1": "assisted",
+      "2": "assisted",
+      "3": "assisted_possible_reveal"
+    },
+    "answer_revealed": {
+      "hint_3": false,
+      "unknown_requires_assisted": true
+    },
+    "visual_runtime_gate": false,
+    "optional": false,
+    "hint_3_answer_reveal_status": "not_proven_no_reveal"
+  },
+  {
+    "question_id": "AP-G5-C12-P01",
+    "content_version": "1.3.0-academic-supplement",
+    "bank": "practice",
+    "quality_status": "candidate",
+    "release_status": "candidate_pending_human_and_runtime",
+    "competency_id": "G5-C12",
+    "fact_ids": [],
+    "recall_fact_id": null,
+    "difficulty": 1,
+    "equivalence_group_id": "322c937884f4d72deeaa15",
+    "canonical_task": [
+      "G5-C12",
+      "right_angle",
+      "Sudut yang besarnya tepat 90° disebut apa?"
+    ],
+    "representation": "text",
+    "strategy_tag": "right_angle",
+    "allowed_purposes": [
+      "practice",
+      "reinforcement",
+      "remediation"
+    ],
+    "hint_scoring": {
+      "1": "assisted",
+      "2": "assisted",
+      "3": "assisted_possible_reveal"
+    },
+    "answer_revealed": {
+      "hint_3": false,
+      "unknown_requires_assisted": true
+    },
+    "visual_runtime_gate": false,
+    "optional": false,
+    "hint_3_answer_reveal_status": "not_proven_no_reveal"
+  },
+  {
+    "question_id": "AP-G5-C12-P02",
+    "content_version": "1.3.0-academic-supplement",
+    "bank": "practice",
+    "quality_status": "candidate",
+    "release_status": "candidate_pending_human_and_runtime",
+    "competency_id": "G5-C12",
+    "fact_ids": [],
+    "recall_fact_id": null,
+    "difficulty": 2,
+    "equivalence_group_id": "49d33c8dd15ae470a6679a",
+    "canonical_task": [
+      "G5-C12",
+      "time_end",
+      "Latihan mulai pukul 09.35 dan berlangsung 50 menit. Pukul berapa latihan selesai?"
+    ],
+    "representation": "text",
+    "strategy_tag": "time_end",
+    "allowed_purposes": [
+      "practice",
+      "reinforcement",
+      "remediation"
+    ],
+    "hint_scoring": {
+      "1": "assisted",
+      "2": "assisted",
+      "3": "assisted_possible_reveal"
+    },
+    "answer_revealed": {
+      "hint_3": false,
+      "unknown_requires_assisted": true
+    },
+    "visual_runtime_gate": false,
+    "optional": false,
+    "hint_3_answer_reveal_status": "not_proven_no_reveal"
+  },
+  {
+    "question_id": "AP-G5-C08-P01",
+    "content_version": "1.3.0-academic-supplement",
+    "bank": "practice",
+    "quality_status": "candidate",
+    "release_status": "candidate_pending_human_and_runtime",
+    "competency_id": "G5-C08",
+    "fact_ids": [],
+    "recall_fact_id": null,
+    "difficulty": 1,
+    "equivalence_group_id": "e2e2535de56b4d3efdc247",
+    "canonical_task": [
+      "G5-C08",
+      "hundredths",
+      "Ubah 7/100 menjadi desimal."
+    ],
+    "representation": "text",
+    "strategy_tag": "hundredths",
+    "allowed_purposes": [
+      "practice",
+      "reinforcement",
+      "remediation"
+    ],
+    "hint_scoring": {
+      "1": "assisted",
+      "2": "assisted",
+      "3": "assisted_possible_reveal"
+    },
+    "answer_revealed": {
+      "hint_3": false,
+      "unknown_requires_assisted": true
+    },
+    "visual_runtime_gate": false,
+    "optional": false,
+    "hint_3_answer_reveal_status": "not_proven_no_reveal"
+  },
+  {
+    "question_id": "AP-G5-C08-P02",
+    "content_version": "1.3.0-academic-supplement",
+    "bank": "practice",
+    "quality_status": "candidate",
+    "release_status": "candidate_pending_human_and_runtime",
+    "competency_id": "G5-C08",
+    "fact_ids": [],
+    "recall_fact_id": null,
+    "difficulty": 2,
+    "equivalence_group_id": "4fecbf2a1a89ead116c434",
+    "canonical_task": [
+      "G5-C08",
+      "reverse_percent",
+      "25% sama dengan pecahan paling sederhana apa?"
+    ],
+    "representation": "text",
+    "strategy_tag": "reverse_percent",
+    "allowed_purposes": [
+      "practice",
+      "reinforcement",
+      "remediation"
+    ],
+    "hint_scoring": {
+      "1": "assisted",
+      "2": "assisted",
+      "3": "assisted_possible_reveal"
+    },
+    "answer_revealed": {
+      "hint_3": false,
+      "unknown_requires_assisted": true
+    },
+    "visual_runtime_gate": false,
+    "optional": false,
+    "hint_3_answer_reveal_status": "not_proven_no_reveal"
+  },
+  {
+    "question_id": "AP-G5-C08-P03",
+    "content_version": "1.3.0-academic-supplement",
+    "bank": "practice",
+    "quality_status": "candidate",
+    "release_status": "candidate_pending_human_and_runtime",
+    "competency_id": "G5-C08",
+    "fact_ids": [],
+    "recall_fact_id": null,
+    "difficulty": 3,
+    "equivalence_group_id": "54bb76a0b04825a3af735d",
+    "canonical_task": [
+      "G5-C08",
+      "compare_representations",
+      "Mana yang lebih besar: 0,45 atau 40%?"
+    ],
+    "representation": "text",
+    "strategy_tag": "compare_representations",
+    "allowed_purposes": [
+      "practice",
+      "reinforcement",
+      "remediation"
+    ],
+    "hint_scoring": {
+      "1": "assisted",
+      "2": "assisted",
+      "3": "assisted_possible_reveal"
+    },
+    "answer_revealed": {
+      "hint_3": false,
+      "unknown_requires_assisted": true
+    },
+    "visual_runtime_gate": false,
+    "optional": false,
+    "hint_3_answer_reveal_status": "not_proven_no_reveal"
+  },
+  {
+    "question_id": "AP-G2-C02-P01",
+    "content_version": "1.3.0-academic-supplement",
+    "bank": "practice",
+    "quality_status": "candidate",
+    "release_status": "candidate_pending_human_and_runtime",
+    "competency_id": "G2-C02",
+    "fact_ids": [],
+    "recall_fact_id": null,
+    "difficulty": 2,
+    "equivalence_group_id": "0d8f990125ab6f3fdfead9",
+    "canonical_task": [
+      "G2-C02",
+      "descending",
+      "Urutkan 42, 24, 40 dari terbesar ke terkecil."
+    ],
+    "representation": "text",
+    "strategy_tag": "descending",
+    "allowed_purposes": [
+      "practice",
+      "reinforcement",
+      "remediation"
+    ],
+    "hint_scoring": {
+      "1": "assisted",
+      "2": "assisted",
+      "3": "assisted_possible_reveal"
+    },
+    "answer_revealed": {
+      "hint_3": false,
+      "unknown_requires_assisted": true
+    },
+    "visual_runtime_gate": false,
+    "optional": false,
+    "hint_3_answer_reveal_status": "not_proven_no_reveal"
+  },
+  {
+    "question_id": "AP-G2-C02-P02",
+    "content_version": "1.3.0-academic-supplement",
+    "bank": "practice",
+    "quality_status": "candidate",
+    "release_status": "candidate_pending_human_and_runtime",
+    "competency_id": "G2-C02",
+    "fact_ids": [],
+    "recall_fact_id": null,
+    "difficulty": 3,
+    "equivalence_group_id": "a675c13b63577b356c944e",
+    "canonical_task": [
+      "G2-C02",
+      "descending",
+      "Urutkan 79, 97, 77 dari terbesar ke terkecil."
+    ],
+    "representation": "text",
+    "strategy_tag": "descending",
+    "allowed_purposes": [
+      "practice",
+      "reinforcement",
+      "remediation"
+    ],
+    "hint_scoring": {
+      "1": "assisted",
+      "2": "assisted",
+      "3": "assisted_possible_reveal"
+    },
+    "answer_revealed": {
+      "hint_3": false,
+      "unknown_requires_assisted": true
+    },
+    "visual_runtime_gate": false,
+    "optional": false,
+    "hint_3_answer_reveal_status": "not_proven_no_reveal"
+  },
+  {
+    "question_id": "AP-G2-C05-P01",
+    "content_version": "1.3.0-academic-supplement",
+    "bank": "practice",
+    "quality_status": "candidate",
+    "release_status": "candidate_pending_human_and_runtime",
+    "competency_id": "G2-C05",
+    "fact_ids": [],
+    "recall_fact_id": null,
+    "difficulty": 1,
+    "equivalence_group_id": "7bd1d88121061596b4d371",
+    "canonical_task": [
+      "G2-C05",
+      "equality_concept",
+      "Apakah 8 + 2 sama nilainya dengan 6 + 4?"
+    ],
+    "representation": "text",
+    "strategy_tag": "equality_concept",
+    "allowed_purposes": [
+      "practice",
+      "reinforcement",
+      "remediation"
+    ],
+    "hint_scoring": {
+      "1": "assisted",
+      "2": "assisted",
+      "3": "assisted_possible_reveal"
+    },
+    "answer_revealed": {
+      "hint_3": false,
+      "unknown_requires_assisted": true
+    },
+    "visual_runtime_gate": false,
+    "optional": false,
+    "hint_3_answer_reveal_status": "not_proven_no_reveal"
+  },
+  {
+    "question_id": "AP-G2-C05-P02",
+    "content_version": "1.3.0-academic-supplement",
+    "bank": "practice",
+    "quality_status": "candidate",
+    "release_status": "candidate_pending_human_and_runtime",
+    "competency_id": "G2-C05",
+    "fact_ids": [],
+    "recall_fact_id": null,
+    "difficulty": 2,
+    "equivalence_group_id": "3542bcc7c402b07e2111bf",
+    "canonical_task": [
+      "G2-C05",
+      "equality_concept",
+      "Kalimat mana yang benar?"
+    ],
+    "representation": "text",
+    "strategy_tag": "equality_concept",
+    "allowed_purposes": [
+      "practice",
+      "reinforcement",
+      "remediation"
+    ],
+    "hint_scoring": {
+      "1": "assisted",
+      "2": "assisted",
+      "3": "assisted_possible_reveal"
+    },
+    "answer_revealed": {
+      "hint_3": false,
+      "unknown_requires_assisted": true
+    },
+    "visual_runtime_gate": false,
+    "optional": false,
+    "hint_3_answer_reveal_status": "not_proven_no_reveal"
+  },
+  {
+    "question_id": "AP-G2-C05-P03",
+    "content_version": "1.3.0-academic-supplement",
+    "bank": "practice",
+    "quality_status": "candidate",
+    "release_status": "candidate_pending_human_and_runtime",
+    "competency_id": "G2-C05",
+    "fact_ids": [],
+    "recall_fact_id": null,
+    "difficulty": 3,
+    "equivalence_group_id": "58bfafb7c54ff59ddddccc",
+    "canonical_task": [
+      "G2-C05",
+      "equality_concept",
+      "Sisi kiri 7 + 2 dan sisi kanan 6 + 4. Apakah tanda sama dengan cocok?"
+    ],
+    "representation": "text",
+    "strategy_tag": "equality_concept",
+    "allowed_purposes": [
+      "practice",
+      "reinforcement",
+      "remediation"
+    ],
+    "hint_scoring": {
+      "1": "assisted",
+      "2": "assisted",
+      "3": "assisted_possible_reveal"
+    },
+    "answer_revealed": {
+      "hint_3": false,
+      "unknown_requires_assisted": true
+    },
+    "visual_runtime_gate": false,
+    "optional": false,
+    "hint_3_answer_reveal_status": "not_proven_no_reveal"
+  },
+  {
+    "question_id": "AP-G2-C09-P01",
+    "content_version": "1.3.0-academic-supplement",
+    "bank": "practice",
+    "quality_status": "candidate",
+    "release_status": "candidate_pending_human_and_runtime",
+    "competency_id": "G2-C09",
+    "fact_ids": [],
+    "recall_fact_id": null,
+    "difficulty": 1,
+    "equivalence_group_id": "5c5498ceeaa191febc87b4",
+    "canonical_task": [
+      "G2-C09",
+      "object_shape",
+      "Gulungan kertas berbentuk silinder menyerupai bangun ruang apa?"
+    ],
+    "representation": "text",
+    "strategy_tag": "object_shape",
+    "allowed_purposes": [
+      "practice",
+      "reinforcement",
+      "remediation"
+    ],
+    "hint_scoring": {
+      "1": "assisted",
+      "2": "assisted",
+      "3": "assisted_possible_reveal"
+    },
+    "answer_revealed": {
+      "hint_3": false,
+      "unknown_requires_assisted": true
+    },
+    "visual_runtime_gate": false,
+    "optional": false,
+    "hint_3_answer_reveal_status": "not_proven_no_reveal"
+  },
+  {
+    "question_id": "AP-G2-C09-P02",
+    "content_version": "1.3.0-academic-supplement",
+    "bank": "practice",
+    "quality_status": "candidate",
+    "release_status": "candidate_pending_human_and_runtime",
+    "competency_id": "G2-C09",
+    "fact_ids": [],
+    "recall_fact_id": null,
+    "difficulty": 2,
+    "equivalence_group_id": "4e663448e9bcf76e9643c6",
+    "canonical_task": [
+      "G2-C09",
+      "flat_space",
+      "Manakah yang merupakan bangun ruang dan bukan bangun datar?"
+    ],
+    "representation": "text",
+    "strategy_tag": "flat_space",
+    "allowed_purposes": [
+      "practice",
+      "reinforcement",
+      "remediation"
+    ],
+    "hint_scoring": {
+      "1": "assisted",
+      "2": "assisted",
+      "3": "assisted_possible_reveal"
+    },
+    "answer_revealed": {
+      "hint_3": false,
+      "unknown_requires_assisted": true
+    },
+    "visual_runtime_gate": false,
+    "optional": false,
+    "hint_3_answer_reveal_status": "not_proven_no_reveal"
+  },
+  {
+    "question_id": "AP-G5-C05-P01",
+    "content_version": "1.3.0-academic-supplement",
+    "bank": "practice",
+    "quality_status": "candidate",
+    "release_status": "candidate_pending_human_and_runtime",
+    "competency_id": "G5-C05",
+    "fact_ids": [],
+    "recall_fact_id": null,
+    "difficulty": 2,
+    "equivalence_group_id": "25a06c6fcdbd1e11f83ae8",
+    "canonical_task": [
+      "G5-C05",
+      "story_lcm",
+      "Lampu A menyala setiap 6 detik, lampu B setiap 8 detik. Keduanya menyala sekarang. Berapa detik sampai menyala bersama lagi?"
+    ],
+    "representation": "text",
+    "strategy_tag": "story_lcm",
+    "allowed_purposes": [
+      "practice",
+      "reinforcement",
+      "remediation"
+    ],
+    "hint_scoring": {
+      "1": "assisted",
+      "2": "assisted",
+      "3": "assisted_possible_reveal"
+    },
+    "answer_revealed": {
+      "hint_3": false,
+      "unknown_requires_assisted": true
+    },
+    "visual_runtime_gate": false,
+    "optional": false,
+    "hint_3_answer_reveal_status": "not_proven_no_reveal"
+  },
+  {
+    "question_id": "AP-G5-C05-P02",
+    "content_version": "1.3.0-academic-supplement",
+    "bank": "practice",
+    "quality_status": "candidate",
+    "release_status": "candidate_pending_human_and_runtime",
+    "competency_id": "G5-C05",
+    "fact_ids": [],
+    "recall_fact_id": null,
+    "difficulty": 3,
+    "equivalence_group_id": "4c14067d9832d17ff39bfc",
+    "canonical_task": [
+      "G5-C05",
+      "story_gcd",
+      "Ada 18 roti dan 24 susu yang dibagi ke paket identik sebanyak mungkin tanpa sisa. Berapa paket?"
+    ],
+    "representation": "text",
+    "strategy_tag": "story_gcd",
+    "allowed_purposes": [
+      "practice",
+      "reinforcement",
+      "remediation"
+    ],
+    "hint_scoring": {
+      "1": "assisted",
+      "2": "assisted",
+      "3": "assisted_possible_reveal"
+    },
+    "answer_revealed": {
+      "hint_3": false,
+      "unknown_requires_assisted": true
+    },
+    "visual_runtime_gate": false,
+    "optional": false,
+    "hint_3_answer_reveal_status": "not_proven_no_reveal"
+  },
+  {
+    "question_id": "AP-G5-C06-P01",
+    "content_version": "1.3.0-academic-supplement",
+    "bank": "practice",
+    "quality_status": "candidate",
+    "release_status": "candidate_pending_human_and_runtime",
+    "competency_id": "G5-C06",
+    "fact_ids": [],
+    "recall_fact_id": null,
+    "difficulty": 2,
+    "equivalence_group_id": "63bcd178fcbd2dfae81a90",
+    "canonical_task": [
+      "G5-C06",
+      "mixed_compare",
+      "Pecahan mana yang lebih besar: 2 1/4 atau 2 1/3?"
+    ],
+    "representation": "text",
+    "strategy_tag": "mixed_compare",
+    "allowed_purposes": [
+      "practice",
+      "reinforcement",
+      "remediation"
+    ],
+    "hint_scoring": {
+      "1": "assisted",
+      "2": "assisted",
+      "3": "assisted_possible_reveal"
+    },
+    "answer_revealed": {
+      "hint_3": false,
+      "unknown_requires_assisted": true
+    },
+    "visual_runtime_gate": false,
+    "optional": false,
+    "hint_3_answer_reveal_status": "not_proven_no_reveal"
+  },
+  {
+    "question_id": "AP-G5-C06-P02",
+    "content_version": "1.3.0-academic-supplement",
+    "bank": "practice",
+    "quality_status": "candidate",
+    "release_status": "candidate_pending_human_and_runtime",
+    "competency_id": "G5-C06",
+    "fact_ids": [],
+    "recall_fact_id": null,
+    "difficulty": 3,
+    "equivalence_group_id": "dbec15cab48bebf6bd81f4",
+    "canonical_task": [
+      "G5-C06",
+      "ordering",
+      "Urutan dari terkecil ke terbesar yang benar adalah?"
+    ],
+    "representation": "text",
+    "strategy_tag": "ordering",
+    "allowed_purposes": [
+      "practice",
+      "reinforcement",
+      "remediation"
+    ],
+    "hint_scoring": {
+      "1": "assisted",
+      "2": "assisted",
+      "3": "assisted_possible_reveal"
+    },
+    "answer_revealed": {
+      "hint_3": false,
+      "unknown_requires_assisted": true
+    },
+    "visual_runtime_gate": false,
+    "optional": false,
+    "hint_3_answer_reveal_status": "not_proven_no_reveal"
+  },
+  {
+    "question_id": "AP-G5-C07-P01",
+    "content_version": "1.3.0-academic-supplement",
+    "bank": "practice",
+    "quality_status": "candidate",
+    "release_status": "candidate_pending_human_and_runtime",
+    "competency_id": "G5-C07",
+    "fact_ids": [],
+    "recall_fact_id": null,
+    "difficulty": 2,
+    "equivalence_group_id": "5c06d4d04626e7077fc688",
+    "canonical_task": [
+      "G5-C07",
+      "story_fraction",
+      "Ibu memakai 1/4 kg tepung untuk kue dan 1/2 kg untuk roti. Berapa kg seluruh tepung yang dipakai?"
+    ],
+    "representation": "text",
+    "strategy_tag": "story_fraction",
+    "allowed_purposes": [
+      "practice",
+      "reinforcement",
+      "remediation"
+    ],
+    "hint_scoring": {
+      "1": "assisted",
+      "2": "assisted",
+      "3": "assisted_possible_reveal"
+    },
+    "answer_revealed": {
+      "hint_3": false,
+      "unknown_requires_assisted": true
+    },
+    "visual_runtime_gate": false,
+    "optional": false,
+    "hint_3_answer_reveal_status": "not_proven_no_reveal"
+  },
+  {
+    "question_id": "AP-G5-C07-P02",
+    "content_version": "1.3.0-academic-supplement",
+    "bank": "practice",
+    "quality_status": "candidate",
+    "release_status": "candidate_pending_human_and_runtime",
+    "competency_id": "G5-C07",
+    "fact_ids": [],
+    "recall_fact_id": null,
+    "difficulty": 3,
+    "equivalence_group_id": "fdf3cfc6f32de9f114d478",
+    "canonical_task": [
+      "G5-C07",
+      "story_fraction",
+      "Tali 5/6 meter dipotong 1/3 meter. Berapa meter sisanya?"
+    ],
+    "representation": "text",
+    "strategy_tag": "story_fraction",
+    "allowed_purposes": [
+      "practice",
+      "reinforcement",
+      "remediation"
+    ],
+    "hint_scoring": {
+      "1": "assisted",
+      "2": "assisted",
+      "3": "assisted_possible_reveal"
+    },
+    "answer_revealed": {
+      "hint_3": false,
+      "unknown_requires_assisted": true
+    },
+    "visual_runtime_gate": false,
+    "optional": false,
+    "hint_3_answer_reveal_status": "not_proven_no_reveal"
+  },
+  {
+    "question_id": "AP-G5-C11-P01",
+    "content_version": "1.3.0-academic-supplement",
+    "bank": "practice",
+    "quality_status": "candidate",
+    "release_status": "candidate_pending_human_and_runtime",
+    "competency_id": "G5-C11",
+    "fact_ids": [],
+    "recall_fact_id": null,
+    "difficulty": 1,
+    "equivalence_group_id": "8942b24b00028e1e3b8fec",
+    "canonical_task": [
+      "G5-C11",
+      "area_square",
+      "Lantai persegi mempunyai sisi 9 m. Berapa luasnya dalam m²?"
+    ],
+    "representation": "text",
+    "strategy_tag": "area_square",
+    "allowed_purposes": [
+      "practice",
+      "reinforcement",
+      "remediation"
+    ],
+    "hint_scoring": {
+      "1": "assisted",
+      "2": "assisted",
+      "3": "assisted_possible_reveal"
+    },
+    "answer_revealed": {
+      "hint_3": false,
+      "unknown_requires_assisted": true
+    },
+    "visual_runtime_gate": false,
+    "optional": false,
+    "hint_3_answer_reveal_status": "not_proven_no_reveal"
+  },
+  {
+    "question_id": "AP-G5-C11-P02",
+    "content_version": "1.3.0-academic-supplement",
+    "bank": "practice",
+    "quality_status": "candidate",
+    "release_status": "candidate_pending_human_and_runtime",
+    "competency_id": "G5-C11",
+    "fact_ids": [],
+    "recall_fact_id": null,
+    "difficulty": 3,
+    "equivalence_group_id": "35eed4d68e4f019c405c97",
+    "canonical_task": [
+      "G5-C11",
+      "area_composite",
+      "Sebuah bidang tersusun dari dua persegi panjang tanpa tumpang tindih, luasnya 24 cm² dan 15 cm². Berapa luas gabungannya?"
+    ],
+    "representation": "text",
+    "strategy_tag": "area_composite",
+    "allowed_purposes": [
+      "practice",
+      "reinforcement",
+      "remediation"
+    ],
+    "hint_scoring": {
+      "1": "assisted",
+      "2": "assisted",
+      "3": "assisted_possible_reveal"
+    },
+    "answer_revealed": {
+      "hint_3": false,
+      "unknown_requires_assisted": true
+    },
+    "visual_runtime_gate": false,
+    "optional": false,
+    "hint_3_answer_reveal_status": "not_proven_no_reveal"
+  }
+]

@@ -1,0 +1,452 @@
+{
+  "G2-C01": {
+    "type": "concept",
+    "error_concept": "Bilangan dua angka tersusun dari puluhan dan satuan. Sepuluh satuan dapat ditukar dengan satu puluhan.",
+    "error_procedure": "Ikat 10 stik menjadi satu ikat. Susun 3 ikat dan 4 stik lepas.",
+    "error_calculation": "Ulangi langkah dengan bilangan lebih kecil; cek hasil dengan operasi kebalikan jika sesuai.",
+    "error_reading": "Minta anak menyebutkan informasi yang diketahui dan yang ditanyakan.",
+    "assistance": "Gunakan petunjuk bertahap lalu item berbeda tanpa bantuan.",
+    "review_intervals_days": [
+      1,
+      3,
+      7,
+      14,
+      30
+    ],
+    "on_error": "Kembali ke contoh konkret dan tinjau pada hari berikutnya; evaluasi ulang dengan ID kelompok berbeda.",
+    "evaluation": "8/10 mandiri, 2 tanggal, cakupan jenis bukti; tidak menghapus histori.",
+    "fact_leitner": "not_applicable_no_target_fact_ids"
+  },
+  "G2-C02": {
+    "type": "concept",
+    "error_concept": "Bandingkan angka puluhan terlebih dahulu. Jika sama, bandingkan satuannya.",
+    "error_procedure": "Susun kartu bilangan dari yang terkecil.",
+    "error_calculation": "Ulangi langkah dengan bilangan lebih kecil; cek hasil dengan operasi kebalikan jika sesuai.",
+    "error_reading": "Minta anak menyebutkan informasi yang diketahui dan yang ditanyakan.",
+    "assistance": "Gunakan petunjuk bertahap lalu item berbeda tanpa bantuan.",
+    "review_intervals_days": [
+      1,
+      3,
+      7,
+      14,
+      30
+    ],
+    "on_error": "Kembali ke contoh konkret dan tinjau pada hari berikutnya; evaluasi ulang dengan ID kelompok berbeda.",
+    "evaluation": "8/10 mandiri, 2 tanggal, cakupan jenis bukti; tidak menghapus histori.",
+    "fact_leitner": "not_applicable_no_target_fact_ids"
+  },
+  "G2-C03": {
+    "type": "procedure",
+    "error_concept": "Menjumlahkan berarti menggabungkan dua kumpulan. Membuat 10 terlebih dahulu dapat memudahkan hitungan.",
+    "error_procedure": "Gunakan dua kelompok kancing. Pindahkan 2 kancing ke kelompok 8.",
+    "error_calculation": "Ulangi langkah dengan bilangan lebih kecil; cek hasil dengan operasi kebalikan jika sesuai.",
+    "error_reading": "Minta anak menyebutkan informasi yang diketahui dan yang ditanyakan.",
+    "assistance": "Gunakan petunjuk bertahap lalu item berbeda tanpa bantuan.",
+    "review_intervals_days": [
+      1,
+      3,
+      7,
+      14,
+      30
+    ],
+    "on_error": "Kembali ke contoh konkret dan tinjau pada hari berikutnya; evaluasi ulang dengan ID kelompok berbeda.",
+    "evaluation": "8/10 mandiri, 2 tanggal, cakupan jenis bukti; tidak menghapus histori.",
+    "fact_leitner": "not_applicable_no_target_fact_ids"
+  },
+  "G2-C04": {
+    "type": "procedure",
+    "error_concept": "Mengurangi berarti mengambil sebagian atau mencari selisih.",
+    "error_procedure": "Siapkan 14 kancing, ambil 6, lalu hitung sisanya.",
+    "error_calculation": "Ulangi langkah dengan bilangan lebih kecil; cek hasil dengan operasi kebalikan jika sesuai.",
+    "error_reading": "Minta anak menyebutkan informasi yang diketahui dan yang ditanyakan.",
+    "assistance": "Gunakan petunjuk bertahap lalu item berbeda tanpa bantuan.",
+    "review_intervals_days": [
+      1,
+      3,
+      7,
+      14,
+      30
+    ],
+    "on_error": "Kembali ke contoh konkret dan tinjau pada hari berikutnya; evaluasi ulang dengan ID kelompok berbeda.",
+    "evaluation": "8/10 mandiri, 2 tanggal, cakupan jenis bukti; tidak menghapus histori.",
+    "fact_leitner": "not_applicable_no_target_fact_ids"
+  },
+  "G2-C05": {
+    "type": "concept",
+    "error_concept": "Tanda = menunjukkan bahwa kedua sisi memiliki nilai yang sama.",
+    "error_procedure": "Gunakan dua piring dengan jumlah benda sama.",
+    "error_calculation": "Ulangi langkah dengan bilangan lebih kecil; cek hasil dengan operasi kebalikan jika sesuai.",
+    "error_reading": "Minta anak menyebutkan informasi yang diketahui dan yang ditanyakan.",
+    "assistance": "Gunakan petunjuk bertahap lalu item berbeda tanpa bantuan.",
+    "review_intervals_days": [
+      1,
+      3,
+      7,
+      14,
+      30
+    ],
+    "on_error": "Kembali ke contoh konkret dan tinjau pada hari berikutnya; evaluasi ulang dengan ID kelompok berbeda.",
+    "evaluation": "8/10 mandiri, 2 tanggal, cakupan jenis bukti; tidak menghapus histori.",
+    "fact_leitner": "not_applicable_no_target_fact_ids"
+  },
+  "G2-C06": {
+    "type": "concept",
+    "error_concept": "Setengah adalah satu dari dua bagian sama besar. Seperempat adalah satu dari empat bagian sama besar.",
+    "error_procedure": "Lipat kertas menjadi dua atau empat bagian sama besar.",
+    "error_calculation": "Ulangi langkah dengan bilangan lebih kecil; cek hasil dengan operasi kebalikan jika sesuai.",
+    "error_reading": "Minta anak menyebutkan informasi yang diketahui dan yang ditanyakan.",
+    "assistance": "Gunakan petunjuk bertahap lalu item berbeda tanpa bantuan.",
+    "review_intervals_days": [
+      1,
+      3,
+      7,
+      14,
+      30
+    ],
+    "on_error": "Kembali ke contoh konkret dan tinjau pada hari berikutnya; evaluasi ulang dengan ID kelompok berbeda.",
+    "evaluation": "8/10 mandiri, 2 tanggal, cakupan jenis bukti; tidak menghapus histori.",
+    "fact_leitner": "not_applicable_no_target_fact_ids"
+  },
+  "G2-C07": {
+    "type": "concept",
+    "error_concept": "Pola berulang memiliki urutan yang muncul lagi dan lagi.",
+    "error_procedure": "Susun benda dengan pola warna, lalu lanjutkan.",
+    "error_calculation": "Ulangi langkah dengan bilangan lebih kecil; cek hasil dengan operasi kebalikan jika sesuai.",
+    "error_reading": "Minta anak menyebutkan informasi yang diketahui dan yang ditanyakan.",
+    "assistance": "Gunakan petunjuk bertahap lalu item berbeda tanpa bantuan.",
+    "review_intervals_days": [
+      1,
+      3,
+      7,
+      14,
+      30
+    ],
+    "on_error": "Kembali ke contoh konkret dan tinjau pada hari berikutnya; evaluasi ulang dengan ID kelompok berbeda.",
+    "evaluation": "8/10 mandiri, 2 tanggal, cakupan jenis bukti; tidak menghapus histori.",
+    "fact_leitner": "not_applicable_no_target_fact_ids"
+  },
+  "G2-C08": {
+    "type": "application",
+    "error_concept": "Panjang dapat dibandingkan dengan ujung yang sejajar; berat dengan timbangan; waktu dengan lama kegiatan.",
+    "error_procedure": "Ukur dua benda memakai klip atau balok yang ukurannya sama. Bandingkan dengan timbangan sederhana.",
+    "error_calculation": "Ulangi langkah dengan bilangan lebih kecil; cek hasil dengan operasi kebalikan jika sesuai.",
+    "error_reading": "Minta anak menyebutkan informasi yang diketahui dan yang ditanyakan.",
+    "assistance": "Gunakan petunjuk bertahap lalu item berbeda tanpa bantuan.",
+    "review_intervals_days": [
+      1,
+      3,
+      7,
+      14,
+      30
+    ],
+    "on_error": "Kembali ke contoh konkret dan tinjau pada hari berikutnya; evaluasi ulang dengan ID kelompok berbeda.",
+    "evaluation": "8/10 mandiri, 2 tanggal, cakupan jenis bukti; tidak menghapus histori.",
+    "fact_leitner": "not_applicable_no_target_fact_ids"
+  },
+  "G2-C09": {
+    "type": "concept",
+    "error_concept": "Bangun datar berbentuk bidang. Bangun ruang memiliki isi atau menempati ruang.",
+    "error_procedure": "Cari bentuk pada benda sekitar. Susun dua segitiga kertas menjadi bentuk lain.",
+    "error_calculation": "Ulangi langkah dengan bilangan lebih kecil; cek hasil dengan operasi kebalikan jika sesuai.",
+    "error_reading": "Minta anak menyebutkan informasi yang diketahui dan yang ditanyakan.",
+    "assistance": "Gunakan petunjuk bertahap lalu item berbeda tanpa bantuan.",
+    "review_intervals_days": [
+      1,
+      3,
+      7,
+      14,
+      30
+    ],
+    "on_error": "Kembali ke contoh konkret dan tinjau pada hari berikutnya; evaluasi ulang dengan ID kelompok berbeda.",
+    "evaluation": "8/10 mandiri, 2 tanggal, cakupan jenis bukti; tidak menghapus histori.",
+    "fact_leitner": "not_applicable_no_target_fact_ids"
+  },
+  "G2-C10": {
+    "type": "concept",
+    "error_concept": "Posisi benda dijelaskan terhadap benda lain dan arah pandang yang sama.",
+    "error_procedure": "Letakkan pensil di kiri buku, lalu tukar posisi.",
+    "error_calculation": "Ulangi langkah dengan bilangan lebih kecil; cek hasil dengan operasi kebalikan jika sesuai.",
+    "error_reading": "Minta anak menyebutkan informasi yang diketahui dan yang ditanyakan.",
+    "assistance": "Gunakan petunjuk bertahap lalu item berbeda tanpa bantuan.",
+    "review_intervals_days": [
+      1,
+      3,
+      7,
+      14,
+      30
+    ],
+    "on_error": "Kembali ke contoh konkret dan tinjau pada hari berikutnya; evaluasi ulang dengan ID kelompok berbeda.",
+    "evaluation": "8/10 mandiri, 2 tanggal, cakupan jenis bukti; tidak menghapus histori.",
+    "fact_leitner": "not_applicable_no_target_fact_ids"
+  },
+  "G2-C11": {
+    "type": "application",
+    "error_concept": "Data membantu mengetahui banyak benda pada tiap kelompok. Satu turus atau gambar dapat mewakili satu benda.",
+    "error_procedure": "Kelompokkan benda menurut warna lalu catat jumlah tiap warna dengan turus.",
+    "error_calculation": "Ulangi langkah dengan bilangan lebih kecil; cek hasil dengan operasi kebalikan jika sesuai.",
+    "error_reading": "Minta anak menyebutkan informasi yang diketahui dan yang ditanyakan.",
+    "assistance": "Gunakan petunjuk bertahap lalu item berbeda tanpa bantuan.",
+    "review_intervals_days": [
+      1,
+      3,
+      7,
+      14,
+      30
+    ],
+    "on_error": "Kembali ke contoh konkret dan tinjau pada hari berikutnya; evaluasi ulang dengan ID kelompok berbeda.",
+    "evaluation": "8/10 mandiri, 2 tanggal, cakupan jenis bukti; tidak menghapus histori.",
+    "fact_leitner": "not_applicable_no_target_fact_ids"
+  },
+  "G5-C01": {
+    "type": "concept",
+    "error_concept": "Nilai angka bergantung pada tempatnya. Angka 3 pada 305.200 bernilai 300.000.",
+    "error_procedure": "Susun kartu nilai tempat dan bandingkan dua bilangan.",
+    "error_calculation": "Ulangi langkah dengan bilangan lebih kecil; cek hasil dengan operasi kebalikan jika sesuai.",
+    "error_reading": "Minta anak menyebutkan informasi yang diketahui dan yang ditanyakan.",
+    "assistance": "Gunakan petunjuk bertahap lalu item berbeda tanpa bantuan.",
+    "review_intervals_days": [
+      1,
+      3,
+      7,
+      14,
+      30
+    ],
+    "on_error": "Kembali ke contoh konkret dan tinjau pada hari berikutnya; evaluasi ulang dengan ID kelompok berbeda.",
+    "evaluation": "8/10 mandiri, 2 tanggal, cakupan jenis bukti; tidak menghapus histori.",
+    "fact_leitner": "not_applicable_no_target_fact_ids"
+  },
+  "G5-C02": {
+    "type": "procedure",
+    "error_concept": "Jumlahkan atau kurangkan angka sesuai nilai tempat. Jika perlu, tukar satu satuan tempat dengan sepuluh satuan tempat di bawahnya.",
+    "error_procedure": "Uraikan kedua bilangan lalu hitung per nilai tempat.",
+    "error_calculation": "Ulangi langkah dengan bilangan lebih kecil; cek hasil dengan operasi kebalikan jika sesuai.",
+    "error_reading": "Minta anak menyebutkan informasi yang diketahui dan yang ditanyakan.",
+    "assistance": "Gunakan petunjuk bertahap lalu item berbeda tanpa bantuan.",
+    "review_intervals_days": [
+      1,
+      3,
+      7,
+      14,
+      30
+    ],
+    "on_error": "Kembali ke contoh konkret dan tinjau pada hari berikutnya; evaluasi ulang dengan ID kelompok berbeda.",
+    "evaluation": "8/10 mandiri, 2 tanggal, cakupan jenis bukti; tidak menghapus histori.",
+    "fact_leitner": "not_applicable_no_target_fact_ids"
+  },
+  "G5-C03": {
+    "type": "procedure",
+    "error_concept": "Perkalian menghitung kelompok yang sama banyak. Pembagian membagi jumlah menjadi bagian sama besar atau mencari banyak kelompok.",
+    "error_procedure": "Pecah pengali menjadi puluhan dan satuan. Periksa pembagian dengan perkalian.",
+    "error_calculation": "Ulangi langkah dengan bilangan lebih kecil; cek hasil dengan operasi kebalikan jika sesuai.",
+    "error_reading": "Minta anak menyebutkan informasi yang diketahui dan yang ditanyakan.",
+    "assistance": "Gunakan petunjuk bertahap lalu item berbeda tanpa bantuan.",
+    "review_intervals_days": [
+      1,
+      3,
+      7,
+      14,
+      30
+    ],
+    "on_error": "Kembali ke contoh konkret dan tinjau pada hari berikutnya; evaluasi ulang dengan ID kelompok berbeda.",
+    "evaluation": "8/10 mandiri, 2 tanggal, cakupan jenis bukti; tidak menghapus histori.",
+    "fact_leitner": "not_applicable_no_target_fact_ids"
+  },
+  "G5-C04": {
+    "type": "application",
+    "error_concept": "Jumlah harga diperoleh dengan menjumlahkan harga barang. Kembalian adalah uang bayar dikurangi total harga.",
+    "error_procedure": "Bermain toko dengan uang kertas tiruan dan daftar harga.",
+    "error_calculation": "Ulangi langkah dengan bilangan lebih kecil; cek hasil dengan operasi kebalikan jika sesuai.",
+    "error_reading": "Minta anak menyebutkan informasi yang diketahui dan yang ditanyakan.",
+    "assistance": "Gunakan petunjuk bertahap lalu item berbeda tanpa bantuan.",
+    "review_intervals_days": [
+      1,
+      3,
+      7,
+      14,
+      30
+    ],
+    "on_error": "Kembali ke contoh konkret dan tinjau pada hari berikutnya; evaluasi ulang dengan ID kelompok berbeda.",
+    "evaluation": "8/10 mandiri, 2 tanggal, cakupan jenis bukti; tidak menghapus histori.",
+    "fact_leitner": "not_applicable_no_target_fact_ids"
+  },
+  "G5-C05": {
+    "type": "concept",
+    "error_concept": "KPK adalah kelipatan positif terkecil yang dimiliki bersama. FPB adalah faktor terbesar yang membagi kedua bilangan.",
+    "error_procedure": "Tulis kelipatan atau daftar faktor kedua bilangan, lalu bandingkan.",
+    "error_calculation": "Ulangi langkah dengan bilangan lebih kecil; cek hasil dengan operasi kebalikan jika sesuai.",
+    "error_reading": "Minta anak menyebutkan informasi yang diketahui dan yang ditanyakan.",
+    "assistance": "Gunakan petunjuk bertahap lalu item berbeda tanpa bantuan.",
+    "review_intervals_days": [
+      1,
+      3,
+      7,
+      14,
+      30
+    ],
+    "on_error": "Kembali ke contoh konkret dan tinjau pada hari berikutnya; evaluasi ulang dengan ID kelompok berbeda.",
+    "evaluation": "8/10 mandiri, 2 tanggal, cakupan jenis bukti; tidak menghapus histori.",
+    "fact_leitner": "not_applicable_no_target_fact_ids"
+  },
+  "G5-C06": {
+    "type": "concept",
+    "error_concept": "Samakan penyebut untuk membandingkan pecahan. Pecahan campuran memiliki bagian bilangan bulat dan pecahan.",
+    "error_procedure": "Gunakan potongan kertas dengan ukuran keseluruhan yang sama.",
+    "error_calculation": "Ulangi langkah dengan bilangan lebih kecil; cek hasil dengan operasi kebalikan jika sesuai.",
+    "error_reading": "Minta anak menyebutkan informasi yang diketahui dan yang ditanyakan.",
+    "assistance": "Gunakan petunjuk bertahap lalu item berbeda tanpa bantuan.",
+    "review_intervals_days": [
+      1,
+      3,
+      7,
+      14,
+      30
+    ],
+    "on_error": "Kembali ke contoh konkret dan tinjau pada hari berikutnya; evaluasi ulang dengan ID kelompok berbeda.",
+    "evaluation": "8/10 mandiri, 2 tanggal, cakupan jenis bukti; tidak menghapus histori.",
+    "fact_leitner": "not_applicable_no_target_fact_ids"
+  },
+  "G5-C07": {
+    "type": "concept",
+    "error_concept": "Samakan penyebut, lalu jumlahkan atau kurangkan pembilang. Sederhanakan bila memungkinkan.",
+    "error_procedure": "Gambar dua batang pecahan dengan panjang sama dan beri sekat yang sama.",
+    "error_calculation": "Ulangi langkah dengan bilangan lebih kecil; cek hasil dengan operasi kebalikan jika sesuai.",
+    "error_reading": "Minta anak menyebutkan informasi yang diketahui dan yang ditanyakan.",
+    "assistance": "Gunakan petunjuk bertahap lalu item berbeda tanpa bantuan.",
+    "review_intervals_days": [
+      1,
+      3,
+      7,
+      14,
+      30
+    ],
+    "on_error": "Kembali ke contoh konkret dan tinjau pada hari berikutnya; evaluasi ulang dengan ID kelompok berbeda.",
+    "evaluation": "8/10 mandiri, 2 tanggal, cakupan jenis bukti; tidak menghapus histori.",
+    "fact_leitner": "not_applicable_no_target_fact_ids"
+  },
+  "G5-C08": {
+    "type": "concept",
+    "error_concept": "Pecahan, desimal, dan persen dapat menyatakan nilai yang sama. Persen berarti per seratus.",
+    "error_procedure": "Warnai 50 dari 100 petak untuk melihat hubungan ketiganya.",
+    "error_calculation": "Ulangi langkah dengan bilangan lebih kecil; cek hasil dengan operasi kebalikan jika sesuai.",
+    "error_reading": "Minta anak menyebutkan informasi yang diketahui dan yang ditanyakan.",
+    "assistance": "Gunakan petunjuk bertahap lalu item berbeda tanpa bantuan.",
+    "review_intervals_days": [
+      1,
+      3,
+      7,
+      14,
+      30
+    ],
+    "on_error": "Kembali ke contoh konkret dan tinjau pada hari berikutnya; evaluasi ulang dengan ID kelompok berbeda.",
+    "evaluation": "8/10 mandiri, 2 tanggal, cakupan jenis bukti; tidak menghapus histori.",
+    "fact_leitner": "not_applicable_no_target_fact_ids"
+  },
+  "G5-C09": {
+    "type": "concept",
+    "error_concept": "Nilai yang hilang dapat dicari menggunakan operasi kebalikan. Pola dapat berkembang dengan mengali atau membagi.",
+    "error_procedure": "Periksa jawaban dengan memasukkan nilai ke persamaan awal.",
+    "error_calculation": "Ulangi langkah dengan bilangan lebih kecil; cek hasil dengan operasi kebalikan jika sesuai.",
+    "error_reading": "Minta anak menyebutkan informasi yang diketahui dan yang ditanyakan.",
+    "assistance": "Gunakan petunjuk bertahap lalu item berbeda tanpa bantuan.",
+    "review_intervals_days": [
+      1,
+      3,
+      7,
+      14,
+      30
+    ],
+    "on_error": "Kembali ke contoh konkret dan tinjau pada hari berikutnya; evaluasi ulang dengan ID kelompok berbeda.",
+    "evaluation": "8/10 mandiri, 2 tanggal, cakupan jenis bukti; tidak menghapus histori.",
+    "fact_leitner": "not_applicable_no_target_fact_ids"
+  },
+  "G5-C10": {
+    "type": "application",
+    "error_concept": "Keliling adalah panjang seluruh sisi batas bangun.",
+    "error_procedure": "Ukur sisi-sisi buku lalu jumlahkan.",
+    "error_calculation": "Ulangi langkah dengan bilangan lebih kecil; cek hasil dengan operasi kebalikan jika sesuai.",
+    "error_reading": "Minta anak menyebutkan informasi yang diketahui dan yang ditanyakan.",
+    "assistance": "Gunakan petunjuk bertahap lalu item berbeda tanpa bantuan.",
+    "review_intervals_days": [
+      1,
+      3,
+      7,
+      14,
+      30
+    ],
+    "on_error": "Kembali ke contoh konkret dan tinjau pada hari berikutnya; evaluasi ulang dengan ID kelompok berbeda.",
+    "evaluation": "8/10 mandiri, 2 tanggal, cakupan jenis bukti; tidak menghapus histori.",
+    "fact_leitner": "not_applicable_no_target_fact_ids"
+  },
+  "G5-C11": {
+    "type": "application",
+    "error_concept": "Luas mengukur banyak satuan persegi yang menutupi bidang. Luas persegi panjang = panjang × lebar. Luas segitiga = setengah × alas × tinggi tegak lurus.",
+    "error_procedure": "Potong persegi panjang sepanjang diagonal untuk melihat dua segitiga sama luas.",
+    "error_calculation": "Ulangi langkah dengan bilangan lebih kecil; cek hasil dengan operasi kebalikan jika sesuai.",
+    "error_reading": "Minta anak menyebutkan informasi yang diketahui dan yang ditanyakan.",
+    "assistance": "Gunakan petunjuk bertahap lalu item berbeda tanpa bantuan.",
+    "review_intervals_days": [
+      1,
+      3,
+      7,
+      14,
+      30
+    ],
+    "on_error": "Kembali ke contoh konkret dan tinjau pada hari berikutnya; evaluasi ulang dengan ID kelompok berbeda.",
+    "evaluation": "8/10 mandiri, 2 tanggal, cakupan jenis bukti; tidak menghapus histori.",
+    "fact_leitner": "not_applicable_no_target_fact_ids"
+  },
+  "G5-C12": {
+    "type": "application",
+    "error_concept": "Durasi adalah selisih waktu mulai dan selesai. Sudut siku-siku besarnya 90°. Sudut lancip kurang dari 90°, sudut tumpul lebih dari 90° dan kurang dari 180°.",
+    "error_procedure": "Gunakan jam dan sudut kertas yang dilipat.",
+    "error_calculation": "Ulangi langkah dengan bilangan lebih kecil; cek hasil dengan operasi kebalikan jika sesuai.",
+    "error_reading": "Minta anak menyebutkan informasi yang diketahui dan yang ditanyakan.",
+    "assistance": "Gunakan petunjuk bertahap lalu item berbeda tanpa bantuan.",
+    "review_intervals_days": [
+      1,
+      3,
+      7,
+      14,
+      30
+    ],
+    "on_error": "Kembali ke contoh konkret dan tinjau pada hari berikutnya; evaluasi ulang dengan ID kelompok berbeda.",
+    "evaluation": "8/10 mandiri, 2 tanggal, cakupan jenis bukti; tidak menghapus histori.",
+    "fact_leitner": "not_applicable_no_target_fact_ids"
+  },
+  "G5-C13": {
+    "type": "concept",
+    "error_concept": "Kubus dan balok memiliki enam sisi datar. Kubus memiliki rusuk sama panjang. Pada peta petak, baca posisi sesuai aturan kolom dan baris.",
+    "error_procedure": "Susun kubus kecil dan lihat dari depan, samping, serta atas.",
+    "error_calculation": "Ulangi langkah dengan bilangan lebih kecil; cek hasil dengan operasi kebalikan jika sesuai.",
+    "error_reading": "Minta anak menyebutkan informasi yang diketahui dan yang ditanyakan.",
+    "assistance": "Gunakan petunjuk bertahap lalu item berbeda tanpa bantuan.",
+    "review_intervals_days": [
+      1,
+      3,
+      7,
+      14,
+      30
+    ],
+    "on_error": "Kembali ke contoh konkret dan tinjau pada hari berikutnya; evaluasi ulang dengan ID kelompok berbeda.",
+    "evaluation": "8/10 mandiri, 2 tanggal, cakupan jenis bukti; tidak menghapus histori.",
+    "fact_leitner": "not_applicable_no_target_fact_ids"
+  },
+  "G5-C14": {
+    "type": "application",
+    "error_concept": "Frekuensi adalah banyak kejadian dalam satu kategori. Jumlah frekuensi menunjukkan banyak seluruh data.",
+    "error_procedure": "Buat tabel hasil pengamatan lalu bandingkan kategori.",
+    "error_calculation": "Ulangi langkah dengan bilangan lebih kecil; cek hasil dengan operasi kebalikan jika sesuai.",
+    "error_reading": "Minta anak menyebutkan informasi yang diketahui dan yang ditanyakan.",
+    "assistance": "Gunakan petunjuk bertahap lalu item berbeda tanpa bantuan.",
+    "review_intervals_days": [
+      1,
+      3,
+      7,
+      14,
+      30
+    ],
+    "on_error": "Kembali ke contoh konkret dan tinjau pada hari berikutnya; evaluasi ulang dengan ID kelompok berbeda.",
+    "evaluation": "8/10 mandiri, 2 tanggal, cakupan jenis bukti; tidak menghapus histori.",
+    "fact_leitner": "not_applicable_no_target_fact_ids"
+  }
+}

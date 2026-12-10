@@ -1,0 +1,4160 @@
+[
+  {
+    "id": "G2-C01-002",
+    "grade": 2,
+    "competency_id": "G2-C01",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C01-003",
+    "grade": 2,
+    "competency_id": "G2-C01",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C01-005",
+    "grade": 2,
+    "competency_id": "G2-C01",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C01-007",
+    "grade": 2,
+    "competency_id": "G2-C01",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C01-008",
+    "grade": 2,
+    "competency_id": "G2-C01",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C01-010",
+    "grade": 2,
+    "competency_id": "G2-C01",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C01-011",
+    "grade": 2,
+    "competency_id": "G2-C01",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C01-013",
+    "grade": 2,
+    "competency_id": "G2-C01",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C01-014",
+    "grade": 2,
+    "competency_id": "G2-C01",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C01-016",
+    "grade": 2,
+    "competency_id": "G2-C01",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C01-018",
+    "grade": 2,
+    "competency_id": "G2-C01",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C01-019",
+    "grade": 2,
+    "competency_id": "G2-C01",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C02-002",
+    "grade": 2,
+    "competency_id": "G2-C02",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C02-003",
+    "grade": 2,
+    "competency_id": "G2-C02",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C02-005",
+    "grade": 2,
+    "competency_id": "G2-C02",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C02-007",
+    "grade": 2,
+    "competency_id": "G2-C02",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C02-008",
+    "grade": 2,
+    "competency_id": "G2-C02",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C02-010",
+    "grade": 2,
+    "competency_id": "G2-C02",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C02-011",
+    "grade": 2,
+    "competency_id": "G2-C02",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C02-013",
+    "grade": 2,
+    "competency_id": "G2-C02",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C02-014",
+    "grade": 2,
+    "competency_id": "G2-C02",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C02-016",
+    "grade": 2,
+    "competency_id": "G2-C02",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C02-018",
+    "grade": 2,
+    "competency_id": "G2-C02",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C02-019",
+    "grade": 2,
+    "competency_id": "G2-C02",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C03-002",
+    "grade": 2,
+    "competency_id": "G2-C03",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C03-003",
+    "grade": 2,
+    "competency_id": "G2-C03",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C03-005",
+    "grade": 2,
+    "competency_id": "G2-C03",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C03-007",
+    "grade": 2,
+    "competency_id": "G2-C03",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C03-008",
+    "grade": 2,
+    "competency_id": "G2-C03",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C03-010",
+    "grade": 2,
+    "competency_id": "G2-C03",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C03-011",
+    "grade": 2,
+    "competency_id": "G2-C03",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C03-013",
+    "grade": 2,
+    "competency_id": "G2-C03",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C03-014",
+    "grade": 2,
+    "competency_id": "G2-C03",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C03-016",
+    "grade": 2,
+    "competency_id": "G2-C03",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C03-018",
+    "grade": 2,
+    "competency_id": "G2-C03",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C03-019",
+    "grade": 2,
+    "competency_id": "G2-C03",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C04-002",
+    "grade": 2,
+    "competency_id": "G2-C04",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C04-003",
+    "grade": 2,
+    "competency_id": "G2-C04",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C04-005",
+    "grade": 2,
+    "competency_id": "G2-C04",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C04-007",
+    "grade": 2,
+    "competency_id": "G2-C04",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C04-008",
+    "grade": 2,
+    "competency_id": "G2-C04",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C04-010",
+    "grade": 2,
+    "competency_id": "G2-C04",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C04-011",
+    "grade": 2,
+    "competency_id": "G2-C04",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C04-013",
+    "grade": 2,
+    "competency_id": "G2-C04",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C04-014",
+    "grade": 2,
+    "competency_id": "G2-C04",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C04-016",
+    "grade": 2,
+    "competency_id": "G2-C04",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C04-018",
+    "grade": 2,
+    "competency_id": "G2-C04",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C04-019",
+    "grade": 2,
+    "competency_id": "G2-C04",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C05-002",
+    "grade": 2,
+    "competency_id": "G2-C05",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C05-003",
+    "grade": 2,
+    "competency_id": "G2-C05",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C05-005",
+    "grade": 2,
+    "competency_id": "G2-C05",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C05-006",
+    "grade": 2,
+    "competency_id": "G2-C05",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C05-007",
+    "grade": 2,
+    "competency_id": "G2-C05",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C05-009",
+    "grade": 2,
+    "competency_id": "G2-C05",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C05-010",
+    "grade": 2,
+    "competency_id": "G2-C05",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C05-012",
+    "grade": 2,
+    "competency_id": "G2-C05",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C05-014",
+    "grade": 2,
+    "competency_id": "G2-C05",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C05-015",
+    "grade": 2,
+    "competency_id": "G2-C05",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C05-018",
+    "grade": 2,
+    "competency_id": "G2-C05",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C05-019",
+    "grade": 2,
+    "competency_id": "G2-C05",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C06-001",
+    "grade": 2,
+    "competency_id": "G2-C06",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C06-002",
+    "grade": 2,
+    "competency_id": "G2-C06",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C06-003",
+    "grade": 2,
+    "competency_id": "G2-C06",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C06-004",
+    "grade": 2,
+    "competency_id": "G2-C06",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C06-005",
+    "grade": 2,
+    "competency_id": "G2-C06",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C06-006",
+    "grade": 2,
+    "competency_id": "G2-C06",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C06-007",
+    "grade": 2,
+    "competency_id": "G2-C06",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C06-011",
+    "grade": 2,
+    "competency_id": "G2-C06",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C06-015",
+    "grade": 2,
+    "competency_id": "G2-C06",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C06-019",
+    "grade": 2,
+    "competency_id": "G2-C06",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C07-002",
+    "grade": 2,
+    "competency_id": "G2-C07",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C07-003",
+    "grade": 2,
+    "competency_id": "G2-C07",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C07-005",
+    "grade": 2,
+    "competency_id": "G2-C07",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C07-007",
+    "grade": 2,
+    "competency_id": "G2-C07",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C07-008",
+    "grade": 2,
+    "competency_id": "G2-C07",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C07-010",
+    "grade": 2,
+    "competency_id": "G2-C07",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C07-011",
+    "grade": 2,
+    "competency_id": "G2-C07",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C07-013",
+    "grade": 2,
+    "competency_id": "G2-C07",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C07-014",
+    "grade": 2,
+    "competency_id": "G2-C07",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C07-016",
+    "grade": 2,
+    "competency_id": "G2-C07",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C07-018",
+    "grade": 2,
+    "competency_id": "G2-C07",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C07-019",
+    "grade": 2,
+    "competency_id": "G2-C07",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C08-002",
+    "grade": 2,
+    "competency_id": "G2-C08",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C08-003",
+    "grade": 2,
+    "competency_id": "G2-C08",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C08-005",
+    "grade": 2,
+    "competency_id": "G2-C08",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C08-007",
+    "grade": 2,
+    "competency_id": "G2-C08",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C08-008",
+    "grade": 2,
+    "competency_id": "G2-C08",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C08-010",
+    "grade": 2,
+    "competency_id": "G2-C08",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C08-011",
+    "grade": 2,
+    "competency_id": "G2-C08",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C08-013",
+    "grade": 2,
+    "competency_id": "G2-C08",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C08-014",
+    "grade": 2,
+    "competency_id": "G2-C08",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C08-016",
+    "grade": 2,
+    "competency_id": "G2-C08",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C08-018",
+    "grade": 2,
+    "competency_id": "G2-C08",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C08-019",
+    "grade": 2,
+    "competency_id": "G2-C08",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C09-001",
+    "grade": 2,
+    "competency_id": "G2-C09",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C09-002",
+    "grade": 2,
+    "competency_id": "G2-C09",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C09-003",
+    "grade": 2,
+    "competency_id": "G2-C09",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C09-004",
+    "grade": 2,
+    "competency_id": "G2-C09",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C09-005",
+    "grade": 2,
+    "competency_id": "G2-C09",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C09-006",
+    "grade": 2,
+    "competency_id": "G2-C09",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C09-007",
+    "grade": 2,
+    "competency_id": "G2-C09",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C09-008",
+    "grade": 2,
+    "competency_id": "G2-C09",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C09-009",
+    "grade": 2,
+    "competency_id": "G2-C09",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C09-010",
+    "grade": 2,
+    "competency_id": "G2-C09",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C09-011",
+    "grade": 2,
+    "competency_id": "G2-C09",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C09-012",
+    "grade": 2,
+    "competency_id": "G2-C09",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C09-013",
+    "grade": 2,
+    "competency_id": "G2-C09",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C10-001",
+    "grade": 2,
+    "competency_id": "G2-C10",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C10-002",
+    "grade": 2,
+    "competency_id": "G2-C10",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C10-003",
+    "grade": 2,
+    "competency_id": "G2-C10",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C10-004",
+    "grade": 2,
+    "competency_id": "G2-C10",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C10-005",
+    "grade": 2,
+    "competency_id": "G2-C10",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C10-006",
+    "grade": 2,
+    "competency_id": "G2-C10",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C11-002",
+    "grade": 2,
+    "competency_id": "G2-C11",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C11-003",
+    "grade": 2,
+    "competency_id": "G2-C11",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C11-005",
+    "grade": 2,
+    "competency_id": "G2-C11",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C11-007",
+    "grade": 2,
+    "competency_id": "G2-C11",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C11-008",
+    "grade": 2,
+    "competency_id": "G2-C11",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C11-010",
+    "grade": 2,
+    "competency_id": "G2-C11",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C11-011",
+    "grade": 2,
+    "competency_id": "G2-C11",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C11-013",
+    "grade": 2,
+    "competency_id": "G2-C11",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C11-014",
+    "grade": 2,
+    "competency_id": "G2-C11",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C11-016",
+    "grade": 2,
+    "competency_id": "G2-C11",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C11-018",
+    "grade": 2,
+    "competency_id": "G2-C11",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G2-C11-019",
+    "grade": 2,
+    "competency_id": "G2-C11",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C01-002",
+    "grade": 5,
+    "competency_id": "G5-C01",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C01-003",
+    "grade": 5,
+    "competency_id": "G5-C01",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C01-005",
+    "grade": 5,
+    "competency_id": "G5-C01",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C01-007",
+    "grade": 5,
+    "competency_id": "G5-C01",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C01-008",
+    "grade": 5,
+    "competency_id": "G5-C01",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C01-010",
+    "grade": 5,
+    "competency_id": "G5-C01",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C01-011",
+    "grade": 5,
+    "competency_id": "G5-C01",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C01-013",
+    "grade": 5,
+    "competency_id": "G5-C01",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C01-014",
+    "grade": 5,
+    "competency_id": "G5-C01",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C01-016",
+    "grade": 5,
+    "competency_id": "G5-C01",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C01-018",
+    "grade": 5,
+    "competency_id": "G5-C01",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C01-019",
+    "grade": 5,
+    "competency_id": "G5-C01",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C02-002",
+    "grade": 5,
+    "competency_id": "G5-C02",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C02-003",
+    "grade": 5,
+    "competency_id": "G5-C02",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C02-005",
+    "grade": 5,
+    "competency_id": "G5-C02",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C02-007",
+    "grade": 5,
+    "competency_id": "G5-C02",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C02-008",
+    "grade": 5,
+    "competency_id": "G5-C02",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C02-010",
+    "grade": 5,
+    "competency_id": "G5-C02",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C02-011",
+    "grade": 5,
+    "competency_id": "G5-C02",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C02-013",
+    "grade": 5,
+    "competency_id": "G5-C02",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C02-014",
+    "grade": 5,
+    "competency_id": "G5-C02",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C02-016",
+    "grade": 5,
+    "competency_id": "G5-C02",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C02-018",
+    "grade": 5,
+    "competency_id": "G5-C02",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C02-019",
+    "grade": 5,
+    "competency_id": "G5-C02",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C03-002",
+    "grade": 5,
+    "competency_id": "G5-C03",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C03-003",
+    "grade": 5,
+    "competency_id": "G5-C03",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C03-005",
+    "grade": 5,
+    "competency_id": "G5-C03",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C03-007",
+    "grade": 5,
+    "competency_id": "G5-C03",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C03-008",
+    "grade": 5,
+    "competency_id": "G5-C03",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C03-010",
+    "grade": 5,
+    "competency_id": "G5-C03",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C03-011",
+    "grade": 5,
+    "competency_id": "G5-C03",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C03-013",
+    "grade": 5,
+    "competency_id": "G5-C03",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C03-014",
+    "grade": 5,
+    "competency_id": "G5-C03",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C03-016",
+    "grade": 5,
+    "competency_id": "G5-C03",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C03-018",
+    "grade": 5,
+    "competency_id": "G5-C03",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C03-019",
+    "grade": 5,
+    "competency_id": "G5-C03",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C04-002",
+    "grade": 5,
+    "competency_id": "G5-C04",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C04-003",
+    "grade": 5,
+    "competency_id": "G5-C04",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C04-005",
+    "grade": 5,
+    "competency_id": "G5-C04",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C04-007",
+    "grade": 5,
+    "competency_id": "G5-C04",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C04-008",
+    "grade": 5,
+    "competency_id": "G5-C04",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C04-010",
+    "grade": 5,
+    "competency_id": "G5-C04",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C04-011",
+    "grade": 5,
+    "competency_id": "G5-C04",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C04-013",
+    "grade": 5,
+    "competency_id": "G5-C04",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C04-014",
+    "grade": 5,
+    "competency_id": "G5-C04",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C04-016",
+    "grade": 5,
+    "competency_id": "G5-C04",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C04-018",
+    "grade": 5,
+    "competency_id": "G5-C04",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C04-019",
+    "grade": 5,
+    "competency_id": "G5-C04",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C05-002",
+    "grade": 5,
+    "competency_id": "G5-C05",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C05-003",
+    "grade": 5,
+    "competency_id": "G5-C05",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C05-005",
+    "grade": 5,
+    "competency_id": "G5-C05",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C05-007",
+    "grade": 5,
+    "competency_id": "G5-C05",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C05-008",
+    "grade": 5,
+    "competency_id": "G5-C05",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C05-010",
+    "grade": 5,
+    "competency_id": "G5-C05",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C05-011",
+    "grade": 5,
+    "competency_id": "G5-C05",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C05-013",
+    "grade": 5,
+    "competency_id": "G5-C05",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C05-014",
+    "grade": 5,
+    "competency_id": "G5-C05",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C05-016",
+    "grade": 5,
+    "competency_id": "G5-C05",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C05-018",
+    "grade": 5,
+    "competency_id": "G5-C05",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C05-019",
+    "grade": 5,
+    "competency_id": "G5-C05",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C06-002",
+    "grade": 5,
+    "competency_id": "G5-C06",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C06-003",
+    "grade": 5,
+    "competency_id": "G5-C06",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C06-005",
+    "grade": 5,
+    "competency_id": "G5-C06",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C06-007",
+    "grade": 5,
+    "competency_id": "G5-C06",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C06-008",
+    "grade": 5,
+    "competency_id": "G5-C06",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C06-010",
+    "grade": 5,
+    "competency_id": "G5-C06",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C06-011",
+    "grade": 5,
+    "competency_id": "G5-C06",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C06-013",
+    "grade": 5,
+    "competency_id": "G5-C06",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C06-014",
+    "grade": 5,
+    "competency_id": "G5-C06",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C06-016",
+    "grade": 5,
+    "competency_id": "G5-C06",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C06-018",
+    "grade": 5,
+    "competency_id": "G5-C06",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C06-019",
+    "grade": 5,
+    "competency_id": "G5-C06",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C07-002",
+    "grade": 5,
+    "competency_id": "G5-C07",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C07-003",
+    "grade": 5,
+    "competency_id": "G5-C07",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C07-005",
+    "grade": 5,
+    "competency_id": "G5-C07",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C07-007",
+    "grade": 5,
+    "competency_id": "G5-C07",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C07-008",
+    "grade": 5,
+    "competency_id": "G5-C07",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C07-010",
+    "grade": 5,
+    "competency_id": "G5-C07",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C07-011",
+    "grade": 5,
+    "competency_id": "G5-C07",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C07-013",
+    "grade": 5,
+    "competency_id": "G5-C07",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C07-014",
+    "grade": 5,
+    "competency_id": "G5-C07",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C07-016",
+    "grade": 5,
+    "competency_id": "G5-C07",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C07-018",
+    "grade": 5,
+    "competency_id": "G5-C07",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C07-019",
+    "grade": 5,
+    "competency_id": "G5-C07",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C08-002",
+    "grade": 5,
+    "competency_id": "G5-C08",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C08-003",
+    "grade": 5,
+    "competency_id": "G5-C08",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C08-005",
+    "grade": 5,
+    "competency_id": "G5-C08",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C08-007",
+    "grade": 5,
+    "competency_id": "G5-C08",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C08-008",
+    "grade": 5,
+    "competency_id": "G5-C08",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C08-010",
+    "grade": 5,
+    "competency_id": "G5-C08",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C08-011",
+    "grade": 5,
+    "competency_id": "G5-C08",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C08-013",
+    "grade": 5,
+    "competency_id": "G5-C08",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C08-014",
+    "grade": 5,
+    "competency_id": "G5-C08",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C08-016",
+    "grade": 5,
+    "competency_id": "G5-C08",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C08-018",
+    "grade": 5,
+    "competency_id": "G5-C08",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C08-019",
+    "grade": 5,
+    "competency_id": "G5-C08",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C09-002",
+    "grade": 5,
+    "competency_id": "G5-C09",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C09-003",
+    "grade": 5,
+    "competency_id": "G5-C09",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C09-005",
+    "grade": 5,
+    "competency_id": "G5-C09",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C09-007",
+    "grade": 5,
+    "competency_id": "G5-C09",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C09-008",
+    "grade": 5,
+    "competency_id": "G5-C09",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C09-010",
+    "grade": 5,
+    "competency_id": "G5-C09",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C09-011",
+    "grade": 5,
+    "competency_id": "G5-C09",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C09-013",
+    "grade": 5,
+    "competency_id": "G5-C09",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C09-014",
+    "grade": 5,
+    "competency_id": "G5-C09",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C09-016",
+    "grade": 5,
+    "competency_id": "G5-C09",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C09-018",
+    "grade": 5,
+    "competency_id": "G5-C09",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C09-019",
+    "grade": 5,
+    "competency_id": "G5-C09",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C10-002",
+    "grade": 5,
+    "competency_id": "G5-C10",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C10-003",
+    "grade": 5,
+    "competency_id": "G5-C10",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C10-005",
+    "grade": 5,
+    "competency_id": "G5-C10",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C10-007",
+    "grade": 5,
+    "competency_id": "G5-C10",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C10-009",
+    "grade": 5,
+    "competency_id": "G5-C10",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C10-011",
+    "grade": 5,
+    "competency_id": "G5-C10",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C10-013",
+    "grade": 5,
+    "competency_id": "G5-C10",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C10-015",
+    "grade": 5,
+    "competency_id": "G5-C10",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C10-017",
+    "grade": 5,
+    "competency_id": "G5-C10",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C10-018",
+    "grade": 5,
+    "competency_id": "G5-C10",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C11-002",
+    "grade": 5,
+    "competency_id": "G5-C11",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C11-003",
+    "grade": 5,
+    "competency_id": "G5-C11",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C11-005",
+    "grade": 5,
+    "competency_id": "G5-C11",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C11-007",
+    "grade": 5,
+    "competency_id": "G5-C11",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C11-008",
+    "grade": 5,
+    "competency_id": "G5-C11",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C11-010",
+    "grade": 5,
+    "competency_id": "G5-C11",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C11-011",
+    "grade": 5,
+    "competency_id": "G5-C11",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C11-013",
+    "grade": 5,
+    "competency_id": "G5-C11",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C11-014",
+    "grade": 5,
+    "competency_id": "G5-C11",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C11-016",
+    "grade": 5,
+    "competency_id": "G5-C11",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C11-018",
+    "grade": 5,
+    "competency_id": "G5-C11",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C11-019",
+    "grade": 5,
+    "competency_id": "G5-C11",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C12-002",
+    "grade": 5,
+    "competency_id": "G5-C12",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C12-003",
+    "grade": 5,
+    "competency_id": "G5-C12",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C12-005",
+    "grade": 5,
+    "competency_id": "G5-C12",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C12-007",
+    "grade": 5,
+    "competency_id": "G5-C12",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C12-008",
+    "grade": 5,
+    "competency_id": "G5-C12",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C12-010",
+    "grade": 5,
+    "competency_id": "G5-C12",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C12-011",
+    "grade": 5,
+    "competency_id": "G5-C12",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C12-013",
+    "grade": 5,
+    "competency_id": "G5-C12",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C12-014",
+    "grade": 5,
+    "competency_id": "G5-C12",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C12-016",
+    "grade": 5,
+    "competency_id": "G5-C12",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C12-018",
+    "grade": 5,
+    "competency_id": "G5-C12",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C12-019",
+    "grade": 5,
+    "competency_id": "G5-C12",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C13-002",
+    "grade": 5,
+    "competency_id": "G5-C13",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C13-003",
+    "grade": 5,
+    "competency_id": "G5-C13",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C13-005",
+    "grade": 5,
+    "competency_id": "G5-C13",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C13-007",
+    "grade": 5,
+    "competency_id": "G5-C13",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C13-008",
+    "grade": 5,
+    "competency_id": "G5-C13",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C13-010",
+    "grade": 5,
+    "competency_id": "G5-C13",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C13-011",
+    "grade": 5,
+    "competency_id": "G5-C13",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C13-013",
+    "grade": 5,
+    "competency_id": "G5-C13",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C13-014",
+    "grade": 5,
+    "competency_id": "G5-C13",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C13-016",
+    "grade": 5,
+    "competency_id": "G5-C13",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C13-018",
+    "grade": 5,
+    "competency_id": "G5-C13",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C13-019",
+    "grade": 5,
+    "competency_id": "G5-C13",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C14-002",
+    "grade": 5,
+    "competency_id": "G5-C14",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C14-003",
+    "grade": 5,
+    "competency_id": "G5-C14",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C14-005",
+    "grade": 5,
+    "competency_id": "G5-C14",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C14-007",
+    "grade": 5,
+    "competency_id": "G5-C14",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C14-008",
+    "grade": 5,
+    "competency_id": "G5-C14",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C14-010",
+    "grade": 5,
+    "competency_id": "G5-C14",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C14-011",
+    "grade": 5,
+    "competency_id": "G5-C14",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C14-013",
+    "grade": 5,
+    "competency_id": "G5-C14",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C14-014",
+    "grade": 5,
+    "competency_id": "G5-C14",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C14-016",
+    "grade": 5,
+    "competency_id": "G5-C14",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C14-018",
+    "grade": 5,
+    "competency_id": "G5-C14",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "G5-C14-019",
+    "grade": 5,
+    "competency_id": "G5-C14",
+    "bank": "practice",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG2-01-01",
+    "grade": 2,
+    "competency_id": "G2-C01",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG2-01-02",
+    "grade": 2,
+    "competency_id": "G2-C01",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG2-01-03",
+    "grade": 2,
+    "competency_id": "G2-C01",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG2-01-04",
+    "grade": 2,
+    "competency_id": "G2-C01",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG2-01-05",
+    "grade": 2,
+    "competency_id": "G2-C01",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG2-01-06",
+    "grade": 2,
+    "competency_id": "G2-C01",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG2-01-07",
+    "grade": 2,
+    "competency_id": "G2-C01",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG2-01-08",
+    "grade": 2,
+    "competency_id": "G2-C01",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG2-02-01",
+    "grade": 2,
+    "competency_id": "G2-C02",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG2-02-02",
+    "grade": 2,
+    "competency_id": "G2-C02",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG2-02-03",
+    "grade": 2,
+    "competency_id": "G2-C02",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG2-02-04",
+    "grade": 2,
+    "competency_id": "G2-C02",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG2-02-05",
+    "grade": 2,
+    "competency_id": "G2-C02",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG2-02-06",
+    "grade": 2,
+    "competency_id": "G2-C02",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG2-02-07",
+    "grade": 2,
+    "competency_id": "G2-C02",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG2-02-08",
+    "grade": 2,
+    "competency_id": "G2-C02",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG2-03-01",
+    "grade": 2,
+    "competency_id": "G2-C03",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG2-03-02",
+    "grade": 2,
+    "competency_id": "G2-C03",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG2-03-03",
+    "grade": 2,
+    "competency_id": "G2-C03",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG2-03-04",
+    "grade": 2,
+    "competency_id": "G2-C03",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG2-03-05",
+    "grade": 2,
+    "competency_id": "G2-C03",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG2-03-06",
+    "grade": 2,
+    "competency_id": "G2-C03",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG2-03-07",
+    "grade": 2,
+    "competency_id": "G2-C03",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG2-03-08",
+    "grade": 2,
+    "competency_id": "G2-C03",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG2-04-01",
+    "grade": 2,
+    "competency_id": "G2-C04",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG2-04-02",
+    "grade": 2,
+    "competency_id": "G2-C04",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG2-04-03",
+    "grade": 2,
+    "competency_id": "G2-C04",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG2-04-04",
+    "grade": 2,
+    "competency_id": "G2-C04",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG2-04-05",
+    "grade": 2,
+    "competency_id": "G2-C04",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG2-04-06",
+    "grade": 2,
+    "competency_id": "G2-C04",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG2-04-07",
+    "grade": 2,
+    "competency_id": "G2-C04",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG2-04-08",
+    "grade": 2,
+    "competency_id": "G2-C04",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG2-05-01",
+    "grade": 2,
+    "competency_id": "G2-C05",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG2-05-02",
+    "grade": 2,
+    "competency_id": "G2-C05",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG2-05-03",
+    "grade": 2,
+    "competency_id": "G2-C05",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG2-05-04",
+    "grade": 2,
+    "competency_id": "G2-C05",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG2-05-05",
+    "grade": 2,
+    "competency_id": "G2-C05",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG2-05-06",
+    "grade": 2,
+    "competency_id": "G2-C05",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG2-07-01",
+    "grade": 2,
+    "competency_id": "G2-C07",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG2-07-02",
+    "grade": 2,
+    "competency_id": "G2-C07",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG2-07-03",
+    "grade": 2,
+    "competency_id": "G2-C07",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG2-07-04",
+    "grade": 2,
+    "competency_id": "G2-C07",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG2-07-05",
+    "grade": 2,
+    "competency_id": "G2-C07",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG2-07-06",
+    "grade": 2,
+    "competency_id": "G2-C07",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG2-07-07",
+    "grade": 2,
+    "competency_id": "G2-C07",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG2-07-08",
+    "grade": 2,
+    "competency_id": "G2-C07",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG2-08-01",
+    "grade": 2,
+    "competency_id": "G2-C08",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG2-08-02",
+    "grade": 2,
+    "competency_id": "G2-C08",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG2-08-03",
+    "grade": 2,
+    "competency_id": "G2-C08",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG2-08-04",
+    "grade": 2,
+    "competency_id": "G2-C08",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG2-08-05",
+    "grade": 2,
+    "competency_id": "G2-C08",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG2-08-06",
+    "grade": 2,
+    "competency_id": "G2-C08",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG2-08-07",
+    "grade": 2,
+    "competency_id": "G2-C08",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG2-08-08",
+    "grade": 2,
+    "competency_id": "G2-C08",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG2-11-01",
+    "grade": 2,
+    "competency_id": "G2-C11",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG2-11-02",
+    "grade": 2,
+    "competency_id": "G2-C11",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG2-11-03",
+    "grade": 2,
+    "competency_id": "G2-C11",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG2-11-04",
+    "grade": 2,
+    "competency_id": "G2-C11",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG2-11-05",
+    "grade": 2,
+    "competency_id": "G2-C11",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG2-11-06",
+    "grade": 2,
+    "competency_id": "G2-C11",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG2-11-07",
+    "grade": 2,
+    "competency_id": "G2-C11",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG2-11-08",
+    "grade": 2,
+    "competency_id": "G2-C11",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-01-01",
+    "grade": 5,
+    "competency_id": "G5-C01",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-01-02",
+    "grade": 5,
+    "competency_id": "G5-C01",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-01-03",
+    "grade": 5,
+    "competency_id": "G5-C01",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-01-04",
+    "grade": 5,
+    "competency_id": "G5-C01",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-01-05",
+    "grade": 5,
+    "competency_id": "G5-C01",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-01-06",
+    "grade": 5,
+    "competency_id": "G5-C01",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-01-07",
+    "grade": 5,
+    "competency_id": "G5-C01",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-01-08",
+    "grade": 5,
+    "competency_id": "G5-C01",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-02-01",
+    "grade": 5,
+    "competency_id": "G5-C02",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-02-02",
+    "grade": 5,
+    "competency_id": "G5-C02",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-02-03",
+    "grade": 5,
+    "competency_id": "G5-C02",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-02-04",
+    "grade": 5,
+    "competency_id": "G5-C02",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-02-05",
+    "grade": 5,
+    "competency_id": "G5-C02",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-02-06",
+    "grade": 5,
+    "competency_id": "G5-C02",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-02-07",
+    "grade": 5,
+    "competency_id": "G5-C02",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-02-08",
+    "grade": 5,
+    "competency_id": "G5-C02",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-03-01",
+    "grade": 5,
+    "competency_id": "G5-C03",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-03-02",
+    "grade": 5,
+    "competency_id": "G5-C03",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-03-03",
+    "grade": 5,
+    "competency_id": "G5-C03",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-03-04",
+    "grade": 5,
+    "competency_id": "G5-C03",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-03-05",
+    "grade": 5,
+    "competency_id": "G5-C03",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-03-06",
+    "grade": 5,
+    "competency_id": "G5-C03",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-03-07",
+    "grade": 5,
+    "competency_id": "G5-C03",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-03-08",
+    "grade": 5,
+    "competency_id": "G5-C03",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-04-01",
+    "grade": 5,
+    "competency_id": "G5-C04",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-04-02",
+    "grade": 5,
+    "competency_id": "G5-C04",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-04-03",
+    "grade": 5,
+    "competency_id": "G5-C04",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-04-04",
+    "grade": 5,
+    "competency_id": "G5-C04",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-04-05",
+    "grade": 5,
+    "competency_id": "G5-C04",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-04-06",
+    "grade": 5,
+    "competency_id": "G5-C04",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-04-07",
+    "grade": 5,
+    "competency_id": "G5-C04",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-04-08",
+    "grade": 5,
+    "competency_id": "G5-C04",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-05-01",
+    "grade": 5,
+    "competency_id": "G5-C05",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-05-02",
+    "grade": 5,
+    "competency_id": "G5-C05",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-05-03",
+    "grade": 5,
+    "competency_id": "G5-C05",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-05-04",
+    "grade": 5,
+    "competency_id": "G5-C05",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-05-05",
+    "grade": 5,
+    "competency_id": "G5-C05",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-05-06",
+    "grade": 5,
+    "competency_id": "G5-C05",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-05-07",
+    "grade": 5,
+    "competency_id": "G5-C05",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-05-08",
+    "grade": 5,
+    "competency_id": "G5-C05",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-06-01",
+    "grade": 5,
+    "competency_id": "G5-C06",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-06-02",
+    "grade": 5,
+    "competency_id": "G5-C06",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-06-03",
+    "grade": 5,
+    "competency_id": "G5-C06",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-06-04",
+    "grade": 5,
+    "competency_id": "G5-C06",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-06-05",
+    "grade": 5,
+    "competency_id": "G5-C06",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-06-06",
+    "grade": 5,
+    "competency_id": "G5-C06",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-06-07",
+    "grade": 5,
+    "competency_id": "G5-C06",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-06-08",
+    "grade": 5,
+    "competency_id": "G5-C06",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-07-01",
+    "grade": 5,
+    "competency_id": "G5-C07",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-07-02",
+    "grade": 5,
+    "competency_id": "G5-C07",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-07-03",
+    "grade": 5,
+    "competency_id": "G5-C07",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-07-04",
+    "grade": 5,
+    "competency_id": "G5-C07",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-07-05",
+    "grade": 5,
+    "competency_id": "G5-C07",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-07-06",
+    "grade": 5,
+    "competency_id": "G5-C07",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-07-07",
+    "grade": 5,
+    "competency_id": "G5-C07",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-07-08",
+    "grade": 5,
+    "competency_id": "G5-C07",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-08-01",
+    "grade": 5,
+    "competency_id": "G5-C08",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-08-02",
+    "grade": 5,
+    "competency_id": "G5-C08",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-08-03",
+    "grade": 5,
+    "competency_id": "G5-C08",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-08-04",
+    "grade": 5,
+    "competency_id": "G5-C08",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-08-05",
+    "grade": 5,
+    "competency_id": "G5-C08",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-08-06",
+    "grade": 5,
+    "competency_id": "G5-C08",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-08-07",
+    "grade": 5,
+    "competency_id": "G5-C08",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-08-08",
+    "grade": 5,
+    "competency_id": "G5-C08",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-09-01",
+    "grade": 5,
+    "competency_id": "G5-C09",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-09-02",
+    "grade": 5,
+    "competency_id": "G5-C09",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-09-03",
+    "grade": 5,
+    "competency_id": "G5-C09",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-09-04",
+    "grade": 5,
+    "competency_id": "G5-C09",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-09-05",
+    "grade": 5,
+    "competency_id": "G5-C09",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-09-06",
+    "grade": 5,
+    "competency_id": "G5-C09",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-09-07",
+    "grade": 5,
+    "competency_id": "G5-C09",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-09-08",
+    "grade": 5,
+    "competency_id": "G5-C09",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-10-01",
+    "grade": 5,
+    "competency_id": "G5-C10",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-10-02",
+    "grade": 5,
+    "competency_id": "G5-C10",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-10-03",
+    "grade": 5,
+    "competency_id": "G5-C10",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-10-04",
+    "grade": 5,
+    "competency_id": "G5-C10",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-10-05",
+    "grade": 5,
+    "competency_id": "G5-C10",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-11-01",
+    "grade": 5,
+    "competency_id": "G5-C11",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-11-02",
+    "grade": 5,
+    "competency_id": "G5-C11",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-11-03",
+    "grade": 5,
+    "competency_id": "G5-C11",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-11-04",
+    "grade": 5,
+    "competency_id": "G5-C11",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-11-05",
+    "grade": 5,
+    "competency_id": "G5-C11",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-11-06",
+    "grade": 5,
+    "competency_id": "G5-C11",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-11-07",
+    "grade": 5,
+    "competency_id": "G5-C11",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-11-08",
+    "grade": 5,
+    "competency_id": "G5-C11",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-12-01",
+    "grade": 5,
+    "competency_id": "G5-C12",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-12-02",
+    "grade": 5,
+    "competency_id": "G5-C12",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-12-03",
+    "grade": 5,
+    "competency_id": "G5-C12",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-12-04",
+    "grade": 5,
+    "competency_id": "G5-C12",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-12-05",
+    "grade": 5,
+    "competency_id": "G5-C12",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-12-06",
+    "grade": 5,
+    "competency_id": "G5-C12",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-12-07",
+    "grade": 5,
+    "competency_id": "G5-C12",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-12-08",
+    "grade": 5,
+    "competency_id": "G5-C12",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-13-01",
+    "grade": 5,
+    "competency_id": "G5-C13",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-13-02",
+    "grade": 5,
+    "competency_id": "G5-C13",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-13-03",
+    "grade": 5,
+    "competency_id": "G5-C13",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-13-04",
+    "grade": 5,
+    "competency_id": "G5-C13",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-13-05",
+    "grade": 5,
+    "competency_id": "G5-C13",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-13-06",
+    "grade": 5,
+    "competency_id": "G5-C13",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-13-07",
+    "grade": 5,
+    "competency_id": "G5-C13",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-13-08",
+    "grade": 5,
+    "competency_id": "G5-C13",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-14-01",
+    "grade": 5,
+    "competency_id": "G5-C14",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-14-02",
+    "grade": 5,
+    "competency_id": "G5-C14",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-14-03",
+    "grade": 5,
+    "competency_id": "G5-C14",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-14-04",
+    "grade": 5,
+    "competency_id": "G5-C14",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-14-05",
+    "grade": 5,
+    "competency_id": "G5-C14",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-14-06",
+    "grade": 5,
+    "competency_id": "G5-C14",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-14-07",
+    "grade": 5,
+    "competency_id": "G5-C14",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  },
+  {
+    "id": "DG5-14-08",
+    "grade": 5,
+    "competency_id": "G5-C14",
+    "bank": "diagnostic",
+    "operation_check": "PASS",
+    "issues": [],
+    "human_pedagogical_review": "PENDING"
+  }
+]

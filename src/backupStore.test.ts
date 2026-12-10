@@ -26,3 +26,13 @@ it('exports CP08.6 payload schema 4 and still accepts CP07 schema 1',async()=>{c
 it('restores Learning Center practice and rejects it in legacy schema',async()=>{const p=await createProfile(2,pref,a);let s=await openSession(p.id,2,'practice','G2-C01',a);s=await saveAnswer(s,currentQuestion(s).accepted_answers[0],10,a);const data=await snapshot(p.id,a);expect(data.schema).toBe(4);expect(()=>validateBackup({...data,schema:2})).toThrow();await restoreBackup(data,b);const resumed=await openSession(p.id,2,'practice','G2-C01',b);expect(resumed.events).toEqual(s.events);expect(resumed.results).toEqual({});});
 
 it('round-trips grade 2 and 5 provisional diagnostics in schema 4 and rejects legacy schema',async()=>{for(const grade of [2,5] as const){const p=await createProfile(grade,pref,a);let s=await openSession(p.id,grade,'diagnostic',undefined,a);s=await saveAnswer(s,currentQuestion(s).accepted_answers[0],10,a);const data=await snapshot(p.id,a);expect(data.schema).toBe(4);expect(()=>validateBackup({...data,schema:3})).toThrow();await restoreBackup(data,b);const resumed=await openSession(p.id,grade,'diagnostic',undefined,b);expect(resumed.events).toEqual(s.events);expect(resumed.queue).toEqual(s.queue);}});
+
+it('round-trips approved grade 2 and 5 daily sessions including concept review',async()=>{
+ const {prepareDailyContent}=await import('./dailyContent'),{dailyMetadata}=await import('./dailyMetadata'),{launchDaily,confirmLesson,answerDaily,nextDaily,readDaily}=await import('./dailyStore'),{addDays}=await import('./dailyEngine'),{getQuestion,localDate}=await import('./learningEngine');
+ const cat=prepareDailyContent(dailyMetadata).catalog;
+ for(const grade of [2,5] as const){const profile=await createProfile(grade,pref,a);const c=cat.competencies.find(c=>c.grade===grade&&c.required_for_path&&!c.prerequisite_ids.length)!;
+ // Seed a prior completed state to test persistence of the new event purpose, not to grant real user mastery.
+ const date=localDate();await a.dailyStates.put({profileId:profile.id,grade,maxDate:addDays(date,-1),retryBacklog:[],facts:{},completed:{[c.id]:addDays(date,-1)},sessionIds:[],sequence:0,revision:0,optional:false});
+ let p=await launchDaily(profile.id,grade,cat,a);p=await confirmLesson(p,cat,a);while(p.sessions.at(-1)!.status==='active'){const s=p.sessions.at(-1)!,q=getQuestion(s.queue[s.cursor].questionId);p=await answerDaily(p,cat,q.accepted_answers[0],1,a);p=await nextDaily(p,cat,a);}
+ expect(p.events.some(e=>e.purpose==='concept_review')).toBe(true);const data=await snapshot(profile.id,a);await restoreBackup(data,b);expect(await readDaily(profile.id,grade,b)).toEqual(p);}
+});

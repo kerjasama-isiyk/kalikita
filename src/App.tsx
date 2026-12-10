@@ -12,7 +12,7 @@ import ProfileSettings from './ProfileSettings';
 import { Welcome, Onboarding } from './Onboarding';
 import ChildDashboard from './ChildDashboard';
 import baseline from './content-baseline.json';
-import metadata from './daily-metadata.json';
+import {dailyMetadata as metadata} from './dailyMetadata';
 import {prepareDailyContent} from './dailyContent';
 const dailyContent=prepareDailyContent(metadata);
 const pwaLabels: Record<PwaState,string> = {initializing:'Menyiapkan cache…',ready:'Cache aplikasi siap',update:'Pembaruan tersedia',unsupported:'PWA tidak didukung',dev:'Mode pengembangan',error:'Cache belum siap'};

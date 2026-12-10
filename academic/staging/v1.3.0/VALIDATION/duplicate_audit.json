@@ -1,0 +1,8 @@
+{
+  "new_prompt_exact_duplicates": 0,
+  "old_runtime_ids_preserved": 462,
+  "reserved_excluded": 171,
+  "reserved_reason": "already diagnostic source; no reuse as evaluation",
+  "existing_diagnostic_practice_group_overlap": 0,
+  "semantic_equivalence_review": "PENDING independent review; legacy canonical groups preserved"
+}

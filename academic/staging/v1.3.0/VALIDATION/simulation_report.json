@@ -1,0 +1,326 @@
+{
+  "reference_checks": [
+    {
+      "grade": 2,
+      "scenario": "all_correct",
+      "expected": true,
+      "actual": true,
+      "status": "PASS_REFERENCE_ONLY"
+    },
+    {
+      "grade": 2,
+      "scenario": "all_wrong",
+      "expected": false,
+      "actual": false,
+      "status": "PASS_REFERENCE_ONLY"
+    },
+    {
+      "grade": 2,
+      "scenario": "mixed_8_correct",
+      "expected": true,
+      "actual": true,
+      "status": "PASS_REFERENCE_ONLY"
+    },
+    {
+      "grade": 2,
+      "scenario": "assisted",
+      "expected": false,
+      "actual": false,
+      "status": "PASS_REFERENCE_ONLY"
+    },
+    {
+      "grade": 2,
+      "scenario": "assisted_last_three",
+      "expected": false,
+      "actual": false,
+      "status": "PASS_REFERENCE_ONLY"
+    },
+    {
+      "grade": 2,
+      "scenario": "skip",
+      "expected": false,
+      "actual": false,
+      "status": "PASS_REFERENCE_ONLY"
+    },
+    {
+      "grade": 2,
+      "scenario": "too_few",
+      "expected": false,
+      "actual": false,
+      "status": "PASS_REFERENCE_ONLY"
+    },
+    {
+      "grade": 2,
+      "scenario": "same_date",
+      "expected": false,
+      "actual": false,
+      "status": "PASS_REFERENCE_ONLY"
+    },
+    {
+      "grade": 2,
+      "scenario": "duplicate_group",
+      "expected": false,
+      "actual": false,
+      "status": "PASS_REFERENCE_ONLY"
+    },
+    {
+      "grade": 2,
+      "scenario": "cross_grade",
+      "expected": false,
+      "actual": false,
+      "status": "PASS_REFERENCE_ONLY"
+    },
+    {
+      "grade": 2,
+      "scenario": "cross_profile",
+      "expected": false,
+      "actual": false,
+      "status": "PASS_REFERENCE_ONLY"
+    },
+    {
+      "grade": 2,
+      "scenario": "historical_practice",
+      "expected": false,
+      "actual": false,
+      "status": "PASS_REFERENCE_ONLY"
+    },
+    {
+      "grade": 2,
+      "scenario": "revealed",
+      "expected": false,
+      "actual": false,
+      "status": "PASS_REFERENCE_ONLY"
+    },
+    {
+      "grade": 2,
+      "scenario": "unapproved",
+      "expected": false,
+      "actual": false,
+      "status": "PASS_REFERENCE_ONLY"
+    },
+    {
+      "grade": 2,
+      "scenario": "missing_evidence",
+      "expected": false,
+      "actual": false,
+      "status": "PASS_REFERENCE_ONLY"
+    },
+    {
+      "grade": 5,
+      "scenario": "all_correct",
+      "expected": true,
+      "actual": true,
+      "status": "PASS_REFERENCE_ONLY"
+    },
+    {
+      "grade": 5,
+      "scenario": "all_wrong",
+      "expected": false,
+      "actual": false,
+      "status": "PASS_REFERENCE_ONLY"
+    },
+    {
+      "grade": 5,
+      "scenario": "mixed_8_correct",
+      "expected": true,
+      "actual": true,
+      "status": "PASS_REFERENCE_ONLY"
+    },
+    {
+      "grade": 5,
+      "scenario": "assisted",
+      "expected": false,
+      "actual": false,
+      "status": "PASS_REFERENCE_ONLY"
+    },
+    {
+      "grade": 5,
+      "scenario": "assisted_last_three",
+      "expected": false,
+      "actual": false,
+      "status": "PASS_REFERENCE_ONLY"
+    },
+    {
+      "grade": 5,
+      "scenario": "skip",
+      "expected": false,
+      "actual": false,
+      "status": "PASS_REFERENCE_ONLY"
+    },
+    {
+      "grade": 5,
+      "scenario": "too_few",
+      "expected": false,
+      "actual": false,
+      "status": "PASS_REFERENCE_ONLY"
+    },
+    {
+      "grade": 5,
+      "scenario": "same_date",
+      "expected": false,
+      "actual": false,
+      "status": "PASS_REFERENCE_ONLY"
+    },
+    {
+      "grade": 5,
+      "scenario": "duplicate_group",
+      "expected": false,
+      "actual": false,
+      "status": "PASS_REFERENCE_ONLY"
+    },
+    {
+      "grade": 5,
+      "scenario": "cross_grade",
+      "expected": false,
+      "actual": false,
+      "status": "PASS_REFERENCE_ONLY"
+    },
+    {
+      "grade": 5,
+      "scenario": "cross_profile",
+      "expected": false,
+      "actual": false,
+      "status": "PASS_REFERENCE_ONLY"
+    },
+    {
+      "grade": 5,
+      "scenario": "historical_practice",
+      "expected": false,
+      "actual": false,
+      "status": "PASS_REFERENCE_ONLY"
+    },
+    {
+      "grade": 5,
+      "scenario": "revealed",
+      "expected": false,
+      "actual": false,
+      "status": "PASS_REFERENCE_ONLY"
+    },
+    {
+      "grade": 5,
+      "scenario": "unapproved",
+      "expected": false,
+      "actual": false,
+      "status": "PASS_REFERENCE_ONLY"
+    },
+    {
+      "grade": 5,
+      "scenario": "missing_evidence",
+      "expected": false,
+      "actual": false,
+      "status": "PASS_REFERENCE_ONLY"
+    }
+  ],
+  "quick_training_reference_checks": [
+    {
+      "grade": 2,
+      "pattern": "correct",
+      "answers": 12,
+      "cap": 12,
+      "unique_source_count": 12,
+      "completed_topics": 11,
+      "status": "PASS_REFERENCE_ONLY",
+      "not_mastery": true
+    },
+    {
+      "grade": 2,
+      "pattern": "wrong",
+      "answers": 12,
+      "cap": 12,
+      "unique_source_count": 12,
+      "completed_topics": 11,
+      "status": "PASS_REFERENCE_ONLY",
+      "not_mastery": true
+    },
+    {
+      "grade": 2,
+      "pattern": "mixed",
+      "answers": 12,
+      "cap": 12,
+      "unique_source_count": 12,
+      "completed_topics": 11,
+      "status": "PASS_REFERENCE_ONLY",
+      "not_mastery": true
+    },
+    {
+      "grade": 2,
+      "pattern": "assisted",
+      "answers": 12,
+      "cap": 12,
+      "unique_source_count": 12,
+      "completed_topics": 11,
+      "status": "PASS_REFERENCE_ONLY",
+      "not_mastery": true
+    },
+    {
+      "grade": 2,
+      "pattern": "skip",
+      "answers": 12,
+      "cap": 12,
+      "unique_source_count": 12,
+      "completed_topics": 11,
+      "status": "PASS_REFERENCE_ONLY",
+      "not_mastery": true
+    },
+    {
+      "grade": 5,
+      "pattern": "correct",
+      "answers": 20,
+      "cap": 20,
+      "unique_source_count": 20,
+      "completed_topics": 14,
+      "status": "PASS_REFERENCE_ONLY",
+      "not_mastery": true
+    },
+    {
+      "grade": 5,
+      "pattern": "wrong",
+      "answers": 20,
+      "cap": 20,
+      "unique_source_count": 20,
+      "completed_topics": 14,
+      "status": "PASS_REFERENCE_ONLY",
+      "not_mastery": true
+    },
+    {
+      "grade": 5,
+      "pattern": "mixed",
+      "answers": 20,
+      "cap": 20,
+      "unique_source_count": 20,
+      "completed_topics": 14,
+      "status": "PASS_REFERENCE_ONLY",
+      "not_mastery": true
+    },
+    {
+      "grade": 5,
+      "pattern": "assisted",
+      "answers": 20,
+      "cap": 20,
+      "unique_source_count": 20,
+      "completed_topics": 14,
+      "status": "PASS_REFERENCE_ONLY",
+      "not_mastery": true
+    },
+    {
+      "grade": 5,
+      "pattern": "skip",
+      "answers": 20,
+      "cap": 20,
+      "unique_source_count": 20,
+      "completed_topics": 14,
+      "status": "PASS_REFERENCE_ONLY",
+      "not_mastery": true
+    }
+  ],
+  "runtime_tests": "NOT_RUN",
+  "not_tested": [
+    "actual Daily Quest",
+    "remedial completion and repeated remedial",
+    "actual mastery retention",
+    "resume session",
+    "stage/boss progression",
+    "migration and backup",
+    "Playwright cross-grade"
+  ]
+}

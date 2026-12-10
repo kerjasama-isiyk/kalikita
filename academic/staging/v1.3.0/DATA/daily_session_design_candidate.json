@@ -1,0 +1,27 @@
+{
+  "status": "DESIGN_ONLY_NOT_RUNTIME_SCHEMA",
+  "grade_policies": {
+    "2": {
+      "target_minutes": 10,
+      "daily_item_cap": 12,
+      "quick_training_cap": 12,
+      "max_new_concepts": 2
+    },
+    "5": {
+      "target_minutes": 20,
+      "daily_item_cap": 25,
+      "quick_training_cap": 20,
+      "max_new_concepts": 1
+    }
+  },
+  "session_sequence": [
+    "guided_learning_non_evidence",
+    "core_practice",
+    "reinforcement_or_due_review",
+    "independent_evaluation_if_eligible",
+    "session_completion"
+  ],
+  "completion": "Sesi harian selesai sesuai kontrak engine; bukan mastery otomatis. Jangan menambah timer wajib.",
+  "remedial": "Prioritaskan kesalahan konsep/strategi, lanjutkan item baru. Tidak ada penalti HP atau XP.",
+  "note": "Nama tahap ini bersifat desain, bukan enum runtime; gradeRules yang sebenarnya harus diperiksa."
+}

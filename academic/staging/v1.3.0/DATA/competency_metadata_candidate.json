@@ -1,0 +1,2413 @@
+[
+  {
+    "id": "G2-C01",
+    "grade": 2,
+    "domain_id": "bilangan",
+    "module": "Bilangan sampai 100",
+    "level": 1,
+    "name": "Bilangan sampai 100",
+    "curriculum_category": "wajib",
+    "prerequisite_ids": [],
+    "learning_objective": "Menjelaskan nilai puluhan dan satuan serta menyusun atau mengurai bilangan sampai 100.",
+    "concept_explanation": "Bilangan dua angka tersusun dari puluhan dan satuan. Sepuluh satuan dapat ditukar dengan satu puluhan.",
+    "example": "34 = 30 + 4. Artinya 3 puluhan dan 4 satuan.",
+    "learning_strategy": "Ikat 10 stik menjadi satu ikat. Susun 3 ikat dan 4 stik lepas.",
+    "exercise_types": [
+      "pilihan_ganda"
+    ],
+    "success_criteria": "Minimal 8 benar mandiri dari 10 item berbeda pada minimal dua tanggal lokal; seluruh jenis bukti wajib tercakup; hanya setelah persetujuan integrasi.",
+    "mastery_criteria": "COMPETENCY_EVIDENCE",
+    "review_recommendation": "Review konseptual/prosedural setelah 1, 3, 7, 14, 30 hari menurut retensi; bukan aturan Leitner fakta otomatis.",
+    "next_competency_ids": [
+      "G2-C02",
+      "G2-C03"
+    ],
+    "source_refs": [
+      "SRC-CP046-2025"
+    ],
+    "schema_version": "1.0.0",
+    "target_fact_ids": [],
+    "prerequisite_fact_ids": [],
+    "enrichment_fact_ids": [],
+    "related_fact_ids": [],
+    "mastery_rule_id": "COMPETENCY_EVIDENCE",
+    "required_for_path": true,
+    "evaluation_question_ids": [
+      "G2-C01-002",
+      "G2-C01-003",
+      "G2-C01-005",
+      "G2-C01-007",
+      "G2-C01-008",
+      "G2-C01-010",
+      "G2-C01-011",
+      "G2-C01-013",
+      "G2-C01-014",
+      "G2-C01-016",
+      "G2-C01-018",
+      "G2-C01-019"
+    ],
+    "evidence_question_ids": {
+      "place_value": [
+        "G2-C01-002",
+        "G2-C01-003",
+        "G2-C01-005",
+        "G2-C01-007",
+        "G2-C01-010",
+        "G2-C01-011",
+        "G2-C01-013",
+        "G2-C01-014",
+        "G2-C01-018",
+        "G2-C01-019"
+      ],
+      "decomposition": [
+        "G2-C01-008",
+        "G2-C01-016"
+      ]
+    },
+    "required_evidence_types": [
+      "place_value",
+      "decomposition"
+    ],
+    "target_fact_denominator": 0,
+    "target_fact_threshold": 0,
+    "candidate_evaluation_question_ids": [
+      "G2-C01-002",
+      "G2-C01-003",
+      "G2-C01-005",
+      "G2-C01-007",
+      "G2-C01-008",
+      "G2-C01-010",
+      "G2-C01-011",
+      "G2-C01-013",
+      "G2-C01-014",
+      "G2-C01-016",
+      "G2-C01-018",
+      "G2-C01-019"
+    ],
+    "diagnostic_candidate_count": 8,
+    "activation_gate": "pending_human_and_runtime"
+  },
+  {
+    "id": "G2-C02",
+    "grade": 2,
+    "domain_id": "bilangan",
+    "module": "Membandingkan dan mengurutkan bilangan",
+    "level": 2,
+    "name": "Membandingkan dan mengurutkan bilangan",
+    "curriculum_category": "wajib",
+    "prerequisite_ids": [
+      "G2-C01"
+    ],
+    "learning_objective": "Membandingkan dua bilangan dan mengurutkan beberapa bilangan dalam dua arah.",
+    "concept_explanation": "Bandingkan angka puluhan terlebih dahulu. Jika sama, bandingkan satuannya.",
+    "example": "47 lebih besar dari 39 karena 4 puluhan lebih banyak daripada 3 puluhan.",
+    "learning_strategy": "Susun kartu bilangan dari yang terkecil.",
+    "exercise_types": [
+      "pilihan_ganda"
+    ],
+    "success_criteria": "Minimal 8 benar mandiri dari 10 item berbeda pada minimal dua tanggal lokal; seluruh jenis bukti wajib tercakup; hanya setelah persetujuan integrasi.",
+    "mastery_criteria": "COMPETENCY_EVIDENCE",
+    "review_recommendation": "Review konseptual/prosedural setelah 1, 3, 7, 14, 30 hari menurut retensi; bukan aturan Leitner fakta otomatis.",
+    "next_competency_ids": [
+      "G2-C11"
+    ],
+    "source_refs": [
+      "SRC-CP046-2025"
+    ],
+    "schema_version": "1.0.0",
+    "target_fact_ids": [],
+    "prerequisite_fact_ids": [],
+    "enrichment_fact_ids": [],
+    "related_fact_ids": [],
+    "mastery_rule_id": "COMPETENCY_EVIDENCE",
+    "required_for_path": true,
+    "evaluation_question_ids": [
+      "G2-C02-002",
+      "G2-C02-003",
+      "G2-C02-005",
+      "G2-C02-007",
+      "G2-C02-008",
+      "G2-C02-010",
+      "G2-C02-011",
+      "G2-C02-013",
+      "G2-C02-014",
+      "G2-C02-016",
+      "G2-C02-018",
+      "G2-C02-019",
+      "AP-G2-C02-P01",
+      "AP-G2-C02-P02"
+    ],
+    "evidence_question_ids": {
+      "compare": [
+        "G2-C02-002",
+        "G2-C02-005",
+        "G2-C02-010",
+        "G2-C02-013",
+        "G2-C02-014",
+        "G2-C02-018"
+      ],
+      "ascending": [
+        "G2-C02-003",
+        "G2-C02-007",
+        "G2-C02-011",
+        "G2-C02-019"
+      ],
+      "successor": [
+        "G2-C02-008",
+        "G2-C02-016"
+      ],
+      "descending": [
+        "AP-G2-C02-P01",
+        "AP-G2-C02-P02"
+      ]
+    },
+    "required_evidence_types": [
+      "compare",
+      "ascending",
+      "descending"
+    ],
+    "target_fact_denominator": 0,
+    "target_fact_threshold": 0,
+    "candidate_evaluation_question_ids": [
+      "G2-C02-002",
+      "G2-C02-003",
+      "G2-C02-005",
+      "G2-C02-007",
+      "G2-C02-008",
+      "G2-C02-010",
+      "G2-C02-011",
+      "G2-C02-013",
+      "G2-C02-014",
+      "G2-C02-016",
+      "G2-C02-018",
+      "G2-C02-019",
+      "AP-G2-C02-P01",
+      "AP-G2-C02-P02"
+    ],
+    "diagnostic_candidate_count": 8,
+    "activation_gate": "pending_human_and_runtime"
+  },
+  {
+    "id": "G2-C03",
+    "grade": 2,
+    "domain_id": "operasi_dasar",
+    "module": "Penjumlahan sampai 20",
+    "level": 3,
+    "name": "Penjumlahan sampai 20",
+    "curriculum_category": "wajib",
+    "prerequisite_ids": [
+      "G2-C01"
+    ],
+    "learning_objective": "Menjumlahkan dua bilangan dengan hasil sampai 20 dan menyelesaikan cerita penggabungan.",
+    "concept_explanation": "Menjumlahkan berarti menggabungkan dua kumpulan. Membuat 10 terlebih dahulu dapat memudahkan hitungan.",
+    "example": "8 + 5 = 8 + 2 + 3 = 13.",
+    "learning_strategy": "Gunakan dua kelompok kancing. Pindahkan 2 kancing ke kelompok 8.",
+    "exercise_types": [
+      "pilihan_ganda"
+    ],
+    "success_criteria": "Minimal 8 benar mandiri dari 10 item berbeda pada minimal dua tanggal lokal; seluruh jenis bukti wajib tercakup; hanya setelah persetujuan integrasi.",
+    "mastery_criteria": "COMPETENCY_EVIDENCE",
+    "review_recommendation": "Review konseptual/prosedural setelah 1, 3, 7, 14, 30 hari menurut retensi; bukan aturan Leitner fakta otomatis.",
+    "next_competency_ids": [
+      "G2-C04",
+      "G2-C05"
+    ],
+    "source_refs": [
+      "SRC-CP046-2025"
+    ],
+    "schema_version": "1.0.0",
+    "target_fact_ids": [],
+    "prerequisite_fact_ids": [],
+    "enrichment_fact_ids": [],
+    "related_fact_ids": [],
+    "mastery_rule_id": "COMPETENCY_EVIDENCE",
+    "required_for_path": true,
+    "evaluation_question_ids": [
+      "G2-C03-002",
+      "G2-C03-003",
+      "G2-C03-005",
+      "G2-C03-007",
+      "G2-C03-008",
+      "G2-C03-010",
+      "G2-C03-011",
+      "G2-C03-013",
+      "G2-C03-014",
+      "G2-C03-016",
+      "G2-C03-018",
+      "G2-C03-019"
+    ],
+    "evidence_question_ids": {
+      "story": [
+        "G2-C03-002",
+        "G2-C03-008",
+        "G2-C03-010",
+        "G2-C03-014",
+        "G2-C03-016",
+        "G2-C03-018"
+      ],
+      "calculation": [
+        "G2-C03-003",
+        "G2-C03-005",
+        "G2-C03-007",
+        "G2-C03-011",
+        "G2-C03-013",
+        "G2-C03-019"
+      ]
+    },
+    "required_evidence_types": [
+      "calculation",
+      "story"
+    ],
+    "target_fact_denominator": 0,
+    "target_fact_threshold": 0,
+    "candidate_evaluation_question_ids": [
+      "G2-C03-002",
+      "G2-C03-003",
+      "G2-C03-005",
+      "G2-C03-007",
+      "G2-C03-008",
+      "G2-C03-010",
+      "G2-C03-011",
+      "G2-C03-013",
+      "G2-C03-014",
+      "G2-C03-016",
+      "G2-C03-018",
+      "G2-C03-019"
+    ],
+    "diagnostic_candidate_count": 8,
+    "activation_gate": "pending_human_and_runtime"
+  },
+  {
+    "id": "G2-C04",
+    "grade": 2,
+    "domain_id": "operasi_dasar",
+    "module": "Pengurangan sampai 20",
+    "level": 4,
+    "name": "Pengurangan sampai 20",
+    "curriculum_category": "wajib",
+    "prerequisite_ids": [
+      "G2-C03"
+    ],
+    "learning_objective": "Mengurangi bilangan sampai 20 dan menyelesaikan cerita sisa atau selisih.",
+    "concept_explanation": "Mengurangi berarti mengambil sebagian atau mencari selisih.",
+    "example": "14 − 6 = 14 − 4 − 2 = 8.",
+    "learning_strategy": "Siapkan 14 kancing, ambil 6, lalu hitung sisanya.",
+    "exercise_types": [
+      "pilihan_ganda"
+    ],
+    "success_criteria": "Minimal 8 benar mandiri dari 10 item berbeda pada minimal dua tanggal lokal; seluruh jenis bukti wajib tercakup; hanya setelah persetujuan integrasi.",
+    "mastery_criteria": "COMPETENCY_EVIDENCE",
+    "review_recommendation": "Review konseptual/prosedural setelah 1, 3, 7, 14, 30 hari menurut retensi; bukan aturan Leitner fakta otomatis.",
+    "next_competency_ids": [
+      "G2-C05"
+    ],
+    "source_refs": [
+      "SRC-CP046-2025"
+    ],
+    "schema_version": "1.0.0",
+    "target_fact_ids": [],
+    "prerequisite_fact_ids": [],
+    "enrichment_fact_ids": [],
+    "related_fact_ids": [],
+    "mastery_rule_id": "COMPETENCY_EVIDENCE",
+    "required_for_path": true,
+    "evaluation_question_ids": [
+      "G2-C04-002",
+      "G2-C04-003",
+      "G2-C04-005",
+      "G2-C04-007",
+      "G2-C04-008",
+      "G2-C04-010",
+      "G2-C04-011",
+      "G2-C04-013",
+      "G2-C04-014",
+      "G2-C04-016",
+      "G2-C04-018",
+      "G2-C04-019"
+    ],
+    "evidence_question_ids": {
+      "story": [
+        "G2-C04-002",
+        "G2-C04-008",
+        "G2-C04-010",
+        "G2-C04-014",
+        "G2-C04-016",
+        "G2-C04-018"
+      ],
+      "calculation": [
+        "G2-C04-003",
+        "G2-C04-005",
+        "G2-C04-007",
+        "G2-C04-011",
+        "G2-C04-013",
+        "G2-C04-019"
+      ]
+    },
+    "required_evidence_types": [
+      "calculation",
+      "story"
+    ],
+    "target_fact_denominator": 0,
+    "target_fact_threshold": 0,
+    "candidate_evaluation_question_ids": [
+      "G2-C04-002",
+      "G2-C04-003",
+      "G2-C04-005",
+      "G2-C04-007",
+      "G2-C04-008",
+      "G2-C04-010",
+      "G2-C04-011",
+      "G2-C04-013",
+      "G2-C04-014",
+      "G2-C04-016",
+      "G2-C04-018",
+      "G2-C04-019"
+    ],
+    "diagnostic_candidate_count": 8,
+    "activation_gate": "pending_human_and_runtime"
+  },
+  {
+    "id": "G2-C05",
+    "grade": 2,
+    "domain_id": "aljabar",
+    "module": "Makna tanda sama dengan",
+    "level": 5,
+    "name": "Makna tanda sama dengan",
+    "curriculum_category": "wajib",
+    "prerequisite_ids": [
+      "G2-C03",
+      "G2-C04"
+    ],
+    "learning_objective": "Memahami kesetaraan dua ekspresi dan mencari nilai yang hilang.",
+    "concept_explanation": "Tanda = menunjukkan bahwa kedua sisi memiliki nilai yang sama.",
+    "example": "7 + 3 = 6 + 4 karena kedua sisi bernilai 10.",
+    "learning_strategy": "Gunakan dua piring dengan jumlah benda sama.",
+    "exercise_types": [
+      "pilihan_ganda"
+    ],
+    "success_criteria": "Minimal 8 benar mandiri dari 10 item berbeda pada minimal dua tanggal lokal; seluruh jenis bukti wajib tercakup; hanya setelah persetujuan integrasi.",
+    "mastery_criteria": "COMPETENCY_EVIDENCE",
+    "review_recommendation": "Review konseptual/prosedural setelah 1, 3, 7, 14, 30 hari menurut retensi; bukan aturan Leitner fakta otomatis.",
+    "next_competency_ids": [],
+    "source_refs": [
+      "SRC-CP046-2025"
+    ],
+    "schema_version": "1.0.0",
+    "target_fact_ids": [],
+    "prerequisite_fact_ids": [],
+    "enrichment_fact_ids": [],
+    "related_fact_ids": [],
+    "mastery_rule_id": "COMPETENCY_EVIDENCE",
+    "required_for_path": true,
+    "evaluation_question_ids": [
+      "G2-C05-002",
+      "G2-C05-003",
+      "G2-C05-005",
+      "G2-C05-006",
+      "G2-C05-007",
+      "G2-C05-009",
+      "G2-C05-010",
+      "G2-C05-012",
+      "G2-C05-014",
+      "G2-C05-015",
+      "G2-C05-018",
+      "G2-C05-019",
+      "AP-G2-C05-P01",
+      "AP-G2-C05-P02",
+      "AP-G2-C05-P03"
+    ],
+    "evidence_question_ids": {
+      "missing_value": [
+        "G2-C05-002",
+        "G2-C05-003",
+        "G2-C05-005",
+        "G2-C05-006",
+        "G2-C05-007",
+        "G2-C05-009",
+        "G2-C05-010",
+        "G2-C05-012",
+        "G2-C05-014",
+        "G2-C05-015",
+        "G2-C05-018",
+        "G2-C05-019"
+      ],
+      "equality_concept": [
+        "AP-G2-C05-P01",
+        "AP-G2-C05-P02",
+        "AP-G2-C05-P03"
+      ]
+    },
+    "required_evidence_types": [
+      "missing_value",
+      "equality_concept"
+    ],
+    "target_fact_denominator": 0,
+    "target_fact_threshold": 0,
+    "candidate_evaluation_question_ids": [
+      "G2-C05-002",
+      "G2-C05-003",
+      "G2-C05-005",
+      "G2-C05-006",
+      "G2-C05-007",
+      "G2-C05-009",
+      "G2-C05-010",
+      "G2-C05-012",
+      "G2-C05-014",
+      "G2-C05-015",
+      "G2-C05-018",
+      "G2-C05-019",
+      "AP-G2-C05-P01",
+      "AP-G2-C05-P02",
+      "AP-G2-C05-P03"
+    ],
+    "diagnostic_candidate_count": 6,
+    "activation_gate": "pending_human_and_runtime"
+  },
+  {
+    "id": "G2-C06",
+    "grade": 2,
+    "domain_id": "bilangan",
+    "module": "Setengah dan seperempat",
+    "level": 6,
+    "name": "Setengah dan seperempat",
+    "curriculum_category": "wajib",
+    "prerequisite_ids": [],
+    "learning_objective": "Mengenali bagian sama besar, setengah dan seperempat, serta menerapkan pada benda.",
+    "concept_explanation": "Setengah adalah satu dari dua bagian sama besar. Seperempat adalah satu dari empat bagian sama besar.",
+    "example": "8 potong roti dibagi rata kepada 4 anak. Setiap anak mendapat 2 potong, yaitu seperempat dari semuanya.",
+    "learning_strategy": "Lipat kertas menjadi dua atau empat bagian sama besar.",
+    "exercise_types": [
+      "pilihan_ganda"
+    ],
+    "success_criteria": "Minimal 8 benar mandiri dari 10 item berbeda pada minimal dua tanggal lokal; seluruh jenis bukti wajib tercakup; hanya setelah persetujuan integrasi.",
+    "mastery_criteria": "COMPETENCY_EVIDENCE",
+    "review_recommendation": "Review konseptual/prosedural setelah 1, 3, 7, 14, 30 hari menurut retensi; bukan aturan Leitner fakta otomatis.",
+    "next_competency_ids": [],
+    "source_refs": [
+      "SRC-CP046-2025"
+    ],
+    "schema_version": "1.0.0",
+    "target_fact_ids": [],
+    "prerequisite_fact_ids": [],
+    "enrichment_fact_ids": [],
+    "related_fact_ids": [],
+    "mastery_rule_id": "COMPETENCY_EVIDENCE",
+    "required_for_path": true,
+    "evaluation_question_ids": [
+      "G2-C06-001",
+      "G2-C06-002",
+      "G2-C06-003",
+      "G2-C06-004",
+      "G2-C06-005",
+      "G2-C06-006",
+      "G2-C06-007",
+      "G2-C06-011",
+      "G2-C06-015",
+      "G2-C06-019",
+      "AP-G2-C06-P01",
+      "AP-G2-C06-P02",
+      "AP-G2-C06-P03",
+      "AP-G2-C06-P04",
+      "AP-G2-C06-P05"
+    ],
+    "evidence_question_ids": {
+      "part_of_group": [
+        "G2-C06-001",
+        "G2-C06-002",
+        "G2-C06-003",
+        "G2-C06-004",
+        "G2-C06-005",
+        "G2-C06-006",
+        "G2-C06-007",
+        "G2-C06-011",
+        "G2-C06-015",
+        "G2-C06-019"
+      ],
+      "equal_parts": [
+        "AP-G2-C06-P01"
+      ],
+      "unequal_parts": [
+        "AP-G2-C06-P02"
+      ],
+      "compare_parts": [
+        "AP-G2-C06-P03"
+      ],
+      "whole_reconstruction": [
+        "AP-G2-C06-P04"
+      ],
+      "combine_parts": [
+        "AP-G2-C06-P05"
+      ]
+    },
+    "required_evidence_types": [
+      "part_of_group",
+      "equal_parts",
+      "unequal_parts",
+      "compare_parts"
+    ],
+    "target_fact_denominator": 0,
+    "target_fact_threshold": 0,
+    "candidate_evaluation_question_ids": [
+      "G2-C06-001",
+      "G2-C06-002",
+      "G2-C06-003",
+      "G2-C06-004",
+      "G2-C06-005",
+      "G2-C06-006",
+      "G2-C06-007",
+      "G2-C06-011",
+      "G2-C06-015",
+      "G2-C06-019",
+      "AP-G2-C06-P01",
+      "AP-G2-C06-P02",
+      "AP-G2-C06-P03",
+      "AP-G2-C06-P04",
+      "AP-G2-C06-P05"
+    ],
+    "diagnostic_candidate_count": 8,
+    "activation_gate": "pending_human_and_runtime"
+  },
+  {
+    "id": "G2-C07",
+    "grade": 2,
+    "domain_id": "aljabar",
+    "module": "Pola gambar dan warna",
+    "level": 7,
+    "name": "Pola gambar dan warna",
+    "curriculum_category": "wajib",
+    "prerequisite_ids": [],
+    "learning_objective": "Mengenali unit pola dan melanjutkan pola berulang.",
+    "concept_explanation": "Pola berulang memiliki urutan yang muncul lagi dan lagi.",
+    "example": "Merah, biru, merah, biru. Berikutnya merah.",
+    "learning_strategy": "Susun benda dengan pola warna, lalu lanjutkan.",
+    "exercise_types": [
+      "pilihan_ganda"
+    ],
+    "success_criteria": "Minimal 8 benar mandiri dari 10 item berbeda pada minimal dua tanggal lokal; seluruh jenis bukti wajib tercakup; hanya setelah persetujuan integrasi.",
+    "mastery_criteria": "COMPETENCY_EVIDENCE",
+    "review_recommendation": "Review konseptual/prosedural setelah 1, 3, 7, 14, 30 hari menurut retensi; bukan aturan Leitner fakta otomatis.",
+    "next_competency_ids": [],
+    "source_refs": [
+      "SRC-CP046-2025"
+    ],
+    "schema_version": "1.0.0",
+    "target_fact_ids": [],
+    "prerequisite_fact_ids": [],
+    "enrichment_fact_ids": [],
+    "related_fact_ids": [],
+    "mastery_rule_id": "COMPETENCY_EVIDENCE",
+    "required_for_path": true,
+    "evaluation_question_ids": [
+      "G2-C07-002",
+      "G2-C07-003",
+      "G2-C07-005",
+      "G2-C07-007",
+      "G2-C07-008",
+      "G2-C07-010",
+      "G2-C07-011",
+      "G2-C07-013",
+      "G2-C07-014",
+      "G2-C07-016",
+      "G2-C07-018",
+      "G2-C07-019"
+    ],
+    "evidence_question_ids": {
+      "pattern_repeat": [
+        "G2-C07-002",
+        "G2-C07-003",
+        "G2-C07-005",
+        "G2-C07-007",
+        "G2-C07-008",
+        "G2-C07-010",
+        "G2-C07-011",
+        "G2-C07-013",
+        "G2-C07-014",
+        "G2-C07-016",
+        "G2-C07-018",
+        "G2-C07-019"
+      ]
+    },
+    "required_evidence_types": [
+      "pattern_repeat"
+    ],
+    "target_fact_denominator": 0,
+    "target_fact_threshold": 0,
+    "candidate_evaluation_question_ids": [
+      "G2-C07-002",
+      "G2-C07-003",
+      "G2-C07-005",
+      "G2-C07-007",
+      "G2-C07-008",
+      "G2-C07-010",
+      "G2-C07-011",
+      "G2-C07-013",
+      "G2-C07-014",
+      "G2-C07-016",
+      "G2-C07-018",
+      "G2-C07-019"
+    ],
+    "diagnostic_candidate_count": 8,
+    "activation_gate": "pending_human_and_runtime"
+  },
+  {
+    "id": "G2-C08",
+    "grade": 2,
+    "domain_id": "pengukuran",
+    "module": "Panjang, berat, dan lama kegiatan",
+    "level": 8,
+    "name": "Panjang, berat, dan lama kegiatan",
+    "curriculum_category": "wajib",
+    "prerequisite_ids": [],
+    "learning_objective": "Membandingkan panjang, berat, dan durasi dengan satuan sejenis.",
+    "concept_explanation": "Panjang dapat dibandingkan dengan ujung yang sejajar; berat dengan timbangan; waktu dengan lama kegiatan.",
+    "example": "Pita A sepanjang 8 klip dan pita B sepanjang 5 klip yang sama. Pita A lebih panjang.",
+    "learning_strategy": "Ukur dua benda memakai klip atau balok yang ukurannya sama. Bandingkan dengan timbangan sederhana.",
+    "exercise_types": [
+      "pilihan_ganda"
+    ],
+    "success_criteria": "Minimal 8 benar mandiri dari 10 item berbeda pada minimal dua tanggal lokal; seluruh jenis bukti wajib tercakup; hanya setelah persetujuan integrasi.",
+    "mastery_criteria": "COMPETENCY_EVIDENCE",
+    "review_recommendation": "Review konseptual/prosedural setelah 1, 3, 7, 14, 30 hari menurut retensi; bukan aturan Leitner fakta otomatis.",
+    "next_competency_ids": [],
+    "source_refs": [
+      "SRC-CP046-2025"
+    ],
+    "schema_version": "1.0.0",
+    "target_fact_ids": [],
+    "prerequisite_fact_ids": [],
+    "enrichment_fact_ids": [],
+    "related_fact_ids": [],
+    "mastery_rule_id": "COMPETENCY_EVIDENCE",
+    "required_for_path": true,
+    "evaluation_question_ids": [
+      "G2-C08-002",
+      "G2-C08-003",
+      "G2-C08-005",
+      "G2-C08-007",
+      "G2-C08-008",
+      "G2-C08-010",
+      "G2-C08-011",
+      "G2-C08-013",
+      "G2-C08-014",
+      "G2-C08-016",
+      "G2-C08-018",
+      "G2-C08-019"
+    ],
+    "evidence_question_ids": {
+      "weight": [
+        "G2-C08-002",
+        "G2-C08-010",
+        "G2-C08-014",
+        "G2-C08-018"
+      ],
+      "time": [
+        "G2-C08-003",
+        "G2-C08-007",
+        "G2-C08-011",
+        "G2-C08-019"
+      ],
+      "length": [
+        "G2-C08-005",
+        "G2-C08-008",
+        "G2-C08-013",
+        "G2-C08-016"
+      ]
+    },
+    "required_evidence_types": [
+      "length",
+      "weight",
+      "time"
+    ],
+    "target_fact_denominator": 0,
+    "target_fact_threshold": 0,
+    "candidate_evaluation_question_ids": [
+      "G2-C08-002",
+      "G2-C08-003",
+      "G2-C08-005",
+      "G2-C08-007",
+      "G2-C08-008",
+      "G2-C08-010",
+      "G2-C08-011",
+      "G2-C08-013",
+      "G2-C08-014",
+      "G2-C08-016",
+      "G2-C08-018",
+      "G2-C08-019"
+    ],
+    "diagnostic_candidate_count": 8,
+    "activation_gate": "pending_human_and_runtime"
+  },
+  {
+    "id": "G2-C09",
+    "grade": 2,
+    "domain_id": "geometri",
+    "module": "Bangun datar dan bangun ruang",
+    "level": 9,
+    "name": "Bangun datar dan bangun ruang",
+    "curriculum_category": "wajib",
+    "prerequisite_ids": [],
+    "learning_objective": "Membedakan bangun datar dan ruang, mengenali ciri, serta komposisi sederhana.",
+    "concept_explanation": "Bangun datar berbentuk bidang. Bangun ruang memiliki isi atau menempati ruang.",
+    "example": "Bola menyerupai bentuk bola; kotak sepatu menyerupai balok. Segitiga memiliki 3 sisi lurus.",
+    "learning_strategy": "Cari bentuk pada benda sekitar. Susun dua segitiga kertas menjadi bentuk lain.",
+    "exercise_types": [
+      "pilihan_ganda"
+    ],
+    "success_criteria": "Minimal 8 benar mandiri dari 10 item berbeda pada minimal dua tanggal lokal; seluruh jenis bukti wajib tercakup; hanya setelah persetujuan integrasi.",
+    "mastery_criteria": "COMPETENCY_EVIDENCE",
+    "review_recommendation": "Review konseptual/prosedural setelah 1, 3, 7, 14, 30 hari menurut retensi; bukan aturan Leitner fakta otomatis.",
+    "next_competency_ids": [],
+    "source_refs": [
+      "SRC-CP046-2025"
+    ],
+    "schema_version": "1.0.0",
+    "target_fact_ids": [],
+    "prerequisite_fact_ids": [],
+    "enrichment_fact_ids": [],
+    "related_fact_ids": [],
+    "mastery_rule_id": "COMPETENCY_EVIDENCE",
+    "required_for_path": true,
+    "evaluation_question_ids": [
+      "G2-C09-001",
+      "G2-C09-002",
+      "G2-C09-003",
+      "G2-C09-004",
+      "G2-C09-005",
+      "G2-C09-006",
+      "G2-C09-007",
+      "G2-C09-008",
+      "G2-C09-009",
+      "G2-C09-010",
+      "G2-C09-011",
+      "G2-C09-012",
+      "G2-C09-013",
+      "AP-G2-C09-P01",
+      "AP-G2-C09-P02"
+    ],
+    "evidence_question_ids": {
+      "flat_shape": [
+        "G2-C09-001",
+        "G2-C09-002",
+        "G2-C09-003",
+        "G2-C09-004",
+        "G2-C09-009",
+        "G2-C09-010",
+        "G2-C09-011",
+        "G2-C09-012"
+      ],
+      "solid_shape": [
+        "G2-C09-005",
+        "G2-C09-006",
+        "G2-C09-007",
+        "G2-C09-008"
+      ],
+      "composition": [
+        "G2-C09-013"
+      ],
+      "object_shape": [
+        "AP-G2-C09-P01"
+      ],
+      "flat_space": [
+        "AP-G2-C09-P02"
+      ]
+    },
+    "required_evidence_types": [
+      "flat_shape",
+      "solid_shape",
+      "composition"
+    ],
+    "target_fact_denominator": 0,
+    "target_fact_threshold": 0,
+    "candidate_evaluation_question_ids": [
+      "G2-C09-001",
+      "G2-C09-002",
+      "G2-C09-003",
+      "G2-C09-004",
+      "G2-C09-005",
+      "G2-C09-006",
+      "G2-C09-007",
+      "G2-C09-008",
+      "G2-C09-009",
+      "G2-C09-010",
+      "G2-C09-011",
+      "G2-C09-012",
+      "G2-C09-013",
+      "AP-G2-C09-P01",
+      "AP-G2-C09-P02"
+    ],
+    "diagnostic_candidate_count": 8,
+    "activation_gate": "pending_human_and_runtime"
+  },
+  {
+    "id": "G2-C10",
+    "grade": 2,
+    "domain_id": "geometri",
+    "module": "Posisi benda",
+    "level": 10,
+    "name": "Posisi benda",
+    "curriculum_category": "wajib",
+    "prerequisite_ids": [],
+    "learning_objective": "Menentukan posisi relatif dari acuan dan arah pandang yang sama.",
+    "concept_explanation": "Posisi benda dijelaskan terhadap benda lain dan arah pandang yang sama.",
+    "example": "Buku di atas meja berarti meja berada di bawah buku.",
+    "learning_strategy": "Letakkan pensil di kiri buku, lalu tukar posisi.",
+    "exercise_types": [
+      "pilihan_ganda"
+    ],
+    "success_criteria": "Minimal 8 benar mandiri dari 10 item berbeda pada minimal dua tanggal lokal; seluruh jenis bukti wajib tercakup; hanya setelah persetujuan integrasi.",
+    "mastery_criteria": "COMPETENCY_EVIDENCE",
+    "review_recommendation": "Review konseptual/prosedural setelah 1, 3, 7, 14, 30 hari menurut retensi; bukan aturan Leitner fakta otomatis.",
+    "next_competency_ids": [],
+    "source_refs": [
+      "SRC-CP046-2025"
+    ],
+    "schema_version": "1.0.0",
+    "target_fact_ids": [],
+    "prerequisite_fact_ids": [],
+    "enrichment_fact_ids": [],
+    "related_fact_ids": [],
+    "mastery_rule_id": "COMPETENCY_EVIDENCE",
+    "required_for_path": true,
+    "evaluation_question_ids": [
+      "G2-C10-001",
+      "G2-C10-002",
+      "G2-C10-003",
+      "G2-C10-004",
+      "G2-C10-005",
+      "G2-C10-006",
+      "AP-G2-C10-P01",
+      "AP-G2-C10-P02",
+      "AP-G2-C10-P03",
+      "AP-G2-C10-P04",
+      "AP-G2-C10-P05",
+      "AP-G2-C10-P06",
+      "AP-G2-C10-P07",
+      "AP-G2-C10-P08"
+    ],
+    "evidence_question_ids": {
+      "inverse": [
+        "G2-C10-001",
+        "G2-C10-002",
+        "G2-C10-003",
+        "G2-C10-004",
+        "G2-C10-005",
+        "G2-C10-006"
+      ],
+      "between": [
+        "AP-G2-C10-P01"
+      ],
+      "direct": [
+        "AP-G2-C10-P02"
+      ],
+      "two_relations": [
+        "AP-G2-C10-P03",
+        "AP-G2-C10-P05"
+      ],
+      "order": [
+        "AP-G2-C10-P04",
+        "AP-G2-C10-P08"
+      ],
+      "movement": [
+        "AP-G2-C10-P06"
+      ],
+      "containment": [
+        "AP-G2-C10-P07"
+      ]
+    },
+    "required_evidence_types": [
+      "inverse",
+      "between",
+      "two_relations",
+      "order"
+    ],
+    "target_fact_denominator": 0,
+    "target_fact_threshold": 0,
+    "candidate_evaluation_question_ids": [
+      "G2-C10-001",
+      "G2-C10-002",
+      "G2-C10-003",
+      "G2-C10-004",
+      "G2-C10-005",
+      "G2-C10-006",
+      "AP-G2-C10-P01",
+      "AP-G2-C10-P02",
+      "AP-G2-C10-P03",
+      "AP-G2-C10-P04",
+      "AP-G2-C10-P05",
+      "AP-G2-C10-P06",
+      "AP-G2-C10-P07",
+      "AP-G2-C10-P08"
+    ],
+    "diagnostic_candidate_count": 8,
+    "activation_gate": "pending_human_and_runtime"
+  },
+  {
+    "id": "G2-C11",
+    "grade": 2,
+    "domain_id": "data",
+    "module": "Membaca data sederhana",
+    "level": 11,
+    "name": "Membaca data sederhana",
+    "curriculum_category": "wajib",
+    "prerequisite_ids": [
+      "G2-C02"
+    ],
+    "learning_objective": "Membaca, membandingkan, menjumlahkan dan mencari selisih data sederhana.",
+    "concept_explanation": "Data membantu mengetahui banyak benda pada tiap kelompok. Satu turus atau gambar dapat mewakili satu benda.",
+    "example": "Apel 4, jeruk 6, pisang 3. Jeruk paling banyak.",
+    "learning_strategy": "Kelompokkan benda menurut warna lalu catat jumlah tiap warna dengan turus.",
+    "exercise_types": [
+      "pilihan_ganda"
+    ],
+    "success_criteria": "Minimal 8 benar mandiri dari 10 item berbeda pada minimal dua tanggal lokal; seluruh jenis bukti wajib tercakup; hanya setelah persetujuan integrasi.",
+    "mastery_criteria": "COMPETENCY_EVIDENCE",
+    "review_recommendation": "Review konseptual/prosedural setelah 1, 3, 7, 14, 30 hari menurut retensi; bukan aturan Leitner fakta otomatis.",
+    "next_competency_ids": [],
+    "source_refs": [
+      "SRC-CP046-2025"
+    ],
+    "schema_version": "1.0.0",
+    "target_fact_ids": [],
+    "prerequisite_fact_ids": [],
+    "enrichment_fact_ids": [],
+    "related_fact_ids": [],
+    "mastery_rule_id": "COMPETENCY_EVIDENCE",
+    "required_for_path": true,
+    "evaluation_question_ids": [
+      "G2-C11-002",
+      "G2-C11-003",
+      "G2-C11-005",
+      "G2-C11-007",
+      "G2-C11-008",
+      "G2-C11-010",
+      "G2-C11-011",
+      "G2-C11-013",
+      "G2-C11-014",
+      "G2-C11-016",
+      "G2-C11-018",
+      "G2-C11-019"
+    ],
+    "evidence_question_ids": {
+      "compare": [
+        "G2-C11-002",
+        "G2-C11-005",
+        "G2-C11-010",
+        "G2-C11-013",
+        "G2-C11-014",
+        "G2-C11-018"
+      ],
+      "total": [
+        "G2-C11-003",
+        "G2-C11-007",
+        "G2-C11-011",
+        "G2-C11-019"
+      ],
+      "difference": [
+        "G2-C11-008",
+        "G2-C11-016"
+      ]
+    },
+    "required_evidence_types": [
+      "compare",
+      "total",
+      "difference"
+    ],
+    "target_fact_denominator": 0,
+    "target_fact_threshold": 0,
+    "candidate_evaluation_question_ids": [
+      "G2-C11-002",
+      "G2-C11-003",
+      "G2-C11-005",
+      "G2-C11-007",
+      "G2-C11-008",
+      "G2-C11-010",
+      "G2-C11-011",
+      "G2-C11-013",
+      "G2-C11-014",
+      "G2-C11-016",
+      "G2-C11-018",
+      "G2-C11-019"
+    ],
+    "diagnostic_candidate_count": 8,
+    "activation_gate": "pending_human_and_runtime"
+  },
+  {
+    "id": "G5-C01",
+    "grade": 5,
+    "domain_id": "bilangan",
+    "module": "Bilangan sampai 1.000.000",
+    "level": 1,
+    "name": "Bilangan sampai 1.000.000",
+    "curriculum_category": "wajib",
+    "prerequisite_ids": [],
+    "learning_objective": "Menyusun, mengurai, membandingkan dan mengurutkan bilangan sampai 1.000.000.",
+    "concept_explanation": "Nilai angka bergantung pada tempatnya. Angka 3 pada 305.200 bernilai 300.000.",
+    "example": "305.200 = 300.000 + 5.000 + 200.",
+    "learning_strategy": "Susun kartu nilai tempat dan bandingkan dua bilangan.",
+    "exercise_types": [
+      "pilihan_ganda"
+    ],
+    "success_criteria": "Minimal 8 benar mandiri dari 10 item berbeda pada minimal dua tanggal lokal; seluruh jenis bukti wajib tercakup; hanya setelah persetujuan integrasi.",
+    "mastery_criteria": "COMPETENCY_EVIDENCE",
+    "review_recommendation": "Review konseptual/prosedural setelah 1, 3, 7, 14, 30 hari menurut retensi; bukan aturan Leitner fakta otomatis.",
+    "next_competency_ids": [
+      "G5-C02",
+      "G5-C03"
+    ],
+    "source_refs": [
+      "SRC-CP046-2025"
+    ],
+    "schema_version": "1.0.0",
+    "target_fact_ids": [],
+    "prerequisite_fact_ids": [],
+    "enrichment_fact_ids": [],
+    "related_fact_ids": [],
+    "mastery_rule_id": "COMPETENCY_EVIDENCE",
+    "required_for_path": true,
+    "evaluation_question_ids": [
+      "G5-C01-002",
+      "G5-C01-003",
+      "G5-C01-005",
+      "G5-C01-007",
+      "G5-C01-008",
+      "G5-C01-010",
+      "G5-C01-011",
+      "G5-C01-013",
+      "G5-C01-014",
+      "G5-C01-016",
+      "G5-C01-018",
+      "G5-C01-019",
+      "AP-G5-C01-P01",
+      "AP-G5-C01-P02",
+      "AP-G5-C01-P03"
+    ],
+    "evidence_question_ids": {
+      "place_value": [
+        "G5-C01-002",
+        "G5-C01-003",
+        "G5-C01-005",
+        "G5-C01-007",
+        "G5-C01-008",
+        "G5-C01-010",
+        "G5-C01-011",
+        "G5-C01-013",
+        "G5-C01-014",
+        "G5-C01-016",
+        "G5-C01-018",
+        "G5-C01-019"
+      ],
+      "number_read": [
+        "AP-G5-C01-P01"
+      ],
+      "compare": [
+        "AP-G5-C01-P02"
+      ],
+      "order": [
+        "AP-G5-C01-P03"
+      ]
+    },
+    "required_evidence_types": [
+      "place_value",
+      "number_read",
+      "compare",
+      "order"
+    ],
+    "target_fact_denominator": 0,
+    "target_fact_threshold": 0,
+    "candidate_evaluation_question_ids": [
+      "G5-C01-002",
+      "G5-C01-003",
+      "G5-C01-005",
+      "G5-C01-007",
+      "G5-C01-008",
+      "G5-C01-010",
+      "G5-C01-011",
+      "G5-C01-013",
+      "G5-C01-014",
+      "G5-C01-016",
+      "G5-C01-018",
+      "G5-C01-019",
+      "AP-G5-C01-P01",
+      "AP-G5-C01-P02",
+      "AP-G5-C01-P03"
+    ],
+    "diagnostic_candidate_count": 8,
+    "activation_gate": "pending_human_and_runtime"
+  },
+  {
+    "id": "G5-C02",
+    "grade": 5,
+    "domain_id": "operasi_dasar",
+    "module": "Penjumlahan dan pengurangan bilangan besar",
+    "level": 2,
+    "name": "Penjumlahan dan pengurangan bilangan besar",
+    "curriculum_category": "wajib",
+    "prerequisite_ids": [
+      "G5-C01"
+    ],
+    "learning_objective": "Menjumlahkan dan mengurangi bilangan besar dengan nilai tempat.",
+    "concept_explanation": "Jumlahkan atau kurangkan angka sesuai nilai tempat. Jika perlu, tukar satu satuan tempat dengan sepuluh satuan tempat di bawahnya.",
+    "example": "12.450 + 7.380 = 19.830.",
+    "learning_strategy": "Uraikan kedua bilangan lalu hitung per nilai tempat.",
+    "exercise_types": [
+      "pilihan_ganda"
+    ],
+    "success_criteria": "Minimal 8 benar mandiri dari 10 item berbeda pada minimal dua tanggal lokal; seluruh jenis bukti wajib tercakup; hanya setelah persetujuan integrasi.",
+    "mastery_criteria": "COMPETENCY_EVIDENCE",
+    "review_recommendation": "Review konseptual/prosedural setelah 1, 3, 7, 14, 30 hari menurut retensi; bukan aturan Leitner fakta otomatis.",
+    "next_competency_ids": [
+      "G5-C04",
+      "G5-C09",
+      "G5-C14"
+    ],
+    "source_refs": [
+      "SRC-CP046-2025"
+    ],
+    "schema_version": "1.0.0",
+    "target_fact_ids": [],
+    "prerequisite_fact_ids": [],
+    "enrichment_fact_ids": [],
+    "related_fact_ids": [],
+    "mastery_rule_id": "COMPETENCY_EVIDENCE",
+    "required_for_path": true,
+    "evaluation_question_ids": [
+      "G5-C02-002",
+      "G5-C02-003",
+      "G5-C02-005",
+      "G5-C02-007",
+      "G5-C02-008",
+      "G5-C02-010",
+      "G5-C02-011",
+      "G5-C02-013",
+      "G5-C02-014",
+      "G5-C02-016",
+      "G5-C02-018",
+      "G5-C02-019"
+    ],
+    "evidence_question_ids": {
+      "subtraction": [
+        "G5-C02-002",
+        "G5-C02-008",
+        "G5-C02-010",
+        "G5-C02-014",
+        "G5-C02-016",
+        "G5-C02-018"
+      ],
+      "addition": [
+        "G5-C02-003",
+        "G5-C02-005",
+        "G5-C02-007",
+        "G5-C02-011",
+        "G5-C02-013",
+        "G5-C02-019"
+      ]
+    },
+    "required_evidence_types": [
+      "addition",
+      "subtraction"
+    ],
+    "target_fact_denominator": 0,
+    "target_fact_threshold": 0,
+    "candidate_evaluation_question_ids": [
+      "G5-C02-002",
+      "G5-C02-003",
+      "G5-C02-005",
+      "G5-C02-007",
+      "G5-C02-008",
+      "G5-C02-010",
+      "G5-C02-011",
+      "G5-C02-013",
+      "G5-C02-014",
+      "G5-C02-016",
+      "G5-C02-018",
+      "G5-C02-019"
+    ],
+    "diagnostic_candidate_count": 8,
+    "activation_gate": "pending_human_and_runtime"
+  },
+  {
+    "id": "G5-C03",
+    "grade": 5,
+    "domain_id": "operasi_dasar",
+    "module": "Perkalian dan pembagian bilangan besar",
+    "level": 3,
+    "name": "Perkalian dan pembagian bilangan besar",
+    "curriculum_category": "wajib",
+    "prerequisite_ids": [
+      "G5-C01"
+    ],
+    "learning_objective": "Mengalikan dan membagi bilangan melalui strategi kelompok atau nilai tempat.",
+    "concept_explanation": "Perkalian menghitung kelompok yang sama banyak. Pembagian membagi jumlah menjadi bagian sama besar atau mencari banyak kelompok.",
+    "example": "240 × 12 = 2.400 + 480 = 2.880. Sebaliknya 2.880 ÷ 12 = 240.",
+    "learning_strategy": "Pecah pengali menjadi puluhan dan satuan. Periksa pembagian dengan perkalian.",
+    "exercise_types": [
+      "pilihan_ganda"
+    ],
+    "success_criteria": "Minimal 8 benar mandiri dari 10 item berbeda pada minimal dua tanggal lokal; seluruh jenis bukti wajib tercakup; hanya setelah persetujuan integrasi.",
+    "mastery_criteria": "COMPETENCY_EVIDENCE",
+    "review_recommendation": "Review konseptual/prosedural setelah 1, 3, 7, 14, 30 hari menurut retensi; bukan aturan Leitner fakta otomatis.",
+    "next_competency_ids": [
+      "G5-C04",
+      "G5-C05",
+      "G5-C09",
+      "G5-C11"
+    ],
+    "source_refs": [
+      "SRC-CP046-2025"
+    ],
+    "schema_version": "1.0.0",
+    "target_fact_ids": [],
+    "prerequisite_fact_ids": [],
+    "enrichment_fact_ids": [],
+    "related_fact_ids": [],
+    "mastery_rule_id": "COMPETENCY_EVIDENCE",
+    "required_for_path": true,
+    "evaluation_question_ids": [
+      "G5-C03-002",
+      "G5-C03-003",
+      "G5-C03-005",
+      "G5-C03-007",
+      "G5-C03-008",
+      "G5-C03-010",
+      "G5-C03-011",
+      "G5-C03-013",
+      "G5-C03-014",
+      "G5-C03-016",
+      "G5-C03-018",
+      "G5-C03-019"
+    ],
+    "evidence_question_ids": {
+      "division": [
+        "G5-C03-002",
+        "G5-C03-008",
+        "G5-C03-010",
+        "G5-C03-014",
+        "G5-C03-016",
+        "G5-C03-018"
+      ],
+      "multiplication": [
+        "G5-C03-003",
+        "G5-C03-005",
+        "G5-C03-007",
+        "G5-C03-011",
+        "G5-C03-013",
+        "G5-C03-019"
+      ]
+    },
+    "required_evidence_types": [
+      "multiplication",
+      "division"
+    ],
+    "target_fact_denominator": 0,
+    "target_fact_threshold": 0,
+    "candidate_evaluation_question_ids": [
+      "G5-C03-002",
+      "G5-C03-003",
+      "G5-C03-005",
+      "G5-C03-007",
+      "G5-C03-008",
+      "G5-C03-010",
+      "G5-C03-011",
+      "G5-C03-013",
+      "G5-C03-014",
+      "G5-C03-016",
+      "G5-C03-018",
+      "G5-C03-019"
+    ],
+    "diagnostic_candidate_count": 8,
+    "activation_gate": "pending_human_and_runtime"
+  },
+  {
+    "id": "G5-C04",
+    "grade": 5,
+    "domain_id": "penerapan",
+    "module": "Uang dan belanja",
+    "level": 4,
+    "name": "Uang dan belanja",
+    "curriculum_category": "pengayaan",
+    "prerequisite_ids": [
+      "G5-C02",
+      "G5-C03"
+    ],
+    "learning_objective": "Menghitung total, kembalian, sisa anggaran, dan perbandingan harga.",
+    "concept_explanation": "Jumlah harga diperoleh dengan menjumlahkan harga barang. Kembalian adalah uang bayar dikurangi total harga.",
+    "example": "Bayar Rp20.000 untuk barang Rp13.500. Kembalian Rp6.500.",
+    "learning_strategy": "Bermain toko dengan uang kertas tiruan dan daftar harga.",
+    "exercise_types": [
+      "pilihan_ganda"
+    ],
+    "success_criteria": "Minimal 8 benar mandiri dari 10 item berbeda pada minimal dua tanggal lokal; seluruh jenis bukti wajib tercakup; hanya setelah persetujuan integrasi.",
+    "mastery_criteria": "COMPETENCY_EVIDENCE",
+    "review_recommendation": "Review konseptual/prosedural setelah 1, 3, 7, 14, 30 hari menurut retensi; bukan aturan Leitner fakta otomatis.",
+    "next_competency_ids": [],
+    "source_refs": [
+      "SRC-CP046-2025"
+    ],
+    "schema_version": "1.0.0",
+    "target_fact_ids": [],
+    "prerequisite_fact_ids": [],
+    "enrichment_fact_ids": [],
+    "related_fact_ids": [],
+    "mastery_rule_id": "COMPETENCY_EVIDENCE",
+    "required_for_path": false,
+    "evaluation_question_ids": [
+      "G5-C04-002",
+      "G5-C04-003",
+      "G5-C04-005",
+      "G5-C04-007",
+      "G5-C04-008",
+      "G5-C04-010",
+      "G5-C04-011",
+      "G5-C04-013",
+      "G5-C04-014",
+      "G5-C04-016",
+      "G5-C04-018",
+      "G5-C04-019",
+      "AP-G5-C04-P01",
+      "AP-G5-C04-P02",
+      "AP-G5-C04-P03"
+    ],
+    "evidence_question_ids": {
+      "change": [
+        "G5-C04-002",
+        "G5-C04-003",
+        "G5-C04-005",
+        "G5-C04-007",
+        "G5-C04-008",
+        "G5-C04-010",
+        "G5-C04-011",
+        "G5-C04-013",
+        "G5-C04-014",
+        "G5-C04-016",
+        "G5-C04-018",
+        "G5-C04-019"
+      ],
+      "total_price": [
+        "AP-G5-C04-P01"
+      ],
+      "budget": [
+        "AP-G5-C04-P02"
+      ],
+      "compare_cost": [
+        "AP-G5-C04-P03"
+      ]
+    },
+    "required_evidence_types": [
+      "change",
+      "total_price",
+      "budget"
+    ],
+    "target_fact_denominator": 0,
+    "target_fact_threshold": 0,
+    "candidate_evaluation_question_ids": [
+      "G5-C04-002",
+      "G5-C04-003",
+      "G5-C04-005",
+      "G5-C04-007",
+      "G5-C04-008",
+      "G5-C04-010",
+      "G5-C04-011",
+      "G5-C04-013",
+      "G5-C04-014",
+      "G5-C04-016",
+      "G5-C04-018",
+      "G5-C04-019",
+      "AP-G5-C04-P01",
+      "AP-G5-C04-P02",
+      "AP-G5-C04-P03"
+    ],
+    "diagnostic_candidate_count": 8,
+    "activation_gate": "pending_human_and_runtime"
+  },
+  {
+    "id": "G5-C05",
+    "grade": 5,
+    "domain_id": "bilangan",
+    "module": "KPK dan FPB",
+    "level": 5,
+    "name": "KPK dan FPB",
+    "curriculum_category": "wajib",
+    "prerequisite_ids": [
+      "G5-C03"
+    ],
+    "learning_objective": "Menentukan KPK dan FPB serta memilih penerapannya dalam konteks.",
+    "concept_explanation": "KPK adalah kelipatan positif terkecil yang dimiliki bersama. FPB adalah faktor terbesar yang membagi kedua bilangan.",
+    "example": "KPK 6 dan 8 = 24. FPB 6 dan 8 = 2.",
+    "learning_strategy": "Tulis kelipatan atau daftar faktor kedua bilangan, lalu bandingkan.",
+    "exercise_types": [
+      "pilihan_ganda"
+    ],
+    "success_criteria": "Minimal 8 benar mandiri dari 10 item berbeda pada minimal dua tanggal lokal; seluruh jenis bukti wajib tercakup; hanya setelah persetujuan integrasi.",
+    "mastery_criteria": "COMPETENCY_EVIDENCE",
+    "review_recommendation": "Review konseptual/prosedural setelah 1, 3, 7, 14, 30 hari menurut retensi; bukan aturan Leitner fakta otomatis.",
+    "next_competency_ids": [],
+    "source_refs": [
+      "SRC-CP046-2025"
+    ],
+    "schema_version": "1.0.0",
+    "target_fact_ids": [],
+    "prerequisite_fact_ids": [],
+    "enrichment_fact_ids": [],
+    "related_fact_ids": [],
+    "mastery_rule_id": "COMPETENCY_EVIDENCE",
+    "required_for_path": true,
+    "evaluation_question_ids": [
+      "G5-C05-002",
+      "G5-C05-003",
+      "G5-C05-005",
+      "G5-C05-007",
+      "G5-C05-008",
+      "G5-C05-010",
+      "G5-C05-011",
+      "G5-C05-013",
+      "G5-C05-014",
+      "G5-C05-016",
+      "G5-C05-018",
+      "G5-C05-019",
+      "AP-G5-C05-P01",
+      "AP-G5-C05-P02"
+    ],
+    "evidence_question_ids": {
+      "gcd": [
+        "G5-C05-002",
+        "G5-C05-008",
+        "G5-C05-010",
+        "G5-C05-014",
+        "G5-C05-016",
+        "G5-C05-018"
+      ],
+      "lcm": [
+        "G5-C05-003",
+        "G5-C05-005",
+        "G5-C05-007",
+        "G5-C05-011",
+        "G5-C05-013",
+        "G5-C05-019"
+      ],
+      "story_lcm": [
+        "AP-G5-C05-P01"
+      ],
+      "story_gcd": [
+        "AP-G5-C05-P02"
+      ]
+    },
+    "required_evidence_types": [
+      "gcd",
+      "lcm",
+      "story_lcm",
+      "story_gcd"
+    ],
+    "target_fact_denominator": 0,
+    "target_fact_threshold": 0,
+    "candidate_evaluation_question_ids": [
+      "G5-C05-002",
+      "G5-C05-003",
+      "G5-C05-005",
+      "G5-C05-007",
+      "G5-C05-008",
+      "G5-C05-010",
+      "G5-C05-011",
+      "G5-C05-013",
+      "G5-C05-014",
+      "G5-C05-016",
+      "G5-C05-018",
+      "G5-C05-019",
+      "AP-G5-C05-P01",
+      "AP-G5-C05-P02"
+    ],
+    "diagnostic_candidate_count": 8,
+    "activation_gate": "pending_human_and_runtime"
+  },
+  {
+    "id": "G5-C06",
+    "grade": 5,
+    "domain_id": "bilangan",
+    "module": "Membandingkan pecahan dan pecahan campuran",
+    "level": 6,
+    "name": "Membandingkan pecahan dan pecahan campuran",
+    "curriculum_category": "wajib",
+    "prerequisite_ids": [],
+    "learning_objective": "Membandingkan dan mengurutkan pecahan biasa dan campuran.",
+    "concept_explanation": "Samakan penyebut untuk membandingkan pecahan. Pecahan campuran memiliki bagian bilangan bulat dan pecahan.",
+    "example": "2/3 = 4/6, sehingga 2/3 lebih besar dari 1/2 = 3/6.",
+    "learning_strategy": "Gunakan potongan kertas dengan ukuran keseluruhan yang sama.",
+    "exercise_types": [
+      "pilihan_ganda"
+    ],
+    "success_criteria": "Minimal 8 benar mandiri dari 10 item berbeda pada minimal dua tanggal lokal; seluruh jenis bukti wajib tercakup; hanya setelah persetujuan integrasi.",
+    "mastery_criteria": "COMPETENCY_EVIDENCE",
+    "review_recommendation": "Review konseptual/prosedural setelah 1, 3, 7, 14, 30 hari menurut retensi; bukan aturan Leitner fakta otomatis.",
+    "next_competency_ids": [
+      "G5-C07",
+      "G5-C08"
+    ],
+    "source_refs": [
+      "SRC-CP046-2025"
+    ],
+    "schema_version": "1.0.0",
+    "target_fact_ids": [],
+    "prerequisite_fact_ids": [],
+    "enrichment_fact_ids": [],
+    "related_fact_ids": [],
+    "mastery_rule_id": "COMPETENCY_EVIDENCE",
+    "required_for_path": true,
+    "evaluation_question_ids": [
+      "G5-C06-002",
+      "G5-C06-003",
+      "G5-C06-005",
+      "G5-C06-007",
+      "G5-C06-008",
+      "G5-C06-010",
+      "G5-C06-011",
+      "G5-C06-013",
+      "G5-C06-014",
+      "G5-C06-016",
+      "G5-C06-018",
+      "G5-C06-019",
+      "AP-G5-C06-P01",
+      "AP-G5-C06-P02"
+    ],
+    "evidence_question_ids": {
+      "comparison": [
+        "G5-C06-002",
+        "G5-C06-003",
+        "G5-C06-005",
+        "G5-C06-007",
+        "G5-C06-010",
+        "G5-C06-011",
+        "G5-C06-013",
+        "G5-C06-014",
+        "G5-C06-018",
+        "G5-C06-019"
+      ],
+      "mixed_compare": [
+        "G5-C06-008",
+        "G5-C06-016",
+        "AP-G5-C06-P01"
+      ],
+      "ordering": [
+        "AP-G5-C06-P02"
+      ]
+    },
+    "required_evidence_types": [
+      "comparison",
+      "mixed_compare",
+      "ordering"
+    ],
+    "target_fact_denominator": 0,
+    "target_fact_threshold": 0,
+    "candidate_evaluation_question_ids": [
+      "G5-C06-002",
+      "G5-C06-003",
+      "G5-C06-005",
+      "G5-C06-007",
+      "G5-C06-008",
+      "G5-C06-010",
+      "G5-C06-011",
+      "G5-C06-013",
+      "G5-C06-014",
+      "G5-C06-016",
+      "G5-C06-018",
+      "G5-C06-019",
+      "AP-G5-C06-P01",
+      "AP-G5-C06-P02"
+    ],
+    "diagnostic_candidate_count": 8,
+    "activation_gate": "pending_human_and_runtime"
+  },
+  {
+    "id": "G5-C07",
+    "grade": 5,
+    "domain_id": "bilangan",
+    "module": "Penjumlahan dan pengurangan pecahan",
+    "level": 7,
+    "name": "Penjumlahan dan pengurangan pecahan",
+    "curriculum_category": "wajib",
+    "prerequisite_ids": [
+      "G5-C06"
+    ],
+    "learning_objective": "Menjumlahkan dan mengurangi pecahan dengan penyebut berbeda dalam konteks.",
+    "concept_explanation": "Samakan penyebut, lalu jumlahkan atau kurangkan pembilang. Sederhanakan bila memungkinkan.",
+    "example": "1/2 + 1/4 = 2/4 + 1/4 = 3/4.",
+    "learning_strategy": "Gambar dua batang pecahan dengan panjang sama dan beri sekat yang sama.",
+    "exercise_types": [
+      "pilihan_ganda"
+    ],
+    "success_criteria": "Minimal 8 benar mandiri dari 10 item berbeda pada minimal dua tanggal lokal; seluruh jenis bukti wajib tercakup; hanya setelah persetujuan integrasi.",
+    "mastery_criteria": "COMPETENCY_EVIDENCE",
+    "review_recommendation": "Review konseptual/prosedural setelah 1, 3, 7, 14, 30 hari menurut retensi; bukan aturan Leitner fakta otomatis.",
+    "next_competency_ids": [],
+    "source_refs": [
+      "SRC-CP046-2025"
+    ],
+    "schema_version": "1.0.0",
+    "target_fact_ids": [],
+    "prerequisite_fact_ids": [],
+    "enrichment_fact_ids": [],
+    "related_fact_ids": [],
+    "mastery_rule_id": "COMPETENCY_EVIDENCE",
+    "required_for_path": true,
+    "evaluation_question_ids": [
+      "G5-C07-002",
+      "G5-C07-003",
+      "G5-C07-005",
+      "G5-C07-007",
+      "G5-C07-008",
+      "G5-C07-010",
+      "G5-C07-011",
+      "G5-C07-013",
+      "G5-C07-014",
+      "G5-C07-016",
+      "G5-C07-018",
+      "G5-C07-019",
+      "AP-G5-C07-P01",
+      "AP-G5-C07-P02"
+    ],
+    "evidence_question_ids": {
+      "subtraction": [
+        "G5-C07-002",
+        "G5-C07-008",
+        "G5-C07-010",
+        "G5-C07-014",
+        "G5-C07-016",
+        "G5-C07-018"
+      ],
+      "addition": [
+        "G5-C07-003",
+        "G5-C07-005",
+        "G5-C07-007",
+        "G5-C07-011",
+        "G5-C07-013",
+        "G5-C07-019"
+      ],
+      "story_fraction": [
+        "AP-G5-C07-P01",
+        "AP-G5-C07-P02"
+      ]
+    },
+    "required_evidence_types": [
+      "addition",
+      "subtraction",
+      "story_fraction"
+    ],
+    "target_fact_denominator": 0,
+    "target_fact_threshold": 0,
+    "candidate_evaluation_question_ids": [
+      "G5-C07-002",
+      "G5-C07-003",
+      "G5-C07-005",
+      "G5-C07-007",
+      "G5-C07-008",
+      "G5-C07-010",
+      "G5-C07-011",
+      "G5-C07-013",
+      "G5-C07-014",
+      "G5-C07-016",
+      "G5-C07-018",
+      "G5-C07-019",
+      "AP-G5-C07-P01",
+      "AP-G5-C07-P02"
+    ],
+    "diagnostic_candidate_count": 8,
+    "activation_gate": "pending_human_and_runtime"
+  },
+  {
+    "id": "G5-C08",
+    "grade": 5,
+    "domain_id": "bilangan",
+    "module": "Pecahan, desimal, dan persen",
+    "level": 8,
+    "name": "Pecahan, desimal, dan persen",
+    "curriculum_category": "wajib",
+    "prerequisite_ids": [
+      "G5-C06"
+    ],
+    "learning_objective": "Menghubungkan pecahan, desimal, dan persen secara dua arah.",
+    "concept_explanation": "Pecahan, desimal, dan persen dapat menyatakan nilai yang sama. Persen berarti per seratus.",
+    "example": "1/2 = 0,5 = 50%.",
+    "learning_strategy": "Warnai 50 dari 100 petak untuk melihat hubungan ketiganya.",
+    "exercise_types": [
+      "pilihan_ganda"
+    ],
+    "success_criteria": "Minimal 8 benar mandiri dari 10 item berbeda pada minimal dua tanggal lokal; seluruh jenis bukti wajib tercakup; hanya setelah persetujuan integrasi.",
+    "mastery_criteria": "COMPETENCY_EVIDENCE",
+    "review_recommendation": "Review konseptual/prosedural setelah 1, 3, 7, 14, 30 hari menurut retensi; bukan aturan Leitner fakta otomatis.",
+    "next_competency_ids": [],
+    "source_refs": [
+      "SRC-CP046-2025"
+    ],
+    "schema_version": "1.0.0",
+    "target_fact_ids": [],
+    "prerequisite_fact_ids": [],
+    "enrichment_fact_ids": [],
+    "related_fact_ids": [],
+    "mastery_rule_id": "COMPETENCY_EVIDENCE",
+    "required_for_path": true,
+    "evaluation_question_ids": [
+      "G5-C08-002",
+      "G5-C08-003",
+      "G5-C08-005",
+      "G5-C08-007",
+      "G5-C08-008",
+      "G5-C08-010",
+      "G5-C08-011",
+      "G5-C08-013",
+      "G5-C08-014",
+      "G5-C08-016",
+      "G5-C08-018",
+      "G5-C08-019",
+      "AP-G5-C08-P01",
+      "AP-G5-C08-P02",
+      "AP-G5-C08-P03"
+    ],
+    "evidence_question_ids": {
+      "percent": [
+        "G5-C08-002",
+        "G5-C08-003",
+        "G5-C08-005",
+        "G5-C08-007",
+        "G5-C08-008",
+        "G5-C08-010"
+      ],
+      "decimal": [
+        "G5-C08-011",
+        "G5-C08-013",
+        "G5-C08-014",
+        "G5-C08-016",
+        "G5-C08-018",
+        "G5-C08-019"
+      ],
+      "hundredths": [
+        "AP-G5-C08-P01"
+      ],
+      "reverse_percent": [
+        "AP-G5-C08-P02"
+      ],
+      "compare_representations": [
+        "AP-G5-C08-P03"
+      ]
+    },
+    "required_evidence_types": [
+      "percent",
+      "decimal",
+      "hundredths",
+      "reverse_percent"
+    ],
+    "target_fact_denominator": 0,
+    "target_fact_threshold": 0,
+    "candidate_evaluation_question_ids": [
+      "G5-C08-002",
+      "G5-C08-003",
+      "G5-C08-005",
+      "G5-C08-007",
+      "G5-C08-008",
+      "G5-C08-010",
+      "G5-C08-011",
+      "G5-C08-013",
+      "G5-C08-014",
+      "G5-C08-016",
+      "G5-C08-018",
+      "G5-C08-019",
+      "AP-G5-C08-P01",
+      "AP-G5-C08-P02",
+      "AP-G5-C08-P03"
+    ],
+    "diagnostic_candidate_count": 8,
+    "activation_gate": "pending_human_and_runtime"
+  },
+  {
+    "id": "G5-C09",
+    "grade": 5,
+    "domain_id": "aljabar",
+    "module": "Kalimat matematika dan pola bilangan",
+    "level": 9,
+    "name": "Kalimat matematika dan pola bilangan",
+    "curriculum_category": "wajib",
+    "prerequisite_ids": [
+      "G5-C02",
+      "G5-C03"
+    ],
+    "learning_objective": "Mencari nilai tak diketahui dan meneruskan pola bilangan.",
+    "concept_explanation": "Nilai yang hilang dapat dicari menggunakan operasi kebalikan. Pola dapat berkembang dengan mengali atau membagi.",
+    "example": "7 × … = 63, maka bilangan yang hilang adalah 9.",
+    "learning_strategy": "Periksa jawaban dengan memasukkan nilai ke persamaan awal.",
+    "exercise_types": [
+      "pilihan_ganda"
+    ],
+    "success_criteria": "Minimal 8 benar mandiri dari 10 item berbeda pada minimal dua tanggal lokal; seluruh jenis bukti wajib tercakup; hanya setelah persetujuan integrasi.",
+    "mastery_criteria": "COMPETENCY_EVIDENCE",
+    "review_recommendation": "Review konseptual/prosedural setelah 1, 3, 7, 14, 30 hari menurut retensi; bukan aturan Leitner fakta otomatis.",
+    "next_competency_ids": [],
+    "source_refs": [
+      "SRC-CP046-2025"
+    ],
+    "schema_version": "1.0.0",
+    "target_fact_ids": [],
+    "prerequisite_fact_ids": [],
+    "enrichment_fact_ids": [],
+    "related_fact_ids": [],
+    "mastery_rule_id": "COMPETENCY_EVIDENCE",
+    "required_for_path": true,
+    "evaluation_question_ids": [
+      "G5-C09-002",
+      "G5-C09-003",
+      "G5-C09-005",
+      "G5-C09-007",
+      "G5-C09-008",
+      "G5-C09-010",
+      "G5-C09-011",
+      "G5-C09-013",
+      "G5-C09-014",
+      "G5-C09-016",
+      "G5-C09-018",
+      "G5-C09-019",
+      "AP-G5-C09-P01",
+      "AP-G5-C09-P02",
+      "AP-G5-C09-P03"
+    ],
+    "evidence_question_ids": {
+      "equation_mul": [
+        "G5-C09-002",
+        "G5-C09-003",
+        "G5-C09-005",
+        "G5-C09-007",
+        "G5-C09-010",
+        "G5-C09-011",
+        "G5-C09-013",
+        "G5-C09-014",
+        "G5-C09-018",
+        "G5-C09-019"
+      ],
+      "pattern_mul": [
+        "G5-C09-008",
+        "G5-C09-016"
+      ],
+      "equation_add": [
+        "AP-G5-C09-P01"
+      ],
+      "pattern_add": [
+        "AP-G5-C09-P02"
+      ],
+      "pattern_div": [
+        "AP-G5-C09-P03"
+      ]
+    },
+    "required_evidence_types": [
+      "equation_mul",
+      "pattern_mul",
+      "equation_add",
+      "pattern_add",
+      "pattern_div"
+    ],
+    "target_fact_denominator": 0,
+    "target_fact_threshold": 0,
+    "candidate_evaluation_question_ids": [
+      "G5-C09-002",
+      "G5-C09-003",
+      "G5-C09-005",
+      "G5-C09-007",
+      "G5-C09-008",
+      "G5-C09-010",
+      "G5-C09-011",
+      "G5-C09-013",
+      "G5-C09-014",
+      "G5-C09-016",
+      "G5-C09-018",
+      "G5-C09-019",
+      "AP-G5-C09-P01",
+      "AP-G5-C09-P02",
+      "AP-G5-C09-P03"
+    ],
+    "diagnostic_candidate_count": 8,
+    "activation_gate": "pending_human_and_runtime"
+  },
+  {
+    "id": "G5-C10",
+    "grade": 5,
+    "domain_id": "pengukuran",
+    "module": "Keliling bangun datar",
+    "level": 10,
+    "name": "Keliling bangun datar",
+    "curriculum_category": "wajib",
+    "prerequisite_ids": [],
+    "learning_objective": "Menentukan keliling bangun melalui panjang seluruh sisi.",
+    "concept_explanation": "Keliling adalah panjang seluruh sisi batas bangun.",
+    "example": "Persegi panjang dengan panjang 9 cm dan lebar 4 cm memiliki keliling 2 × (9 + 4) = 26 cm.",
+    "learning_strategy": "Ukur sisi-sisi buku lalu jumlahkan.",
+    "exercise_types": [
+      "pilihan_ganda"
+    ],
+    "success_criteria": "Minimal 8 benar mandiri dari 10 item berbeda pada minimal dua tanggal lokal; seluruh jenis bukti wajib tercakup; hanya setelah persetujuan integrasi.",
+    "mastery_criteria": "COMPETENCY_EVIDENCE",
+    "review_recommendation": "Review konseptual/prosedural setelah 1, 3, 7, 14, 30 hari menurut retensi; bukan aturan Leitner fakta otomatis.",
+    "next_competency_ids": [],
+    "source_refs": [
+      "SRC-CP046-2025"
+    ],
+    "schema_version": "1.0.0",
+    "target_fact_ids": [],
+    "prerequisite_fact_ids": [],
+    "enrichment_fact_ids": [],
+    "related_fact_ids": [],
+    "mastery_rule_id": "COMPETENCY_EVIDENCE",
+    "required_for_path": true,
+    "evaluation_question_ids": [
+      "G5-C10-002",
+      "G5-C10-003",
+      "G5-C10-005",
+      "G5-C10-007",
+      "G5-C10-009",
+      "G5-C10-011",
+      "G5-C10-013",
+      "G5-C10-015",
+      "G5-C10-017",
+      "G5-C10-018",
+      "AP-G5-C10-P01",
+      "AP-G5-C10-P02",
+      "AP-G5-C10-P03"
+    ],
+    "evidence_question_ids": {
+      "square": [
+        "G5-C10-002",
+        "G5-C10-018"
+      ],
+      "rectangle": [
+        "G5-C10-003",
+        "G5-C10-005",
+        "G5-C10-007",
+        "G5-C10-009",
+        "G5-C10-011",
+        "G5-C10-013",
+        "G5-C10-015",
+        "G5-C10-017"
+      ],
+      "perimeter_polygon": [
+        "AP-G5-C10-P01"
+      ],
+      "missing_side": [
+        "AP-G5-C10-P02"
+      ],
+      "context_perimeter": [
+        "AP-G5-C10-P03"
+      ]
+    },
+    "required_evidence_types": [
+      "rectangle",
+      "square",
+      "perimeter_polygon"
+    ],
+    "target_fact_denominator": 0,
+    "target_fact_threshold": 0,
+    "candidate_evaluation_question_ids": [
+      "G5-C10-002",
+      "G5-C10-003",
+      "G5-C10-005",
+      "G5-C10-007",
+      "G5-C10-009",
+      "G5-C10-011",
+      "G5-C10-013",
+      "G5-C10-015",
+      "G5-C10-017",
+      "G5-C10-018",
+      "AP-G5-C10-P01",
+      "AP-G5-C10-P02",
+      "AP-G5-C10-P03"
+    ],
+    "diagnostic_candidate_count": 5,
+    "activation_gate": "pending_human_and_runtime"
+  },
+  {
+    "id": "G5-C11",
+    "grade": 5,
+    "domain_id": "pengukuran",
+    "module": "Luas bangun datar",
+    "level": 11,
+    "name": "Luas bangun datar",
+    "curriculum_category": "wajib",
+    "prerequisite_ids": [
+      "G5-C03"
+    ],
+    "learning_objective": "Menentukan luas bangun datar dan gabungan sederhana dalam satuan persegi.",
+    "concept_explanation": "Luas mengukur banyak satuan persegi yang menutupi bidang. Luas persegi panjang = panjang × lebar. Luas segitiga = setengah × alas × tinggi tegak lurus.",
+    "example": "Segitiga dengan alas 8 cm dan tinggi 5 cm luasnya 20 cm².",
+    "learning_strategy": "Potong persegi panjang sepanjang diagonal untuk melihat dua segitiga sama luas.",
+    "exercise_types": [
+      "pilihan_ganda"
+    ],
+    "success_criteria": "Minimal 8 benar mandiri dari 10 item berbeda pada minimal dua tanggal lokal; seluruh jenis bukti wajib tercakup; hanya setelah persetujuan integrasi.",
+    "mastery_criteria": "COMPETENCY_EVIDENCE",
+    "review_recommendation": "Review konseptual/prosedural setelah 1, 3, 7, 14, 30 hari menurut retensi; bukan aturan Leitner fakta otomatis.",
+    "next_competency_ids": [],
+    "source_refs": [
+      "SRC-CP046-2025"
+    ],
+    "schema_version": "1.0.0",
+    "target_fact_ids": [],
+    "prerequisite_fact_ids": [],
+    "enrichment_fact_ids": [],
+    "related_fact_ids": [],
+    "mastery_rule_id": "COMPETENCY_EVIDENCE",
+    "required_for_path": true,
+    "evaluation_question_ids": [
+      "G5-C11-002",
+      "G5-C11-003",
+      "G5-C11-005",
+      "G5-C11-007",
+      "G5-C11-008",
+      "G5-C11-010",
+      "G5-C11-011",
+      "G5-C11-013",
+      "G5-C11-014",
+      "G5-C11-016",
+      "G5-C11-018",
+      "G5-C11-019",
+      "AP-G5-C11-P01",
+      "AP-G5-C11-P02"
+    ],
+    "evidence_question_ids": {
+      "triangle": [
+        "G5-C11-002",
+        "G5-C11-008",
+        "G5-C11-010",
+        "G5-C11-014",
+        "G5-C11-016",
+        "G5-C11-018"
+      ],
+      "rectangle": [
+        "G5-C11-003",
+        "G5-C11-005",
+        "G5-C11-007",
+        "G5-C11-011",
+        "G5-C11-013",
+        "G5-C11-019"
+      ],
+      "area_square": [
+        "AP-G5-C11-P01"
+      ],
+      "area_composite": [
+        "AP-G5-C11-P02"
+      ]
+    },
+    "required_evidence_types": [
+      "triangle",
+      "rectangle",
+      "area_square",
+      "area_composite"
+    ],
+    "target_fact_denominator": 0,
+    "target_fact_threshold": 0,
+    "candidate_evaluation_question_ids": [
+      "G5-C11-002",
+      "G5-C11-003",
+      "G5-C11-005",
+      "G5-C11-007",
+      "G5-C11-008",
+      "G5-C11-010",
+      "G5-C11-011",
+      "G5-C11-013",
+      "G5-C11-014",
+      "G5-C11-016",
+      "G5-C11-018",
+      "G5-C11-019",
+      "AP-G5-C11-P01",
+      "AP-G5-C11-P02"
+    ],
+    "diagnostic_candidate_count": 8,
+    "activation_gate": "pending_human_and_runtime"
+  },
+  {
+    "id": "G5-C12",
+    "grade": 5,
+    "domain_id": "pengukuran",
+    "module": "Durasi waktu dan sudut",
+    "level": 12,
+    "name": "Durasi waktu dan sudut",
+    "curriculum_category": "wajib",
+    "prerequisite_ids": [],
+    "learning_objective": "Menghitung durasi dan mengenali jenis sudut.",
+    "concept_explanation": "Durasi adalah selisih waktu mulai dan selesai. Sudut siku-siku besarnya 90°. Sudut lancip kurang dari 90°, sudut tumpul lebih dari 90° dan kurang dari 180°.",
+    "example": "Mulai 08.15, selesai 09.00, durasi 45 menit. Sudut 120° adalah sudut tumpul.",
+    "learning_strategy": "Gunakan jam dan sudut kertas yang dilipat.",
+    "exercise_types": [
+      "pilihan_ganda"
+    ],
+    "success_criteria": "Minimal 8 benar mandiri dari 10 item berbeda pada minimal dua tanggal lokal; seluruh jenis bukti wajib tercakup; hanya setelah persetujuan integrasi.",
+    "mastery_criteria": "COMPETENCY_EVIDENCE",
+    "review_recommendation": "Review konseptual/prosedural setelah 1, 3, 7, 14, 30 hari menurut retensi; bukan aturan Leitner fakta otomatis.",
+    "next_competency_ids": [],
+    "source_refs": [
+      "SRC-CP046-2025"
+    ],
+    "schema_version": "1.0.0",
+    "target_fact_ids": [],
+    "prerequisite_fact_ids": [],
+    "enrichment_fact_ids": [],
+    "related_fact_ids": [],
+    "mastery_rule_id": "COMPETENCY_EVIDENCE",
+    "required_for_path": true,
+    "evaluation_question_ids": [
+      "G5-C12-002",
+      "G5-C12-003",
+      "G5-C12-005",
+      "G5-C12-007",
+      "G5-C12-008",
+      "G5-C12-010",
+      "G5-C12-011",
+      "G5-C12-013",
+      "G5-C12-014",
+      "G5-C12-016",
+      "G5-C12-018",
+      "G5-C12-019",
+      "AP-G5-C12-P01",
+      "AP-G5-C12-P02"
+    ],
+    "evidence_question_ids": {
+      "angle": [
+        "G5-C12-002",
+        "G5-C12-008",
+        "G5-C12-010",
+        "G5-C12-014",
+        "G5-C12-016",
+        "G5-C12-018"
+      ],
+      "duration": [
+        "G5-C12-003",
+        "G5-C12-005",
+        "G5-C12-007",
+        "G5-C12-011",
+        "G5-C12-013",
+        "G5-C12-019"
+      ],
+      "right_angle": [
+        "AP-G5-C12-P01"
+      ],
+      "time_end": [
+        "AP-G5-C12-P02"
+      ]
+    },
+    "required_evidence_types": [
+      "angle",
+      "duration",
+      "right_angle"
+    ],
+    "target_fact_denominator": 0,
+    "target_fact_threshold": 0,
+    "candidate_evaluation_question_ids": [
+      "G5-C12-002",
+      "G5-C12-003",
+      "G5-C12-005",
+      "G5-C12-007",
+      "G5-C12-008",
+      "G5-C12-010",
+      "G5-C12-011",
+      "G5-C12-013",
+      "G5-C12-014",
+      "G5-C12-016",
+      "G5-C12-018",
+      "G5-C12-019",
+      "AP-G5-C12-P01",
+      "AP-G5-C12-P02"
+    ],
+    "diagnostic_candidate_count": 8,
+    "activation_gate": "pending_human_and_runtime"
+  },
+  {
+    "id": "G5-C13",
+    "grade": 5,
+    "domain_id": "geometri",
+    "module": "Kubus, balok, dan posisi pada petak",
+    "level": 13,
+    "name": "Kubus, balok, dan posisi pada petak",
+    "curriculum_category": "wajib",
+    "prerequisite_ids": [],
+    "learning_objective": "Mengenali ciri kubus dan balok serta menentukan posisi pada petak.",
+    "concept_explanation": "Kubus dan balok memiliki enam sisi datar. Kubus memiliki rusuk sama panjang. Pada peta petak, baca posisi sesuai aturan kolom dan baris.",
+    "example": "Dari B2 bergerak satu petak ke kanan menuju C2.",
+    "learning_strategy": "Susun kubus kecil dan lihat dari depan, samping, serta atas.",
+    "exercise_types": [
+      "pilihan_ganda"
+    ],
+    "success_criteria": "Minimal 8 benar mandiri dari 10 item berbeda pada minimal dua tanggal lokal; seluruh jenis bukti wajib tercakup; hanya setelah persetujuan integrasi.",
+    "mastery_criteria": "COMPETENCY_EVIDENCE",
+    "review_recommendation": "Review konseptual/prosedural setelah 1, 3, 7, 14, 30 hari menurut retensi; bukan aturan Leitner fakta otomatis.",
+    "next_competency_ids": [],
+    "source_refs": [
+      "SRC-CP046-2025"
+    ],
+    "schema_version": "1.0.0",
+    "target_fact_ids": [],
+    "prerequisite_fact_ids": [],
+    "enrichment_fact_ids": [],
+    "related_fact_ids": [],
+    "mastery_rule_id": "COMPETENCY_EVIDENCE",
+    "required_for_path": true,
+    "evaluation_question_ids": [
+      "G5-C13-002",
+      "G5-C13-003",
+      "G5-C13-005",
+      "G5-C13-007",
+      "G5-C13-008",
+      "G5-C13-010",
+      "G5-C13-011",
+      "G5-C13-013",
+      "G5-C13-014",
+      "G5-C13-016",
+      "G5-C13-018",
+      "G5-C13-019",
+      "AP-G5-C13-P01",
+      "AP-G5-C13-P02",
+      "AP-G5-C13-P03",
+      "AP-G5-C13-P04",
+      "AP-G5-C13-P05",
+      "AP-G5-C13-P06",
+      "AP-G5-C13-P07"
+    ],
+    "evidence_question_ids": {
+      "grid": [
+        "G5-C13-002",
+        "G5-C13-003",
+        "G5-C13-005",
+        "G5-C13-007",
+        "G5-C13-008",
+        "G5-C13-010",
+        "G5-C13-011",
+        "G5-C13-013",
+        "G5-C13-014",
+        "G5-C13-016",
+        "G5-C13-018",
+        "G5-C13-019"
+      ],
+      "solid_properties": [
+        "AP-G5-C13-P01",
+        "AP-G5-C13-P02",
+        "AP-G5-C13-P03",
+        "AP-G5-C13-P04",
+        "AP-G5-C13-P05"
+      ],
+      "grid_multistep": [
+        "AP-G5-C13-P06",
+        "AP-G5-C13-P07"
+      ]
+    },
+    "required_evidence_types": [
+      "grid",
+      "solid_properties",
+      "grid_multistep"
+    ],
+    "target_fact_denominator": 0,
+    "target_fact_threshold": 0,
+    "candidate_evaluation_question_ids": [
+      "G5-C13-002",
+      "G5-C13-003",
+      "G5-C13-005",
+      "G5-C13-007",
+      "G5-C13-008",
+      "G5-C13-010",
+      "G5-C13-011",
+      "G5-C13-013",
+      "G5-C13-014",
+      "G5-C13-016",
+      "G5-C13-018",
+      "G5-C13-019",
+      "AP-G5-C13-P01",
+      "AP-G5-C13-P02",
+      "AP-G5-C13-P03",
+      "AP-G5-C13-P04",
+      "AP-G5-C13-P05",
+      "AP-G5-C13-P06",
+      "AP-G5-C13-P07"
+    ],
+    "diagnostic_candidate_count": 8,
+    "activation_gate": "pending_human_and_runtime"
+  },
+  {
+    "id": "G5-C14",
+    "grade": 5,
+    "domain_id": "data",
+    "module": "Tabel frekuensi dan membaca data",
+    "level": 14,
+    "name": "Tabel frekuensi dan membaca data",
+    "curriculum_category": "wajib",
+    "prerequisite_ids": [
+      "G5-C02"
+    ],
+    "learning_objective": "Membaca frekuensi, membandingkan, menjumlahkan dan menginterpretasi data.",
+    "concept_explanation": "Frekuensi adalah banyak kejadian dalam satu kategori. Jumlah frekuensi menunjukkan banyak seluruh data.",
+    "example": "Buku 8, pensil 5, penghapus 3. Jumlah barang 16.",
+    "learning_strategy": "Buat tabel hasil pengamatan lalu bandingkan kategori.",
+    "exercise_types": [
+      "pilihan_ganda"
+    ],
+    "success_criteria": "Minimal 8 benar mandiri dari 10 item berbeda pada minimal dua tanggal lokal; seluruh jenis bukti wajib tercakup; hanya setelah persetujuan integrasi.",
+    "mastery_criteria": "COMPETENCY_EVIDENCE",
+    "review_recommendation": "Review konseptual/prosedural setelah 1, 3, 7, 14, 30 hari menurut retensi; bukan aturan Leitner fakta otomatis.",
+    "next_competency_ids": [],
+    "source_refs": [
+      "SRC-CP046-2025"
+    ],
+    "schema_version": "1.0.0",
+    "target_fact_ids": [],
+    "prerequisite_fact_ids": [],
+    "enrichment_fact_ids": [],
+    "related_fact_ids": [],
+    "mastery_rule_id": "COMPETENCY_EVIDENCE",
+    "required_for_path": true,
+    "evaluation_question_ids": [
+      "G5-C14-002",
+      "G5-C14-003",
+      "G5-C14-005",
+      "G5-C14-007",
+      "G5-C14-008",
+      "G5-C14-010",
+      "G5-C14-011",
+      "G5-C14-013",
+      "G5-C14-014",
+      "G5-C14-016",
+      "G5-C14-018",
+      "G5-C14-019"
+    ],
+    "evidence_question_ids": {
+      "compare": [
+        "G5-C14-002",
+        "G5-C14-005",
+        "G5-C14-010",
+        "G5-C14-013",
+        "G5-C14-014",
+        "G5-C14-018"
+      ],
+      "total": [
+        "G5-C14-003",
+        "G5-C14-007",
+        "G5-C14-011",
+        "G5-C14-019"
+      ],
+      "difference": [
+        "G5-C14-008",
+        "G5-C14-016"
+      ]
+    },
+    "required_evidence_types": [
+      "compare",
+      "total",
+      "difference"
+    ],
+    "target_fact_denominator": 0,
+    "target_fact_threshold": 0,
+    "candidate_evaluation_question_ids": [
+      "G5-C14-002",
+      "G5-C14-003",
+      "G5-C14-005",
+      "G5-C14-007",
+      "G5-C14-008",
+      "G5-C14-010",
+      "G5-C14-011",
+      "G5-C14-013",
+      "G5-C14-014",
+      "G5-C14-016",
+      "G5-C14-018",
+      "G5-C14-019"
+    ],
+    "diagnostic_candidate_count": 8,
+    "activation_gate": "pending_human_and_runtime"
+  }
+]

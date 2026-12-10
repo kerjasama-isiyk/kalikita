@@ -1,0 +1,50 @@
+{
+  "status": "design_only_not_runtime_visual_enum",
+  "existing_visuals": [
+    "object_count",
+    "two_groups",
+    "group_array",
+    "number_line",
+    "area_model"
+  ],
+  "proposals": [
+    {
+      "competencies": [
+        "G2-C06",
+        "G5-C06",
+        "G5-C07",
+        "G5-C08"
+      ],
+      "spec": "fraction_bar equal cells, numerator/denominator, same whole width; no answer highlighted"
+    },
+    {
+      "competencies": [
+        "G2-C09",
+        "G5-C13"
+      ],
+      "spec": "SVG flat polygon or orthographic solid and net; labelled vertices only if asked"
+    },
+    {
+      "competencies": [
+        "G2-C10",
+        "G5-C13"
+      ],
+      "spec": "grid with orientation labels, explicit row and column direction, no destination highlighted"
+    },
+    {
+      "competencies": [
+        "G2-C08",
+        "G5-C12"
+      ],
+      "spec": "ruler or clock/schematic angle with accessible labels; angle drawn to scale"
+    },
+    {
+      "competencies": [
+        "G2-C11",
+        "G5-C14"
+      ],
+      "spec": "table, pictogram with legend, bar chart with uniform scale and no answer highlighted"
+    }
+  ],
+  "quarantine_policy": "No unsupported visual enum is included in runtime append. Existing text-only items do not count as proof of diagram interpretation."
+}

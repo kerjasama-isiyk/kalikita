@@ -1,0 +1,3804 @@
+{
+  "learning-extension.json": {
+    "questions": [
+      {
+        "id": "AP-G2-C06-P01",
+        "grade": 2,
+        "competency_id": "G2-C06",
+        "difficulty": 1,
+        "question": "Pita dipotong menjadi 2 bagian sama panjang. Apa nama satu potongan dari pita utuh?",
+        "options": [
+          {
+            "option_id": "opt-1",
+            "value": "setengah",
+            "text": "setengah"
+          },
+          {
+            "option_id": "opt-2",
+            "value": "seperempat",
+            "text": "seperempat"
+          },
+          {
+            "option_id": "opt-3",
+            "value": "satu utuh",
+            "text": "satu utuh"
+          }
+        ],
+        "accepted_answers": [
+          "setengah"
+        ],
+        "hints": [
+          {
+            "level": 1,
+            "text": "Perhatikan apakah semua bagian sama besar."
+          },
+          {
+            "level": 2,
+            "text": "Bayangkan membagi satu benda atau kelompok secara adil."
+          },
+          {
+            "level": 3,
+            "text": "Hitung banyak bagian yang sama besar, bukan ukuran gambarnya."
+          }
+        ],
+        "explanation": "Satu dari dua bagian sama panjang adalah setengah.",
+        "visual": null,
+        "curriculum_category": "wajib",
+        "mode": "practice",
+        "optional": false,
+        "sourceId": "AP-G2-C06-P01",
+        "hint3Reveal": "uncertain"
+      },
+      {
+        "id": "AP-G2-C06-P02",
+        "grade": 2,
+        "competency_id": "G2-C06",
+        "difficulty": 2,
+        "question": "Sebuah apel dipotong menjadi empat bagian yang tidak sama besar. Apakah setiap bagian pasti seperempat?",
+        "options": [
+          {
+            "option_id": "opt-1",
+            "value": "ya",
+            "text": "ya"
+          },
+          {
+            "option_id": "opt-2",
+            "value": "tidak",
+            "text": "tidak"
+          }
+        ],
+        "accepted_answers": [
+          "tidak"
+        ],
+        "hints": [
+          {
+            "level": 1,
+            "text": "Perhatikan apakah semua bagian sama besar."
+          },
+          {
+            "level": 2,
+            "text": "Bayangkan membagi satu benda atau kelompok secara adil."
+          },
+          {
+            "level": 3,
+            "text": "Hitung banyak bagian yang sama besar, bukan ukuran gambarnya."
+          }
+        ],
+        "explanation": "Seperempat mensyaratkan empat bagian sama besar.",
+        "visual": null,
+        "curriculum_category": "wajib",
+        "mode": "practice",
+        "optional": false,
+        "sourceId": "AP-G2-C06-P02",
+        "hint3Reveal": "uncertain"
+      },
+      {
+        "id": "AP-G2-C06-P03",
+        "grade": 2,
+        "competency_id": "G2-C06",
+        "difficulty": 2,
+        "question": "Dua kertas sama besar. Mana bagian lebih kecil: setengah atau seperempat?",
+        "options": [
+          {
+            "option_id": "opt-1",
+            "value": "setengah",
+            "text": "setengah"
+          },
+          {
+            "option_id": "opt-2",
+            "value": "seperempat",
+            "text": "seperempat"
+          },
+          {
+            "option_id": "opt-3",
+            "value": "sama besar",
+            "text": "sama besar"
+          }
+        ],
+        "accepted_answers": [
+          "seperempat"
+        ],
+        "hints": [
+          {
+            "level": 1,
+            "text": "Perhatikan apakah semua bagian sama besar."
+          },
+          {
+            "level": 2,
+            "text": "Bayangkan membagi satu benda atau kelompok secara adil."
+          },
+          {
+            "level": 3,
+            "text": "Hitung banyak bagian yang sama besar, bukan ukuran gambarnya."
+          }
+        ],
+        "explanation": "Satu dari empat bagian lebih kecil daripada satu dari dua bagian.",
+        "visual": null,
+        "curriculum_category": "wajib",
+        "mode": "practice",
+        "optional": false,
+        "sourceId": "AP-G2-C06-P03",
+        "hint3Reveal": "uncertain"
+      },
+      {
+        "id": "AP-G2-C06-P04",
+        "grade": 2,
+        "competency_id": "G2-C06",
+        "difficulty": 3,
+        "question": "Setengah jumlah balon adalah 6. Berapa balon semuanya?",
+        "options": [
+          {
+            "option_id": "opt-1",
+            "value": 3,
+            "text": "3"
+          },
+          {
+            "option_id": "opt-2",
+            "value": 12,
+            "text": "12"
+          },
+          {
+            "option_id": "opt-3",
+            "value": 18,
+            "text": "18"
+          },
+          {
+            "option_id": "opt-4",
+            "value": 6,
+            "text": "6"
+          }
+        ],
+        "accepted_answers": [
+          12
+        ],
+        "hints": [
+          {
+            "level": 1,
+            "text": "Perhatikan apakah semua bagian sama besar."
+          },
+          {
+            "level": 2,
+            "text": "Bayangkan membagi satu benda atau kelompok secara adil."
+          },
+          {
+            "level": 3,
+            "text": "Hitung banyak bagian yang sama besar, bukan ukuran gambarnya."
+          }
+        ],
+        "explanation": "Dua kelompok masing-masing 6 berjumlah 12.",
+        "visual": null,
+        "curriculum_category": "wajib",
+        "mode": "practice",
+        "optional": false,
+        "sourceId": "AP-G2-C06-P04",
+        "hint3Reveal": "uncertain"
+      },
+      {
+        "id": "AP-G2-C06-P05",
+        "grade": 2,
+        "competency_id": "G2-C06",
+        "difficulty": 3,
+        "question": "Empat bagian sama besar membentuk satu pizza. Berapa bagian untuk membentuk setengah pizza?",
+        "options": [
+          {
+            "option_id": "opt-1",
+            "value": 3,
+            "text": "3"
+          },
+          {
+            "option_id": "opt-2",
+            "value": 2,
+            "text": "2"
+          },
+          {
+            "option_id": "opt-3",
+            "value": 1,
+            "text": "1"
+          },
+          {
+            "option_id": "opt-4",
+            "value": 4,
+            "text": "4"
+          }
+        ],
+        "accepted_answers": [
+          2
+        ],
+        "hints": [
+          {
+            "level": 1,
+            "text": "Perhatikan apakah semua bagian sama besar."
+          },
+          {
+            "level": 2,
+            "text": "Bayangkan membagi satu benda atau kelompok secara adil."
+          },
+          {
+            "level": 3,
+            "text": "Hitung banyak bagian yang sama besar, bukan ukuran gambarnya."
+          }
+        ],
+        "explanation": "Setengah dari empat bagian adalah dua bagian.",
+        "visual": null,
+        "curriculum_category": "wajib",
+        "mode": "practice",
+        "optional": false,
+        "sourceId": "AP-G2-C06-P05",
+        "hint3Reveal": "uncertain"
+      },
+      {
+        "id": "AP-G2-C10-P01",
+        "grade": 2,
+        "competency_id": "G2-C10",
+        "difficulty": 1,
+        "question": "Dari kiri ke kanan ada cangkir, mangkuk, dan botol. Mana yang di tengah?",
+        "options": [
+          {
+            "option_id": "opt-1",
+            "value": "cangkir",
+            "text": "cangkir"
+          },
+          {
+            "option_id": "opt-2",
+            "value": "mangkuk",
+            "text": "mangkuk"
+          },
+          {
+            "option_id": "opt-3",
+            "value": "botol",
+            "text": "botol"
+          }
+        ],
+        "accepted_answers": [
+          "mangkuk"
+        ],
+        "hints": [
+          {
+            "level": 1,
+            "text": "Pilih benda yang menjadi patokan."
+          },
+          {
+            "level": 2,
+            "text": "Bayangkan susunannya dari arah yang disebutkan."
+          },
+          {
+            "level": 3,
+            "text": "Ikuti arah atau urutan satu langkah demi satu langkah."
+          }
+        ],
+        "explanation": "Mangkuk ada di antara cangkir dan botol.",
+        "visual": null,
+        "curriculum_category": "wajib",
+        "mode": "practice",
+        "optional": false,
+        "sourceId": "AP-G2-C10-P01",
+        "hint3Reveal": "uncertain"
+      },
+      {
+        "id": "AP-G2-C10-P02",
+        "grade": 2,
+        "competency_id": "G2-C10",
+        "difficulty": 1,
+        "question": "Kucing masuk ke kardus dan tidur di sana. Di mana kucing sekarang?",
+        "options": [
+          {
+            "option_id": "opt-1",
+            "value": "di luar kardus",
+            "text": "di luar kardus"
+          },
+          {
+            "option_id": "opt-2",
+            "value": "di dalam kardus",
+            "text": "di dalam kardus"
+          },
+          {
+            "option_id": "opt-3",
+            "value": "di bawah kardus",
+            "text": "di bawah kardus"
+          }
+        ],
+        "accepted_answers": [
+          "di dalam kardus"
+        ],
+        "hints": [
+          {
+            "level": 1,
+            "text": "Pilih benda yang menjadi patokan."
+          },
+          {
+            "level": 2,
+            "text": "Bayangkan susunannya dari arah yang disebutkan."
+          },
+          {
+            "level": 3,
+            "text": "Ikuti arah atau urutan satu langkah demi satu langkah."
+          }
+        ],
+        "explanation": "Kucing berada di dalam kardus.",
+        "visual": null,
+        "curriculum_category": "wajib",
+        "mode": "practice",
+        "optional": false,
+        "sourceId": "AP-G2-C10-P02",
+        "hint3Reveal": "uncertain"
+      },
+      {
+        "id": "AP-G2-C10-P03",
+        "grade": 2,
+        "competency_id": "G2-C10",
+        "difficulty": 2,
+        "question": "Topi ada di atas boneka. Boneka ada di atas kursi. Benda mana paling bawah?",
+        "options": [
+          {
+            "option_id": "opt-1",
+            "value": "boneka",
+            "text": "boneka"
+          },
+          {
+            "option_id": "opt-2",
+            "value": "topi",
+            "text": "topi"
+          },
+          {
+            "option_id": "opt-3",
+            "value": "kursi",
+            "text": "kursi"
+          }
+        ],
+        "accepted_answers": [
+          "kursi"
+        ],
+        "hints": [
+          {
+            "level": 1,
+            "text": "Pilih benda yang menjadi patokan."
+          },
+          {
+            "level": 2,
+            "text": "Bayangkan susunannya dari arah yang disebutkan."
+          },
+          {
+            "level": 3,
+            "text": "Ikuti arah atau urutan satu langkah demi satu langkah."
+          }
+        ],
+        "explanation": "Kursi menopang boneka dan topi.",
+        "visual": null,
+        "curriculum_category": "wajib",
+        "mode": "practice",
+        "optional": false,
+        "sourceId": "AP-G2-C10-P03",
+        "hint3Reveal": "uncertain"
+      },
+      {
+        "id": "AP-G2-C10-P04",
+        "grade": 2,
+        "competency_id": "G2-C10",
+        "difficulty": 2,
+        "question": "Dari depan ke belakang: bus, mobil, sepeda. Kendaraan mana tepat di belakang bus?",
+        "options": [
+          {
+            "option_id": "opt-1",
+            "value": "sepeda",
+            "text": "sepeda"
+          },
+          {
+            "option_id": "opt-2",
+            "value": "mobil",
+            "text": "mobil"
+          },
+          {
+            "option_id": "opt-3",
+            "value": "bus",
+            "text": "bus"
+          }
+        ],
+        "accepted_answers": [
+          "mobil"
+        ],
+        "hints": [
+          {
+            "level": 1,
+            "text": "Pilih benda yang menjadi patokan."
+          },
+          {
+            "level": 2,
+            "text": "Bayangkan susunannya dari arah yang disebutkan."
+          },
+          {
+            "level": 3,
+            "text": "Ikuti arah atau urutan satu langkah demi satu langkah."
+          }
+        ],
+        "explanation": "Mobil menempati urutan kedua.",
+        "visual": null,
+        "curriculum_category": "wajib",
+        "mode": "practice",
+        "optional": false,
+        "sourceId": "AP-G2-C10-P04",
+        "hint3Reveal": "uncertain"
+      },
+      {
+        "id": "AP-G2-C10-P05",
+        "grade": 2,
+        "competency_id": "G2-C10",
+        "difficulty": 2,
+        "question": "Dari kiri ke kanan: pensil, penggaris, penghapus. Mana di kiri penghapus dan kanan pensil?",
+        "options": [
+          {
+            "option_id": "opt-1",
+            "value": "penggaris",
+            "text": "penggaris"
+          },
+          {
+            "option_id": "opt-2",
+            "value": "pensil",
+            "text": "pensil"
+          },
+          {
+            "option_id": "opt-3",
+            "value": "penghapus",
+            "text": "penghapus"
+          }
+        ],
+        "accepted_answers": [
+          "penggaris"
+        ],
+        "hints": [
+          {
+            "level": 1,
+            "text": "Pilih benda yang menjadi patokan."
+          },
+          {
+            "level": 2,
+            "text": "Bayangkan susunannya dari arah yang disebutkan."
+          },
+          {
+            "level": 3,
+            "text": "Ikuti arah atau urutan satu langkah demi satu langkah."
+          }
+        ],
+        "explanation": "Penggaris berada di antara keduanya.",
+        "visual": null,
+        "curriculum_category": "wajib",
+        "mode": "practice",
+        "optional": false,
+        "sourceId": "AP-G2-C10-P05",
+        "hint3Reveal": "uncertain"
+      },
+      {
+        "id": "AP-G2-C10-P06",
+        "grade": 2,
+        "competency_id": "G2-C10",
+        "difficulty": 3,
+        "question": "Dina berdiri di kotak tengah. Ia maju satu langkah, lalu maju satu langkah lagi. Ia telah bergerak ke arah mana?",
+        "options": [
+          {
+            "option_id": "opt-1",
+            "value": "depan",
+            "text": "depan"
+          },
+          {
+            "option_id": "opt-2",
+            "value": "kiri",
+            "text": "kiri"
+          },
+          {
+            "option_id": "opt-3",
+            "value": "belakang",
+            "text": "belakang"
+          }
+        ],
+        "accepted_answers": [
+          "depan"
+        ],
+        "hints": [
+          {
+            "level": 1,
+            "text": "Pilih benda yang menjadi patokan."
+          },
+          {
+            "level": 2,
+            "text": "Bayangkan susunannya dari arah yang disebutkan."
+          },
+          {
+            "level": 3,
+            "text": "Ikuti arah atau urutan satu langkah demi satu langkah."
+          }
+        ],
+        "explanation": "Kedua langkah bergerak maju.",
+        "visual": null,
+        "curriculum_category": "wajib",
+        "mode": "practice",
+        "optional": false,
+        "sourceId": "AP-G2-C10-P06",
+        "hint3Reveal": "uncertain"
+      },
+      {
+        "id": "AP-G2-C10-P07",
+        "grade": 2,
+        "competency_id": "G2-C10",
+        "difficulty": 2,
+        "question": "Bola ada di dalam tas, tas ada di dalam lemari. Apakah bola juga ada di dalam lemari?",
+        "options": [
+          {
+            "option_id": "opt-1",
+            "value": "tidak",
+            "text": "tidak"
+          },
+          {
+            "option_id": "opt-2",
+            "value": "ya",
+            "text": "ya"
+          }
+        ],
+        "accepted_answers": [
+          "ya"
+        ],
+        "hints": [
+          {
+            "level": 1,
+            "text": "Pilih benda yang menjadi patokan."
+          },
+          {
+            "level": 2,
+            "text": "Bayangkan susunannya dari arah yang disebutkan."
+          },
+          {
+            "level": 3,
+            "text": "Ikuti arah atau urutan satu langkah demi satu langkah."
+          }
+        ],
+        "explanation": "Bola berada di dalam tas yang disimpan di lemari.",
+        "visual": null,
+        "curriculum_category": "wajib",
+        "mode": "practice",
+        "optional": false,
+        "sourceId": "AP-G2-C10-P07",
+        "hint3Reveal": "uncertain"
+      },
+      {
+        "id": "AP-G2-C10-P08",
+        "grade": 2,
+        "competency_id": "G2-C10",
+        "difficulty": 3,
+        "question": "Dari bawah ke atas: balok A, balok B, balok C. Balok mana tepat di atas A?",
+        "options": [
+          {
+            "option_id": "opt-1",
+            "value": "balok B",
+            "text": "balok B"
+          },
+          {
+            "option_id": "opt-2",
+            "value": "balok C",
+            "text": "balok C"
+          },
+          {
+            "option_id": "opt-3",
+            "value": "balok A",
+            "text": "balok A"
+          }
+        ],
+        "accepted_answers": [
+          "balok B"
+        ],
+        "hints": [
+          {
+            "level": 1,
+            "text": "Pilih benda yang menjadi patokan."
+          },
+          {
+            "level": 2,
+            "text": "Bayangkan susunannya dari arah yang disebutkan."
+          },
+          {
+            "level": 3,
+            "text": "Ikuti arah atau urutan satu langkah demi satu langkah."
+          }
+        ],
+        "explanation": "Balok B berada satu tingkat di atas A.",
+        "visual": null,
+        "curriculum_category": "wajib",
+        "mode": "practice",
+        "optional": false,
+        "sourceId": "AP-G2-C10-P08",
+        "hint3Reveal": "uncertain"
+      },
+      {
+        "id": "AP-G5-C13-P01",
+        "grade": 5,
+        "competency_id": "G5-C13",
+        "difficulty": 1,
+        "question": "Berapa jumlah sisi datar pada kubus?",
+        "options": [
+          {
+            "option_id": "opt-1",
+            "value": 8,
+            "text": "8"
+          },
+          {
+            "option_id": "opt-2",
+            "value": 4,
+            "text": "4"
+          },
+          {
+            "option_id": "opt-3",
+            "value": 6,
+            "text": "6"
+          },
+          {
+            "option_id": "opt-4",
+            "value": 12,
+            "text": "12"
+          }
+        ],
+        "accepted_answers": [
+          6
+        ],
+        "hints": [
+          {
+            "level": 1,
+            "text": "Gambarkan bentuk atau petak di kertas."
+          },
+          {
+            "level": 2,
+            "text": "Hitung ciri yang diminta atau pisahkan gerakan horizontal dan vertikal."
+          },
+          {
+            "level": 3,
+            "text": "Periksa hasil satu per satu."
+          }
+        ],
+        "explanation": "Kubus memiliki enam sisi persegi.",
+        "visual": null,
+        "curriculum_category": "wajib",
+        "mode": "practice",
+        "optional": false,
+        "sourceId": "AP-G5-C13-P01",
+        "hint3Reveal": "uncertain"
+      },
+      {
+        "id": "AP-G5-C13-P02",
+        "grade": 5,
+        "competency_id": "G5-C13",
+        "difficulty": 1,
+        "question": "Berapa jumlah rusuk balok?",
+        "options": [
+          {
+            "option_id": "opt-1",
+            "value": 12,
+            "text": "12"
+          },
+          {
+            "option_id": "opt-2",
+            "value": 8,
+            "text": "8"
+          },
+          {
+            "option_id": "opt-3",
+            "value": 10,
+            "text": "10"
+          },
+          {
+            "option_id": "opt-4",
+            "value": 6,
+            "text": "6"
+          }
+        ],
+        "accepted_answers": [
+          12
+        ],
+        "hints": [
+          {
+            "level": 1,
+            "text": "Gambarkan bentuk atau petak di kertas."
+          },
+          {
+            "level": 2,
+            "text": "Hitung ciri yang diminta atau pisahkan gerakan horizontal dan vertikal."
+          },
+          {
+            "level": 3,
+            "text": "Periksa hasil satu per satu."
+          }
+        ],
+        "explanation": "Balok memiliki 4 rusuk atas, 4 bawah, dan 4 tegak.",
+        "visual": null,
+        "curriculum_category": "wajib",
+        "mode": "practice",
+        "optional": false,
+        "sourceId": "AP-G5-C13-P02",
+        "hint3Reveal": "uncertain"
+      },
+      {
+        "id": "AP-G5-C13-P03",
+        "grade": 5,
+        "competency_id": "G5-C13",
+        "difficulty": 2,
+        "question": "Apa perbedaan utama kubus dan balok pada panjang rusuk?",
+        "options": [
+          {
+            "option_id": "opt-1",
+            "value": "semua balok pasti memiliki rusuk sama panjang",
+            "text": "semua balok pasti memiliki rusuk sama panjang"
+          },
+          {
+            "option_id": "opt-2",
+            "value": "semua rusuk kubus sama panjang",
+            "text": "semua rusuk kubus sama panjang"
+          },
+          {
+            "option_id": "opt-3",
+            "value": "kubus tidak punya rusuk",
+            "text": "kubus tidak punya rusuk"
+          }
+        ],
+        "accepted_answers": [
+          "semua rusuk kubus sama panjang"
+        ],
+        "hints": [
+          {
+            "level": 1,
+            "text": "Gambarkan bentuk atau petak di kertas."
+          },
+          {
+            "level": 2,
+            "text": "Hitung ciri yang diminta atau pisahkan gerakan horizontal dan vertikal."
+          },
+          {
+            "level": 3,
+            "text": "Periksa hasil satu per satu."
+          }
+        ],
+        "explanation": "Kubus memiliki 12 rusuk sama panjang; balok tidak harus demikian.",
+        "visual": null,
+        "curriculum_category": "wajib",
+        "mode": "practice",
+        "optional": false,
+        "sourceId": "AP-G5-C13-P03",
+        "hint3Reveal": "uncertain"
+      },
+      {
+        "id": "AP-G5-C13-P04",
+        "grade": 5,
+        "competency_id": "G5-C13",
+        "difficulty": 2,
+        "question": "Sebuah kotak berbentuk balok. Berapa titik sudutnya?",
+        "options": [
+          {
+            "option_id": "opt-1",
+            "value": 8,
+            "text": "8"
+          },
+          {
+            "option_id": "opt-2",
+            "value": 6,
+            "text": "6"
+          },
+          {
+            "option_id": "opt-3",
+            "value": 12,
+            "text": "12"
+          },
+          {
+            "option_id": "opt-4",
+            "value": 4,
+            "text": "4"
+          }
+        ],
+        "accepted_answers": [
+          8
+        ],
+        "hints": [
+          {
+            "level": 1,
+            "text": "Gambarkan bentuk atau petak di kertas."
+          },
+          {
+            "level": 2,
+            "text": "Hitung ciri yang diminta atau pisahkan gerakan horizontal dan vertikal."
+          },
+          {
+            "level": 3,
+            "text": "Periksa hasil satu per satu."
+          }
+        ],
+        "explanation": "Balok memiliki empat titik sudut di atas dan empat di bawah.",
+        "visual": null,
+        "curriculum_category": "wajib",
+        "mode": "practice",
+        "optional": false,
+        "sourceId": "AP-G5-C13-P04",
+        "hint3Reveal": "uncertain"
+      },
+      {
+        "id": "AP-G5-C13-P05",
+        "grade": 5,
+        "competency_id": "G5-C13",
+        "difficulty": 3,
+        "question": "Sebuah kubus memiliki rusuk 4 cm. Berapa total panjang seluruh rusuknya dalam cm?",
+        "options": [
+          {
+            "option_id": "opt-1",
+            "value": 24,
+            "text": "24"
+          },
+          {
+            "option_id": "opt-2",
+            "value": 48,
+            "text": "48"
+          },
+          {
+            "option_id": "opt-3",
+            "value": 64,
+            "text": "64"
+          },
+          {
+            "option_id": "opt-4",
+            "value": 16,
+            "text": "16"
+          }
+        ],
+        "accepted_answers": [
+          48
+        ],
+        "hints": [
+          {
+            "level": 1,
+            "text": "Gambarkan bentuk atau petak di kertas."
+          },
+          {
+            "level": 2,
+            "text": "Hitung ciri yang diminta atau pisahkan gerakan horizontal dan vertikal."
+          },
+          {
+            "level": 3,
+            "text": "Periksa hasil satu per satu."
+          }
+        ],
+        "explanation": "Kubus memiliki 12 rusuk, sehingga 12 × 4 = 48 cm.",
+        "visual": null,
+        "curriculum_category": "wajib",
+        "mode": "practice",
+        "optional": false,
+        "sourceId": "AP-G5-C13-P05",
+        "hint3Reveal": "uncertain"
+      },
+      {
+        "id": "AP-G5-C13-P06",
+        "grade": 5,
+        "competency_id": "G5-C13",
+        "difficulty": 2,
+        "question": "Pada petak, kolom A–H dari kiri ke kanan dan baris 1–8 dari atas ke bawah. Dari C3 bergerak dua petak ke kanan lalu satu ke bawah. Di mana posisi akhir?",
+        "options": [
+          {
+            "option_id": "opt-1",
+            "value": "E2",
+            "text": "E2"
+          },
+          {
+            "option_id": "opt-2",
+            "value": "E4",
+            "text": "E4"
+          },
+          {
+            "option_id": "opt-3",
+            "value": "D4",
+            "text": "D4"
+          },
+          {
+            "option_id": "opt-4",
+            "value": "C4",
+            "text": "C4"
+          }
+        ],
+        "accepted_answers": [
+          "E4"
+        ],
+        "hints": [
+          {
+            "level": 1,
+            "text": "Gambarkan bentuk atau petak di kertas."
+          },
+          {
+            "level": 2,
+            "text": "Hitung ciri yang diminta atau pisahkan gerakan horizontal dan vertikal."
+          },
+          {
+            "level": 3,
+            "text": "Periksa hasil satu per satu."
+          }
+        ],
+        "explanation": "C3 ke E3, lalu ke E4.",
+        "visual": null,
+        "curriculum_category": "wajib",
+        "mode": "practice",
+        "optional": false,
+        "sourceId": "AP-G5-C13-P06",
+        "hint3Reveal": "uncertain"
+      },
+      {
+        "id": "AP-G5-C13-P07",
+        "grade": 5,
+        "competency_id": "G5-C13",
+        "difficulty": 3,
+        "question": "Kolom A–H dari kiri ke kanan, baris 1–8 dari atas ke bawah. Dari F5 bergerak dua petak ke kiri dan tiga petak ke atas. Posisi akhir?",
+        "options": [
+          {
+            "option_id": "opt-1",
+            "value": "E2",
+            "text": "E2"
+          },
+          {
+            "option_id": "opt-2",
+            "value": "D8",
+            "text": "D8"
+          },
+          {
+            "option_id": "opt-3",
+            "value": "D2",
+            "text": "D2"
+          },
+          {
+            "option_id": "opt-4",
+            "value": "H2",
+            "text": "H2"
+          }
+        ],
+        "accepted_answers": [
+          "D2"
+        ],
+        "hints": [
+          {
+            "level": 1,
+            "text": "Gambarkan bentuk atau petak di kertas."
+          },
+          {
+            "level": 2,
+            "text": "Hitung ciri yang diminta atau pisahkan gerakan horizontal dan vertikal."
+          },
+          {
+            "level": 3,
+            "text": "Periksa hasil satu per satu."
+          }
+        ],
+        "explanation": "F5 ke D5, lalu ke D2.",
+        "visual": null,
+        "curriculum_category": "wajib",
+        "mode": "practice",
+        "optional": false,
+        "sourceId": "AP-G5-C13-P07",
+        "hint3Reveal": "uncertain"
+      },
+      {
+        "id": "AP-G5-C01-P01",
+        "grade": 5,
+        "competency_id": "G5-C01",
+        "difficulty": 1,
+        "question": "Bilangan 900.000 + 8.000 + 60 + 3 ditulis bagaimana?",
+        "options": [
+          {
+            "option_id": "opt-1",
+            "value": 908063,
+            "text": "908063"
+          },
+          {
+            "option_id": "opt-2",
+            "value": 980063,
+            "text": "980063"
+          },
+          {
+            "option_id": "opt-3",
+            "value": 900863,
+            "text": "900863"
+          },
+          {
+            "option_id": "opt-4",
+            "value": 908603,
+            "text": "908603"
+          }
+        ],
+        "accepted_answers": [
+          908063
+        ],
+        "hints": [
+          {
+            "level": 1,
+            "text": "Susun nilai tempat."
+          },
+          {
+            "level": 2,
+            "text": "Bandingkan dari angka paling kiri."
+          },
+          {
+            "level": 3,
+            "text": "Periksa nol sebagai penanda tempat."
+          }
+        ],
+        "explanation": "Jumlahkan nilai tempat menjadi 908.063.",
+        "visual": null,
+        "curriculum_category": "wajib",
+        "mode": "practice",
+        "optional": false,
+        "sourceId": "AP-G5-C01-P01",
+        "hint3Reveal": "uncertain"
+      },
+      {
+        "id": "AP-G5-C01-P02",
+        "grade": 5,
+        "competency_id": "G5-C01",
+        "difficulty": 2,
+        "question": "Mana bilangan yang lebih besar?",
+        "options": [
+          {
+            "option_id": "opt-1",
+            "value": 600950,
+            "text": "600950"
+          },
+          {
+            "option_id": "opt-2",
+            "value": 605090,
+            "text": "605090"
+          },
+          {
+            "option_id": "opt-3",
+            "value": 590605,
+            "text": "590605"
+          },
+          {
+            "option_id": "opt-4",
+            "value": 605009,
+            "text": "605009"
+          }
+        ],
+        "accepted_answers": [
+          605090
+        ],
+        "hints": [
+          {
+            "level": 1,
+            "text": "Susun nilai tempat."
+          },
+          {
+            "level": 2,
+            "text": "Bandingkan dari angka paling kiri."
+          },
+          {
+            "level": 3,
+            "text": "Periksa nol sebagai penanda tempat."
+          }
+        ],
+        "explanation": "605.090 lebih besar daripada tiga pilihan lain.",
+        "visual": null,
+        "curriculum_category": "wajib",
+        "mode": "practice",
+        "optional": false,
+        "sourceId": "AP-G5-C01-P02",
+        "hint3Reveal": "uncertain"
+      },
+      {
+        "id": "AP-G5-C01-P03",
+        "grade": 5,
+        "competency_id": "G5-C01",
+        "difficulty": 3,
+        "question": "Urutan dari kecil ke besar yang benar untuk 450.900, 450.090, 405.900 adalah?",
+        "options": [
+          {
+            "option_id": "opt-1",
+            "value": "450.090; 405.900; 450.900",
+            "text": "450.090; 405.900; 450.900"
+          },
+          {
+            "option_id": "opt-2",
+            "value": "450.900; 450.090; 405.900",
+            "text": "450.900; 450.090; 405.900"
+          },
+          {
+            "option_id": "opt-3",
+            "value": "405.900; 450.090; 450.900",
+            "text": "405.900; 450.090; 450.900"
+          }
+        ],
+        "accepted_answers": [
+          "405.900; 450.090; 450.900"
+        ],
+        "hints": [
+          {
+            "level": 1,
+            "text": "Susun nilai tempat."
+          },
+          {
+            "level": 2,
+            "text": "Bandingkan dari angka paling kiri."
+          },
+          {
+            "level": 3,
+            "text": "Periksa nol sebagai penanda tempat."
+          }
+        ],
+        "explanation": "Bandingkan nilai tempat dari kiri.",
+        "visual": null,
+        "curriculum_category": "wajib",
+        "mode": "practice",
+        "optional": false,
+        "sourceId": "AP-G5-C01-P03",
+        "hint3Reveal": "uncertain"
+      },
+      {
+        "id": "AP-G5-C04-P01",
+        "grade": 5,
+        "competency_id": "G5-C04",
+        "difficulty": 1,
+        "question": "Harga 2 buku masing-masing Rp8.000 dan 1 pensil Rp3.500. Berapa total harganya?",
+        "options": [
+          {
+            "option_id": "opt-1",
+            "value": 16000,
+            "text": "16000"
+          },
+          {
+            "option_id": "opt-2",
+            "value": 19500,
+            "text": "19500"
+          },
+          {
+            "option_id": "opt-3",
+            "value": 11500,
+            "text": "11500"
+          },
+          {
+            "option_id": "opt-4",
+            "value": 20000,
+            "text": "20000"
+          }
+        ],
+        "accepted_answers": [
+          19500
+        ],
+        "hints": [
+          {
+            "level": 1,
+            "text": "Tulis harga setiap barang."
+          },
+          {
+            "level": 2,
+            "text": "Hitung total atau harga satuan dulu."
+          },
+          {
+            "level": 3,
+            "text": "Periksa apakah yang ditanya total, sisa, atau selisih."
+          }
+        ],
+        "explanation": "2 × 8.000 + 3.500 = 19.500.",
+        "visual": null,
+        "curriculum_category": "wajib",
+        "mode": "practice",
+        "optional": false,
+        "sourceId": "AP-G5-C04-P01",
+        "hint3Reveal": "uncertain"
+      },
+      {
+        "id": "AP-G5-C04-P02",
+        "grade": 5,
+        "competency_id": "G5-C04",
+        "difficulty": 2,
+        "question": "Uang Sari Rp50.000. Ia membeli penggaris Rp12.500 dan buku Rp27.000. Berapa sisa uangnya?",
+        "options": [
+          {
+            "option_id": "opt-1",
+            "value": 11500,
+            "text": "11500"
+          },
+          {
+            "option_id": "opt-2",
+            "value": 39500,
+            "text": "39500"
+          },
+          {
+            "option_id": "opt-3",
+            "value": 10500,
+            "text": "10500"
+          },
+          {
+            "option_id": "opt-4",
+            "value": 23000,
+            "text": "23000"
+          }
+        ],
+        "accepted_answers": [
+          10500
+        ],
+        "hints": [
+          {
+            "level": 1,
+            "text": "Tulis harga setiap barang."
+          },
+          {
+            "level": 2,
+            "text": "Hitung total atau harga satuan dulu."
+          },
+          {
+            "level": 3,
+            "text": "Periksa apakah yang ditanya total, sisa, atau selisih."
+          }
+        ],
+        "explanation": "50.000 − (12.500 + 27.000) = 10.500.",
+        "visual": null,
+        "curriculum_category": "wajib",
+        "mode": "practice",
+        "optional": false,
+        "sourceId": "AP-G5-C04-P02",
+        "hint3Reveal": "uncertain"
+      },
+      {
+        "id": "AP-G5-C04-P03",
+        "grade": 5,
+        "competency_id": "G5-C04",
+        "difficulty": 3,
+        "question": "Toko A menjual 3 buku seharga Rp24.000. Toko B menjual 3 buku seharga Rp27.000. Berapa selisih harga satu buku?",
+        "options": [
+          {
+            "option_id": "opt-1",
+            "value": 8000,
+            "text": "8000"
+          },
+          {
+            "option_id": "opt-2",
+            "value": 9000,
+            "text": "9000"
+          },
+          {
+            "option_id": "opt-3",
+            "value": 3000,
+            "text": "3000"
+          },
+          {
+            "option_id": "opt-4",
+            "value": 1000,
+            "text": "1000"
+          }
+        ],
+        "accepted_answers": [
+          1000
+        ],
+        "hints": [
+          {
+            "level": 1,
+            "text": "Tulis harga setiap barang."
+          },
+          {
+            "level": 2,
+            "text": "Hitung total atau harga satuan dulu."
+          },
+          {
+            "level": 3,
+            "text": "Periksa apakah yang ditanya total, sisa, atau selisih."
+          }
+        ],
+        "explanation": "24.000 ÷ 3 = 8.000; 27.000 ÷ 3 = 9.000; selisih 1.000.",
+        "visual": null,
+        "curriculum_category": "wajib",
+        "mode": "practice",
+        "optional": false,
+        "sourceId": "AP-G5-C04-P03",
+        "hint3Reveal": "uncertain"
+      },
+      {
+        "id": "AP-G5-C09-P01",
+        "grade": 5,
+        "competency_id": "G5-C09",
+        "difficulty": 2,
+        "question": "N + 275 = 600. Berapa N?",
+        "options": [
+          {
+            "option_id": "opt-1",
+            "value": 375,
+            "text": "375"
+          },
+          {
+            "option_id": "opt-2",
+            "value": 275,
+            "text": "275"
+          },
+          {
+            "option_id": "opt-3",
+            "value": 875,
+            "text": "875"
+          },
+          {
+            "option_id": "opt-4",
+            "value": 325,
+            "text": "325"
+          }
+        ],
+        "accepted_answers": [
+          325
+        ],
+        "hints": [
+          {
+            "level": 1,
+            "text": "Cari perubahan antarsuku atau operasi pada N."
+          },
+          {
+            "level": 2,
+            "text": "Gunakan operasi kebalikan untuk persamaan."
+          },
+          {
+            "level": 3,
+            "text": "Coba masukkan hasil ke pola atau persamaan."
+          }
+        ],
+        "explanation": "600 − 275 = 325.",
+        "visual": null,
+        "curriculum_category": "wajib",
+        "mode": "practice",
+        "optional": false,
+        "sourceId": "AP-G5-C09-P01",
+        "hint3Reveal": "uncertain"
+      },
+      {
+        "id": "AP-G5-C09-P02",
+        "grade": 5,
+        "competency_id": "G5-C09",
+        "difficulty": 1,
+        "question": "Pola 18, 25, 32, 39, … . Berapa suku berikutnya?",
+        "options": [
+          {
+            "option_id": "opt-1",
+            "value": 50,
+            "text": "50"
+          },
+          {
+            "option_id": "opt-2",
+            "value": 47,
+            "text": "47"
+          },
+          {
+            "option_id": "opt-3",
+            "value": 46,
+            "text": "46"
+          },
+          {
+            "option_id": "opt-4",
+            "value": 45,
+            "text": "45"
+          }
+        ],
+        "accepted_answers": [
+          46
+        ],
+        "hints": [
+          {
+            "level": 1,
+            "text": "Cari perubahan antarsuku atau operasi pada N."
+          },
+          {
+            "level": 2,
+            "text": "Gunakan operasi kebalikan untuk persamaan."
+          },
+          {
+            "level": 3,
+            "text": "Coba masukkan hasil ke pola atau persamaan."
+          }
+        ],
+        "explanation": "Setiap suku bertambah 7.",
+        "visual": null,
+        "curriculum_category": "wajib",
+        "mode": "practice",
+        "optional": false,
+        "sourceId": "AP-G5-C09-P02",
+        "hint3Reveal": "uncertain"
+      },
+      {
+        "id": "AP-G5-C09-P03",
+        "grade": 5,
+        "competency_id": "G5-C09",
+        "difficulty": 2,
+        "question": "Pola 160, 80, 40, 20, … . Berapa suku berikutnya?",
+        "options": [
+          {
+            "option_id": "opt-1",
+            "value": 5,
+            "text": "5"
+          },
+          {
+            "option_id": "opt-2",
+            "value": 30,
+            "text": "30"
+          },
+          {
+            "option_id": "opt-3",
+            "value": 10,
+            "text": "10"
+          },
+          {
+            "option_id": "opt-4",
+            "value": 15,
+            "text": "15"
+          }
+        ],
+        "accepted_answers": [
+          10
+        ],
+        "hints": [
+          {
+            "level": 1,
+            "text": "Cari perubahan antarsuku atau operasi pada N."
+          },
+          {
+            "level": 2,
+            "text": "Gunakan operasi kebalikan untuk persamaan."
+          },
+          {
+            "level": 3,
+            "text": "Coba masukkan hasil ke pola atau persamaan."
+          }
+        ],
+        "explanation": "Setiap suku dibagi 2.",
+        "visual": null,
+        "curriculum_category": "wajib",
+        "mode": "practice",
+        "optional": false,
+        "sourceId": "AP-G5-C09-P03",
+        "hint3Reveal": "uncertain"
+      },
+      {
+        "id": "AP-G5-C10-P01",
+        "grade": 5,
+        "competency_id": "G5-C10",
+        "difficulty": 2,
+        "question": "Segitiga memiliki sisi 7 cm, 9 cm, dan 10 cm. Berapa kelilingnya dalam cm?",
+        "options": [
+          {
+            "option_id": "opt-1",
+            "value": 16,
+            "text": "16"
+          },
+          {
+            "option_id": "opt-2",
+            "value": 19,
+            "text": "19"
+          },
+          {
+            "option_id": "opt-3",
+            "value": 63,
+            "text": "63"
+          },
+          {
+            "option_id": "opt-4",
+            "value": 26,
+            "text": "26"
+          }
+        ],
+        "accepted_answers": [
+          26
+        ],
+        "hints": [
+          {
+            "level": 1,
+            "text": "Keliling mengukur batas luar."
+          },
+          {
+            "level": 2,
+            "text": "Jumlahkan panjang semua sisi atau gunakan hubungan sisi."
+          },
+          {
+            "level": 3,
+            "text": "Periksa satuan panjang, bukan satuan luas."
+          }
+        ],
+        "explanation": "7 + 9 + 10 = 26 cm.",
+        "visual": null,
+        "curriculum_category": "wajib",
+        "mode": "practice",
+        "optional": false,
+        "sourceId": "AP-G5-C10-P01",
+        "hint3Reveal": "uncertain"
+      },
+      {
+        "id": "AP-G5-C10-P02",
+        "grade": 5,
+        "competency_id": "G5-C10",
+        "difficulty": 3,
+        "question": "Keliling persegi panjang 34 cm dan panjang 10 cm. Berapa lebarnya dalam cm?",
+        "options": [
+          {
+            "option_id": "opt-1",
+            "value": 24,
+            "text": "24"
+          },
+          {
+            "option_id": "opt-2",
+            "value": 14,
+            "text": "14"
+          },
+          {
+            "option_id": "opt-3",
+            "value": 7,
+            "text": "7"
+          },
+          {
+            "option_id": "opt-4",
+            "value": 17,
+            "text": "17"
+          }
+        ],
+        "accepted_answers": [
+          7
+        ],
+        "hints": [
+          {
+            "level": 1,
+            "text": "Keliling mengukur batas luar."
+          },
+          {
+            "level": 2,
+            "text": "Jumlahkan panjang semua sisi atau gunakan hubungan sisi."
+          },
+          {
+            "level": 3,
+            "text": "Periksa satuan panjang, bukan satuan luas."
+          }
+        ],
+        "explanation": "Setengah keliling 17, dikurangi panjang 10, hasil 7.",
+        "visual": null,
+        "curriculum_category": "wajib",
+        "mode": "practice",
+        "optional": false,
+        "sourceId": "AP-G5-C10-P02",
+        "hint3Reveal": "uncertain"
+      },
+      {
+        "id": "AP-G5-C10-P03",
+        "grade": 5,
+        "competency_id": "G5-C10",
+        "difficulty": 2,
+        "question": "Taman persegi bersisi 12 m akan dipagari seluruh tepinya. Berapa meter pagar diperlukan?",
+        "options": [
+          {
+            "option_id": "opt-1",
+            "value": 36,
+            "text": "36"
+          },
+          {
+            "option_id": "opt-2",
+            "value": 24,
+            "text": "24"
+          },
+          {
+            "option_id": "opt-3",
+            "value": 48,
+            "text": "48"
+          },
+          {
+            "option_id": "opt-4",
+            "value": 144,
+            "text": "144"
+          }
+        ],
+        "accepted_answers": [
+          48
+        ],
+        "hints": [
+          {
+            "level": 1,
+            "text": "Keliling mengukur batas luar."
+          },
+          {
+            "level": 2,
+            "text": "Jumlahkan panjang semua sisi atau gunakan hubungan sisi."
+          },
+          {
+            "level": 3,
+            "text": "Periksa satuan panjang, bukan satuan luas."
+          }
+        ],
+        "explanation": "4 × 12 = 48 m.",
+        "visual": null,
+        "curriculum_category": "wajib",
+        "mode": "practice",
+        "optional": false,
+        "sourceId": "AP-G5-C10-P03",
+        "hint3Reveal": "uncertain"
+      },
+      {
+        "id": "AP-G5-C12-P01",
+        "grade": 5,
+        "competency_id": "G5-C12",
+        "difficulty": 1,
+        "question": "Sudut yang besarnya tepat 90° disebut apa?",
+        "options": [
+          {
+            "option_id": "opt-1",
+            "value": "siku-siku",
+            "text": "siku-siku"
+          },
+          {
+            "option_id": "opt-2",
+            "value": "lancip",
+            "text": "lancip"
+          },
+          {
+            "option_id": "opt-3",
+            "value": "tumpul",
+            "text": "tumpul"
+          }
+        ],
+        "accepted_answers": [
+          "siku-siku"
+        ],
+        "hints": [
+          {
+            "level": 1,
+            "text": "Tentukan apakah soal tentang waktu atau sudut."
+          },
+          {
+            "level": 2,
+            "text": "Untuk waktu, gunakan 60 menit per jam; untuk sudut, bandingkan dengan 90°."
+          },
+          {
+            "level": 3,
+            "text": "Periksa hasil sesuai konteks."
+          }
+        ],
+        "explanation": "Sudut 90° adalah siku-siku.",
+        "visual": null,
+        "curriculum_category": "wajib",
+        "mode": "practice",
+        "optional": false,
+        "sourceId": "AP-G5-C12-P01",
+        "hint3Reveal": "uncertain"
+      },
+      {
+        "id": "AP-G5-C12-P02",
+        "grade": 5,
+        "competency_id": "G5-C12",
+        "difficulty": 2,
+        "question": "Latihan mulai pukul 09.35 dan berlangsung 50 menit. Pukul berapa latihan selesai?",
+        "options": [
+          {
+            "option_id": "opt-1",
+            "value": "10.15",
+            "text": "10.15"
+          },
+          {
+            "option_id": "opt-2",
+            "value": "10.35",
+            "text": "10.35"
+          },
+          {
+            "option_id": "opt-3",
+            "value": "10.25",
+            "text": "10.25"
+          },
+          {
+            "option_id": "opt-4",
+            "value": "10.05",
+            "text": "10.05"
+          }
+        ],
+        "accepted_answers": [
+          "10.25"
+        ],
+        "hints": [
+          {
+            "level": 1,
+            "text": "Tentukan apakah soal tentang waktu atau sudut."
+          },
+          {
+            "level": 2,
+            "text": "Untuk waktu, gunakan 60 menit per jam; untuk sudut, bandingkan dengan 90°."
+          },
+          {
+            "level": 3,
+            "text": "Periksa hasil sesuai konteks."
+          }
+        ],
+        "explanation": "25 menit menuju 10.00, ditambah 25 menit menjadi 10.25.",
+        "visual": null,
+        "curriculum_category": "wajib",
+        "mode": "practice",
+        "optional": false,
+        "sourceId": "AP-G5-C12-P02",
+        "hint3Reveal": "uncertain"
+      },
+      {
+        "id": "AP-G5-C08-P01",
+        "grade": 5,
+        "competency_id": "G5-C08",
+        "difficulty": 1,
+        "question": "Ubah 7/100 menjadi desimal.",
+        "options": [
+          {
+            "option_id": "opt-1",
+            "value": "0,007",
+            "text": "0,007"
+          },
+          {
+            "option_id": "opt-2",
+            "value": "0,07",
+            "text": "0,07"
+          },
+          {
+            "option_id": "opt-3",
+            "value": "7,0",
+            "text": "7,0"
+          },
+          {
+            "option_id": "opt-4",
+            "value": "0,7",
+            "text": "0,7"
+          }
+        ],
+        "accepted_answers": [
+          "0,07"
+        ],
+        "hints": [
+          {
+            "level": 1,
+            "text": "Gunakan perseratus untuk persen."
+          },
+          {
+            "level": 2,
+            "text": "Ubah ke bentuk yang sama."
+          },
+          {
+            "level": 3,
+            "text": "Bandingkan nilai tempat atau sederhanakan pecahan."
+          }
+        ],
+        "explanation": "Tujuh perseratus ditulis 0,07.",
+        "visual": null,
+        "curriculum_category": "wajib",
+        "mode": "practice",
+        "optional": false,
+        "sourceId": "AP-G5-C08-P01",
+        "hint3Reveal": "uncertain"
+      },
+      {
+        "id": "AP-G5-C08-P02",
+        "grade": 5,
+        "competency_id": "G5-C08",
+        "difficulty": 2,
+        "question": "25% sama dengan pecahan paling sederhana apa?",
+        "options": [
+          {
+            "option_id": "opt-1",
+            "value": "1/5",
+            "text": "1/5"
+          },
+          {
+            "option_id": "opt-2",
+            "value": "1/2",
+            "text": "1/2"
+          },
+          {
+            "option_id": "opt-3",
+            "value": "1/4",
+            "text": "1/4"
+          },
+          {
+            "option_id": "opt-4",
+            "value": "3/4",
+            "text": "3/4"
+          }
+        ],
+        "accepted_answers": [
+          "1/4"
+        ],
+        "hints": [
+          {
+            "level": 1,
+            "text": "Gunakan perseratus untuk persen."
+          },
+          {
+            "level": 2,
+            "text": "Ubah ke bentuk yang sama."
+          },
+          {
+            "level": 3,
+            "text": "Bandingkan nilai tempat atau sederhanakan pecahan."
+          }
+        ],
+        "explanation": "25/100 disederhanakan menjadi 1/4.",
+        "visual": null,
+        "curriculum_category": "wajib",
+        "mode": "practice",
+        "optional": false,
+        "sourceId": "AP-G5-C08-P02",
+        "hint3Reveal": "uncertain"
+      },
+      {
+        "id": "AP-G5-C08-P03",
+        "grade": 5,
+        "competency_id": "G5-C08",
+        "difficulty": 3,
+        "question": "Mana yang lebih besar: 0,45 atau 40%?",
+        "options": [
+          {
+            "option_id": "opt-1",
+            "value": "40%",
+            "text": "40%"
+          },
+          {
+            "option_id": "opt-2",
+            "value": "sama besar",
+            "text": "sama besar"
+          },
+          {
+            "option_id": "opt-3",
+            "value": "0,45",
+            "text": "0,45"
+          }
+        ],
+        "accepted_answers": [
+          "0,45"
+        ],
+        "hints": [
+          {
+            "level": 1,
+            "text": "Gunakan perseratus untuk persen."
+          },
+          {
+            "level": 2,
+            "text": "Ubah ke bentuk yang sama."
+          },
+          {
+            "level": 3,
+            "text": "Bandingkan nilai tempat atau sederhanakan pecahan."
+          }
+        ],
+        "explanation": "40% = 0,40, sehingga 0,45 lebih besar.",
+        "visual": null,
+        "curriculum_category": "wajib",
+        "mode": "practice",
+        "optional": false,
+        "sourceId": "AP-G5-C08-P03",
+        "hint3Reveal": "uncertain"
+      },
+      {
+        "id": "AP-G2-C02-P01",
+        "grade": 2,
+        "competency_id": "G2-C02",
+        "difficulty": 2,
+        "question": "Urutkan 42, 24, 40 dari terbesar ke terkecil.",
+        "options": [
+          {
+            "option_id": "opt-1",
+            "value": "40, 42, 24",
+            "text": "40, 42, 24"
+          },
+          {
+            "option_id": "opt-2",
+            "value": "24, 40, 42",
+            "text": "24, 40, 42"
+          },
+          {
+            "option_id": "opt-3",
+            "value": "42, 40, 24",
+            "text": "42, 40, 24"
+          }
+        ],
+        "accepted_answers": [
+          "42, 40, 24"
+        ],
+        "hints": [
+          {
+            "level": 1,
+            "text": "Bandingkan puluhan dahulu."
+          },
+          {
+            "level": 2,
+            "text": "Jika puluhan sama, bandingkan satuan."
+          },
+          {
+            "level": 3,
+            "text": "Baca urutan sesuai arah yang diminta."
+          }
+        ],
+        "explanation": "42 paling besar, lalu 40, lalu 24.",
+        "visual": null,
+        "curriculum_category": "wajib",
+        "mode": "practice",
+        "optional": false,
+        "sourceId": "AP-G2-C02-P01",
+        "hint3Reveal": "uncertain"
+      },
+      {
+        "id": "AP-G2-C02-P02",
+        "grade": 2,
+        "competency_id": "G2-C02",
+        "difficulty": 3,
+        "question": "Urutkan 79, 97, 77 dari terbesar ke terkecil.",
+        "options": [
+          {
+            "option_id": "opt-1",
+            "value": "79, 97, 77",
+            "text": "79, 97, 77"
+          },
+          {
+            "option_id": "opt-2",
+            "value": "77, 79, 97",
+            "text": "77, 79, 97"
+          },
+          {
+            "option_id": "opt-3",
+            "value": "97, 79, 77",
+            "text": "97, 79, 77"
+          }
+        ],
+        "accepted_answers": [
+          "97, 79, 77"
+        ],
+        "hints": [
+          {
+            "level": 1,
+            "text": "Bandingkan puluhan dahulu."
+          },
+          {
+            "level": 2,
+            "text": "Jika puluhan sama, bandingkan satuan."
+          },
+          {
+            "level": 3,
+            "text": "Baca urutan sesuai arah yang diminta."
+          }
+        ],
+        "explanation": "97 lebih besar; 79 lebih besar dari 77.",
+        "visual": null,
+        "curriculum_category": "wajib",
+        "mode": "practice",
+        "optional": false,
+        "sourceId": "AP-G2-C02-P02",
+        "hint3Reveal": "uncertain"
+      },
+      {
+        "id": "AP-G2-C05-P01",
+        "grade": 2,
+        "competency_id": "G2-C05",
+        "difficulty": 1,
+        "question": "Apakah 8 + 2 sama nilainya dengan 6 + 4?",
+        "options": [
+          {
+            "option_id": "opt-1",
+            "value": "ya",
+            "text": "ya"
+          },
+          {
+            "option_id": "opt-2",
+            "value": "tidak",
+            "text": "tidak"
+          }
+        ],
+        "accepted_answers": [
+          "ya"
+        ],
+        "hints": [
+          {
+            "level": 1,
+            "text": "Hitung nilai sisi kiri."
+          },
+          {
+            "level": 2,
+            "text": "Hitung nilai sisi kanan."
+          },
+          {
+            "level": 3,
+            "text": "Tanda sama dengan hanya cocok bila nilainya sama."
+          }
+        ],
+        "explanation": "Keduanya bernilai 10.",
+        "visual": null,
+        "curriculum_category": "wajib",
+        "mode": "practice",
+        "optional": false,
+        "sourceId": "AP-G2-C05-P01",
+        "hint3Reveal": "uncertain"
+      },
+      {
+        "id": "AP-G2-C05-P02",
+        "grade": 2,
+        "competency_id": "G2-C05",
+        "difficulty": 2,
+        "question": "Kalimat mana yang benar?",
+        "options": [
+          {
+            "option_id": "opt-1",
+            "value": "9 = 4 + 4",
+            "text": "9 = 4 + 4"
+          },
+          {
+            "option_id": "opt-2",
+            "value": "9 = 5 + 4",
+            "text": "9 = 5 + 4"
+          },
+          {
+            "option_id": "opt-3",
+            "value": "9 = 5 + 3",
+            "text": "9 = 5 + 3"
+          }
+        ],
+        "accepted_answers": [
+          "9 = 5 + 4"
+        ],
+        "hints": [
+          {
+            "level": 1,
+            "text": "Hitung nilai sisi kiri."
+          },
+          {
+            "level": 2,
+            "text": "Hitung nilai sisi kanan."
+          },
+          {
+            "level": 3,
+            "text": "Tanda sama dengan hanya cocok bila nilainya sama."
+          }
+        ],
+        "explanation": "5 + 4 = 9.",
+        "visual": null,
+        "curriculum_category": "wajib",
+        "mode": "practice",
+        "optional": false,
+        "sourceId": "AP-G2-C05-P02",
+        "hint3Reveal": "uncertain"
+      },
+      {
+        "id": "AP-G2-C05-P03",
+        "grade": 2,
+        "competency_id": "G2-C05",
+        "difficulty": 3,
+        "question": "Sisi kiri 7 + 2 dan sisi kanan 6 + 4. Apakah tanda sama dengan cocok?",
+        "options": [
+          {
+            "option_id": "opt-1",
+            "value": "ya",
+            "text": "ya"
+          },
+          {
+            "option_id": "opt-2",
+            "value": "tidak",
+            "text": "tidak"
+          }
+        ],
+        "accepted_answers": [
+          "tidak"
+        ],
+        "hints": [
+          {
+            "level": 1,
+            "text": "Hitung nilai sisi kiri."
+          },
+          {
+            "level": 2,
+            "text": "Hitung nilai sisi kanan."
+          },
+          {
+            "level": 3,
+            "text": "Tanda sama dengan hanya cocok bila nilainya sama."
+          }
+        ],
+        "explanation": "7 + 2 = 9, sedangkan 6 + 4 = 10.",
+        "visual": null,
+        "curriculum_category": "wajib",
+        "mode": "practice",
+        "optional": false,
+        "sourceId": "AP-G2-C05-P03",
+        "hint3Reveal": "uncertain"
+      },
+      {
+        "id": "AP-G2-C09-P01",
+        "grade": 2,
+        "competency_id": "G2-C09",
+        "difficulty": 1,
+        "question": "Gulungan kertas berbentuk silinder menyerupai bangun ruang apa?",
+        "options": [
+          {
+            "option_id": "opt-1",
+            "value": "balok",
+            "text": "balok"
+          },
+          {
+            "option_id": "opt-2",
+            "value": "kerucut",
+            "text": "kerucut"
+          },
+          {
+            "option_id": "opt-3",
+            "value": "bola",
+            "text": "bola"
+          },
+          {
+            "option_id": "opt-4",
+            "value": "tabung",
+            "text": "tabung"
+          }
+        ],
+        "accepted_answers": [
+          "tabung"
+        ],
+        "hints": [
+          {
+            "level": 1,
+            "text": "Bayangkan bentuk bendanya."
+          },
+          {
+            "level": 2,
+            "text": "Perhatikan sisi, sudut, atau permukaan bangun."
+          },
+          {
+            "level": 3,
+            "text": "Bandingkan ciri yang diminta dengan pilihan."
+          }
+        ],
+        "explanation": "Silinder disebut juga tabung.",
+        "visual": null,
+        "curriculum_category": "wajib",
+        "mode": "practice",
+        "optional": false,
+        "sourceId": "AP-G2-C09-P01",
+        "hint3Reveal": "uncertain"
+      },
+      {
+        "id": "AP-G2-C09-P02",
+        "grade": 2,
+        "competency_id": "G2-C09",
+        "difficulty": 2,
+        "question": "Manakah yang merupakan bangun ruang dan bukan bangun datar?",
+        "options": [
+          {
+            "option_id": "opt-1",
+            "value": "kubus",
+            "text": "kubus"
+          },
+          {
+            "option_id": "opt-2",
+            "value": "persegi",
+            "text": "persegi"
+          },
+          {
+            "option_id": "opt-3",
+            "value": "lingkaran",
+            "text": "lingkaran"
+          },
+          {
+            "option_id": "opt-4",
+            "value": "segitiga",
+            "text": "segitiga"
+          }
+        ],
+        "accepted_answers": [
+          "kubus"
+        ],
+        "hints": [
+          {
+            "level": 1,
+            "text": "Bayangkan bentuk bendanya."
+          },
+          {
+            "level": 2,
+            "text": "Perhatikan sisi, sudut, atau permukaan bangun."
+          },
+          {
+            "level": 3,
+            "text": "Bandingkan ciri yang diminta dengan pilihan."
+          }
+        ],
+        "explanation": "Kubus memiliki panjang, lebar, dan tinggi.",
+        "visual": null,
+        "curriculum_category": "wajib",
+        "mode": "practice",
+        "optional": false,
+        "sourceId": "AP-G2-C09-P02",
+        "hint3Reveal": "uncertain"
+      },
+      {
+        "id": "AP-G5-C05-P01",
+        "grade": 5,
+        "competency_id": "G5-C05",
+        "difficulty": 2,
+        "question": "Lampu A menyala setiap 6 detik, lampu B setiap 8 detik. Keduanya menyala sekarang. Berapa detik sampai menyala bersama lagi?",
+        "options": [
+          {
+            "option_id": "opt-1",
+            "value": 48,
+            "text": "48"
+          },
+          {
+            "option_id": "opt-2",
+            "value": 14,
+            "text": "14"
+          },
+          {
+            "option_id": "opt-3",
+            "value": 24,
+            "text": "24"
+          },
+          {
+            "option_id": "opt-4",
+            "value": 12,
+            "text": "12"
+          }
+        ],
+        "accepted_answers": [
+          24
+        ],
+        "hints": [
+          {
+            "level": 1,
+            "text": "Tentukan apakah mencari waktu bersama atau jumlah kelompok terbesar."
+          },
+          {
+            "level": 2,
+            "text": "Tuliskan kelipatan atau faktor yang sesuai."
+          },
+          {
+            "level": 3,
+            "text": "Periksa bahwa hasil memenuhi kedua bilangan."
+          }
+        ],
+        "explanation": "KPK 6 dan 8 adalah 24.",
+        "visual": null,
+        "curriculum_category": "wajib",
+        "mode": "practice",
+        "optional": false,
+        "sourceId": "AP-G5-C05-P01",
+        "hint3Reveal": "uncertain"
+      },
+      {
+        "id": "AP-G5-C05-P02",
+        "grade": 5,
+        "competency_id": "G5-C05",
+        "difficulty": 3,
+        "question": "Ada 18 roti dan 24 susu yang dibagi ke paket identik sebanyak mungkin tanpa sisa. Berapa paket?",
+        "options": [
+          {
+            "option_id": "opt-1",
+            "value": 3,
+            "text": "3"
+          },
+          {
+            "option_id": "opt-2",
+            "value": 12,
+            "text": "12"
+          },
+          {
+            "option_id": "opt-3",
+            "value": 6,
+            "text": "6"
+          },
+          {
+            "option_id": "opt-4",
+            "value": 18,
+            "text": "18"
+          }
+        ],
+        "accepted_answers": [
+          6
+        ],
+        "hints": [
+          {
+            "level": 1,
+            "text": "Tentukan apakah mencari waktu bersama atau jumlah kelompok terbesar."
+          },
+          {
+            "level": 2,
+            "text": "Tuliskan kelipatan atau faktor yang sesuai."
+          },
+          {
+            "level": 3,
+            "text": "Periksa bahwa hasil memenuhi kedua bilangan."
+          }
+        ],
+        "explanation": "FPB 18 dan 24 adalah 6.",
+        "visual": null,
+        "curriculum_category": "wajib",
+        "mode": "practice",
+        "optional": false,
+        "sourceId": "AP-G5-C05-P02",
+        "hint3Reveal": "uncertain"
+      },
+      {
+        "id": "AP-G5-C06-P01",
+        "grade": 5,
+        "competency_id": "G5-C06",
+        "difficulty": 2,
+        "question": "Pecahan mana yang lebih besar: 2 1/4 atau 2 1/3?",
+        "options": [
+          {
+            "option_id": "opt-1",
+            "value": "sama besar",
+            "text": "sama besar"
+          },
+          {
+            "option_id": "opt-2",
+            "value": "2 1/3",
+            "text": "2 1/3"
+          },
+          {
+            "option_id": "opt-3",
+            "value": "2 1/4",
+            "text": "2 1/4"
+          }
+        ],
+        "accepted_answers": [
+          "2 1/3"
+        ],
+        "hints": [
+          {
+            "level": 1,
+            "text": "Bandingkan bagian bulat."
+          },
+          {
+            "level": 2,
+            "text": "Samakan penyebut jika perlu."
+          },
+          {
+            "level": 3,
+            "text": "Bandingkan pembilang setelah penyebut sama."
+          }
+        ],
+        "explanation": "Bagian bulat sama. 1/3 lebih besar dari 1/4.",
+        "visual": null,
+        "curriculum_category": "wajib",
+        "mode": "practice",
+        "optional": false,
+        "sourceId": "AP-G5-C06-P01",
+        "hint3Reveal": "uncertain"
+      },
+      {
+        "id": "AP-G5-C06-P02",
+        "grade": 5,
+        "competency_id": "G5-C06",
+        "difficulty": 3,
+        "question": "Urutan dari terkecil ke terbesar yang benar adalah?",
+        "options": [
+          {
+            "option_id": "opt-1",
+            "value": "1/2, 1/4, 3/4",
+            "text": "1/2, 1/4, 3/4"
+          },
+          {
+            "option_id": "opt-2",
+            "value": "1/4, 1/2, 3/4",
+            "text": "1/4, 1/2, 3/4"
+          },
+          {
+            "option_id": "opt-3",
+            "value": "3/4, 1/2, 1/4",
+            "text": "3/4, 1/2, 1/4"
+          }
+        ],
+        "accepted_answers": [
+          "1/4, 1/2, 3/4"
+        ],
+        "hints": [
+          {
+            "level": 1,
+            "text": "Bandingkan bagian bulat."
+          },
+          {
+            "level": 2,
+            "text": "Samakan penyebut jika perlu."
+          },
+          {
+            "level": 3,
+            "text": "Bandingkan pembilang setelah penyebut sama."
+          }
+        ],
+        "explanation": "Dengan penyebut 4, nilainya 1/4, 2/4, 3/4.",
+        "visual": null,
+        "curriculum_category": "wajib",
+        "mode": "practice",
+        "optional": false,
+        "sourceId": "AP-G5-C06-P02",
+        "hint3Reveal": "uncertain"
+      },
+      {
+        "id": "AP-G5-C07-P01",
+        "grade": 5,
+        "competency_id": "G5-C07",
+        "difficulty": 2,
+        "question": "Ibu memakai 1/4 kg tepung untuk kue dan 1/2 kg untuk roti. Berapa kg seluruh tepung yang dipakai?",
+        "options": [
+          {
+            "option_id": "opt-1",
+            "value": "1/4",
+            "text": "1/4"
+          },
+          {
+            "option_id": "opt-2",
+            "value": "1",
+            "text": "1"
+          },
+          {
+            "option_id": "opt-3",
+            "value": "2/6",
+            "text": "2/6"
+          },
+          {
+            "option_id": "opt-4",
+            "value": "3/4",
+            "text": "3/4"
+          }
+        ],
+        "accepted_answers": [
+          "3/4"
+        ],
+        "hints": [
+          {
+            "level": 1,
+            "text": "Tentukan apakah bagian digabung atau dikurangi."
+          },
+          {
+            "level": 2,
+            "text": "Ubah ke penyebut bersama."
+          },
+          {
+            "level": 3,
+            "text": "Hitung pembilang dan sederhanakan."
+          }
+        ],
+        "explanation": "1/4 + 2/4 = 3/4 kg.",
+        "visual": null,
+        "curriculum_category": "wajib",
+        "mode": "practice",
+        "optional": false,
+        "sourceId": "AP-G5-C07-P01",
+        "hint3Reveal": "uncertain"
+      },
+      {
+        "id": "AP-G5-C07-P02",
+        "grade": 5,
+        "competency_id": "G5-C07",
+        "difficulty": 3,
+        "question": "Tali 5/6 meter dipotong 1/3 meter. Berapa meter sisanya?",
+        "options": [
+          {
+            "option_id": "opt-1",
+            "value": "4/3",
+            "text": "4/3"
+          },
+          {
+            "option_id": "opt-2",
+            "value": "1/2",
+            "text": "1/2"
+          },
+          {
+            "option_id": "opt-3",
+            "value": "1/3",
+            "text": "1/3"
+          },
+          {
+            "option_id": "opt-4",
+            "value": "2/3",
+            "text": "2/3"
+          }
+        ],
+        "accepted_answers": [
+          "1/2"
+        ],
+        "hints": [
+          {
+            "level": 1,
+            "text": "Tentukan apakah bagian digabung atau dikurangi."
+          },
+          {
+            "level": 2,
+            "text": "Ubah ke penyebut bersama."
+          },
+          {
+            "level": 3,
+            "text": "Hitung pembilang dan sederhanakan."
+          }
+        ],
+        "explanation": "5/6 − 2/6 = 3/6 = 1/2.",
+        "visual": null,
+        "curriculum_category": "wajib",
+        "mode": "practice",
+        "optional": false,
+        "sourceId": "AP-G5-C07-P02",
+        "hint3Reveal": "uncertain"
+      },
+      {
+        "id": "AP-G5-C11-P01",
+        "grade": 5,
+        "competency_id": "G5-C11",
+        "difficulty": 1,
+        "question": "Lantai persegi mempunyai sisi 9 m. Berapa luasnya dalam m²?",
+        "options": [
+          {
+            "option_id": "opt-1",
+            "value": 36,
+            "text": "36"
+          },
+          {
+            "option_id": "opt-2",
+            "value": 72,
+            "text": "72"
+          },
+          {
+            "option_id": "opt-3",
+            "value": 81,
+            "text": "81"
+          },
+          {
+            "option_id": "opt-4",
+            "value": 18,
+            "text": "18"
+          }
+        ],
+        "accepted_answers": [
+          81
+        ],
+        "hints": [
+          {
+            "level": 1,
+            "text": "Bayangkan satuan persegi yang menutupi bidang."
+          },
+          {
+            "level": 2,
+            "text": "Pilih rumus sesuai bentuk atau jumlahkan bagian."
+          },
+          {
+            "level": 3,
+            "text": "Periksa satuan persegi."
+          }
+        ],
+        "explanation": "9 × 9 = 81 m².",
+        "visual": null,
+        "curriculum_category": "wajib",
+        "mode": "practice",
+        "optional": false,
+        "sourceId": "AP-G5-C11-P01",
+        "hint3Reveal": "uncertain"
+      },
+      {
+        "id": "AP-G5-C11-P02",
+        "grade": 5,
+        "competency_id": "G5-C11",
+        "difficulty": 3,
+        "question": "Sebuah bidang tersusun dari dua persegi panjang tanpa tumpang tindih, luasnya 24 cm² dan 15 cm². Berapa luas gabungannya?",
+        "options": [
+          {
+            "option_id": "opt-1",
+            "value": 39,
+            "text": "39"
+          },
+          {
+            "option_id": "opt-2",
+            "value": 9,
+            "text": "9"
+          },
+          {
+            "option_id": "opt-3",
+            "value": 30,
+            "text": "30"
+          },
+          {
+            "option_id": "opt-4",
+            "value": 360,
+            "text": "360"
+          }
+        ],
+        "accepted_answers": [
+          39
+        ],
+        "hints": [
+          {
+            "level": 1,
+            "text": "Bayangkan satuan persegi yang menutupi bidang."
+          },
+          {
+            "level": 2,
+            "text": "Pilih rumus sesuai bentuk atau jumlahkan bagian."
+          },
+          {
+            "level": 3,
+            "text": "Periksa satuan persegi."
+          }
+        ],
+        "explanation": "24 + 15 = 39 cm².",
+        "visual": null,
+        "curriculum_category": "wajib",
+        "mode": "practice",
+        "optional": false,
+        "sourceId": "AP-G5-C11-P02",
+        "hint3Reveal": "uncertain"
+      }
+    ]
+  },
+  "extension-diagnostics.json": {
+    "questions": [
+      {
+        "id": "AP-G2-C06-D01",
+        "grade": 2,
+        "competency_id": "G2-C06",
+        "difficulty": 1,
+        "question": "Roti dibagi menjadi dua bagian sama besar. Satu bagian disebut apa?",
+        "options": [
+          {
+            "option_id": "opt-1",
+            "value": "setengah",
+            "text": "setengah"
+          },
+          {
+            "option_id": "opt-2",
+            "value": "seperempat",
+            "text": "seperempat"
+          },
+          {
+            "option_id": "opt-3",
+            "value": "satu utuh",
+            "text": "satu utuh"
+          }
+        ],
+        "accepted_answers": [
+          "setengah"
+        ],
+        "hints": [
+          {
+            "level": 1,
+            "text": "Perhatikan apakah semua bagian sama besar."
+          },
+          {
+            "level": 2,
+            "text": "Bayangkan membagi satu benda atau kelompok secara adil."
+          },
+          {
+            "level": 3,
+            "text": "Hitung banyak bagian yang sama besar, bukan ukuran gambarnya."
+          }
+        ],
+        "explanation": "Satu dari dua bagian sama besar disebut setengah.",
+        "visual": null,
+        "curriculum_category": "wajib",
+        "mode": "diagnostic",
+        "optional": false,
+        "sourceId": "AP-G2-C06-D01",
+        "hint3Reveal": "uncertain"
+      },
+      {
+        "id": "AP-G2-C06-D02",
+        "grade": 2,
+        "competency_id": "G2-C06",
+        "difficulty": 1,
+        "question": "Kertas dibagi menjadi empat bagian sama besar. Satu bagian disebut apa?",
+        "options": [
+          {
+            "option_id": "opt-1",
+            "value": "seperempat",
+            "text": "seperempat"
+          },
+          {
+            "option_id": "opt-2",
+            "value": "setengah",
+            "text": "setengah"
+          },
+          {
+            "option_id": "opt-3",
+            "value": "satu utuh",
+            "text": "satu utuh"
+          }
+        ],
+        "accepted_answers": [
+          "seperempat"
+        ],
+        "hints": [
+          {
+            "level": 1,
+            "text": "Perhatikan apakah semua bagian sama besar."
+          },
+          {
+            "level": 2,
+            "text": "Bayangkan membagi satu benda atau kelompok secara adil."
+          },
+          {
+            "level": 3,
+            "text": "Hitung banyak bagian yang sama besar, bukan ukuran gambarnya."
+          }
+        ],
+        "explanation": "Satu dari empat bagian sama besar disebut seperempat.",
+        "visual": null,
+        "curriculum_category": "wajib",
+        "mode": "diagnostic",
+        "optional": false,
+        "sourceId": "AP-G2-C06-D02",
+        "hint3Reveal": "uncertain"
+      },
+      {
+        "id": "AP-G2-C06-D03",
+        "grade": 2,
+        "competency_id": "G2-C06",
+        "difficulty": 2,
+        "question": "Dua potong kue berbeda ukuran. Apakah masing-masing pasti setengah dari kue?",
+        "options": [
+          {
+            "option_id": "opt-1",
+            "value": "ya",
+            "text": "ya"
+          },
+          {
+            "option_id": "opt-2",
+            "value": "tidak",
+            "text": "tidak"
+          }
+        ],
+        "accepted_answers": [
+          "tidak"
+        ],
+        "hints": [
+          {
+            "level": 1,
+            "text": "Perhatikan apakah semua bagian sama besar."
+          },
+          {
+            "level": 2,
+            "text": "Bayangkan membagi satu benda atau kelompok secara adil."
+          },
+          {
+            "level": 3,
+            "text": "Hitung banyak bagian yang sama besar, bukan ukuran gambarnya."
+          }
+        ],
+        "explanation": "Setengah harus berasal dari dua bagian sama besar.",
+        "visual": null,
+        "curriculum_category": "wajib",
+        "mode": "diagnostic",
+        "optional": false,
+        "sourceId": "AP-G2-C06-D03",
+        "hint3Reveal": "uncertain"
+      },
+      {
+        "id": "AP-G2-C06-D04",
+        "grade": 2,
+        "competency_id": "G2-C06",
+        "difficulty": 2,
+        "question": "Separuh isi kantong adalah 4 kelereng. Berapa kelereng isi kantong semula?",
+        "options": [
+          {
+            "option_id": "opt-1",
+            "value": 8,
+            "text": "8"
+          },
+          {
+            "option_id": "opt-2",
+            "value": 4,
+            "text": "4"
+          },
+          {
+            "option_id": "opt-3",
+            "value": 12,
+            "text": "12"
+          },
+          {
+            "option_id": "opt-4",
+            "value": 2,
+            "text": "2"
+          }
+        ],
+        "accepted_answers": [
+          8
+        ],
+        "hints": [
+          {
+            "level": 1,
+            "text": "Perhatikan apakah semua bagian sama besar."
+          },
+          {
+            "level": 2,
+            "text": "Bayangkan membagi satu benda atau kelompok secara adil."
+          },
+          {
+            "level": 3,
+            "text": "Hitung banyak bagian yang sama besar, bukan ukuran gambarnya."
+          }
+        ],
+        "explanation": "Dua kelompok berisi 4 menjadi 8 kelereng.",
+        "visual": null,
+        "curriculum_category": "wajib",
+        "mode": "diagnostic",
+        "optional": false,
+        "sourceId": "AP-G2-C06-D04",
+        "hint3Reveal": "uncertain"
+      },
+      {
+        "id": "AP-G2-C06-D05",
+        "grade": 2,
+        "competency_id": "G2-C06",
+        "difficulty": 2,
+        "question": "Empat anak berbagi 12 stiker sama banyak. Satu anak memperoleh bagian apa dari semua stiker?",
+        "options": [
+          {
+            "option_id": "opt-1",
+            "value": "seperempat",
+            "text": "seperempat"
+          },
+          {
+            "option_id": "opt-2",
+            "value": "setengah",
+            "text": "setengah"
+          },
+          {
+            "option_id": "opt-3",
+            "value": "satu utuh",
+            "text": "satu utuh"
+          }
+        ],
+        "accepted_answers": [
+          "seperempat"
+        ],
+        "hints": [
+          {
+            "level": 1,
+            "text": "Perhatikan apakah semua bagian sama besar."
+          },
+          {
+            "level": 2,
+            "text": "Bayangkan membagi satu benda atau kelompok secara adil."
+          },
+          {
+            "level": 3,
+            "text": "Hitung banyak bagian yang sama besar, bukan ukuran gambarnya."
+          }
+        ],
+        "explanation": "Setiap anak memperoleh satu dari empat kelompok sama banyak.",
+        "visual": null,
+        "curriculum_category": "wajib",
+        "mode": "diagnostic",
+        "optional": false,
+        "sourceId": "AP-G2-C06-D05",
+        "hint3Reveal": "uncertain"
+      },
+      {
+        "id": "AP-G2-C06-D06",
+        "grade": 2,
+        "competency_id": "G2-C06",
+        "difficulty": 3,
+        "question": "Dua roti sama besar. Rani mendapat setengah roti, Bima mendapat seperempat roti. Siapa mendapat lebih banyak?",
+        "options": [
+          {
+            "option_id": "opt-1",
+            "value": "Rani",
+            "text": "Rani"
+          },
+          {
+            "option_id": "opt-2",
+            "value": "sama banyak",
+            "text": "sama banyak"
+          },
+          {
+            "option_id": "opt-3",
+            "value": "Bima",
+            "text": "Bima"
+          }
+        ],
+        "accepted_answers": [
+          "Rani"
+        ],
+        "hints": [
+          {
+            "level": 1,
+            "text": "Perhatikan apakah semua bagian sama besar."
+          },
+          {
+            "level": 2,
+            "text": "Bayangkan membagi satu benda atau kelompok secara adil."
+          },
+          {
+            "level": 3,
+            "text": "Hitung banyak bagian yang sama besar, bukan ukuran gambarnya."
+          }
+        ],
+        "explanation": "Setengah lebih besar daripada seperempat jika ukuran utuh sama.",
+        "visual": null,
+        "curriculum_category": "wajib",
+        "mode": "diagnostic",
+        "optional": false,
+        "sourceId": "AP-G2-C06-D06",
+        "hint3Reveal": "uncertain"
+      },
+      {
+        "id": "AP-G2-C06-D07",
+        "grade": 2,
+        "competency_id": "G2-C06",
+        "difficulty": 3,
+        "question": "Seperempat jumlah pensil adalah 2 batang. Berapa jumlah pensil seluruhnya?",
+        "options": [
+          {
+            "option_id": "opt-1",
+            "value": 6,
+            "text": "6"
+          },
+          {
+            "option_id": "opt-2",
+            "value": 8,
+            "text": "8"
+          },
+          {
+            "option_id": "opt-3",
+            "value": 4,
+            "text": "4"
+          },
+          {
+            "option_id": "opt-4",
+            "value": 10,
+            "text": "10"
+          }
+        ],
+        "accepted_answers": [
+          8
+        ],
+        "hints": [
+          {
+            "level": 1,
+            "text": "Perhatikan apakah semua bagian sama besar."
+          },
+          {
+            "level": 2,
+            "text": "Bayangkan membagi satu benda atau kelompok secara adil."
+          },
+          {
+            "level": 3,
+            "text": "Hitung banyak bagian yang sama besar, bukan ukuran gambarnya."
+          }
+        ],
+        "explanation": "Ada empat kelompok sama banyak, masing-masing 2 pensil.",
+        "visual": null,
+        "curriculum_category": "wajib",
+        "mode": "diagnostic",
+        "optional": false,
+        "sourceId": "AP-G2-C06-D07",
+        "hint3Reveal": "uncertain"
+      },
+      {
+        "id": "AP-G2-C06-D08",
+        "grade": 2,
+        "competency_id": "G2-C06",
+        "difficulty": 3,
+        "question": "Kue dipotong menjadi empat bagian sama besar. Dua potong sama dengan bagian apa?",
+        "options": [
+          {
+            "option_id": "opt-1",
+            "value": "seperempat",
+            "text": "seperempat"
+          },
+          {
+            "option_id": "opt-2",
+            "value": "setengah",
+            "text": "setengah"
+          },
+          {
+            "option_id": "opt-3",
+            "value": "satu utuh",
+            "text": "satu utuh"
+          }
+        ],
+        "accepted_answers": [
+          "setengah"
+        ],
+        "hints": [
+          {
+            "level": 1,
+            "text": "Perhatikan apakah semua bagian sama besar."
+          },
+          {
+            "level": 2,
+            "text": "Bayangkan membagi satu benda atau kelompok secara adil."
+          },
+          {
+            "level": 3,
+            "text": "Hitung banyak bagian yang sama besar, bukan ukuran gambarnya."
+          }
+        ],
+        "explanation": "Dua dari empat bagian sama besar adalah setengah.",
+        "visual": null,
+        "curriculum_category": "wajib",
+        "mode": "diagnostic",
+        "optional": false,
+        "sourceId": "AP-G2-C06-D08",
+        "hint3Reveal": "uncertain"
+      },
+      {
+        "id": "AP-G2-C09-D01",
+        "grade": 2,
+        "competency_id": "G2-C09",
+        "difficulty": 1,
+        "question": "Manakah yang merupakan bangun datar?",
+        "options": [
+          {
+            "option_id": "opt-1",
+            "value": "persegi",
+            "text": "persegi"
+          },
+          {
+            "option_id": "opt-2",
+            "value": "bola",
+            "text": "bola"
+          },
+          {
+            "option_id": "opt-3",
+            "value": "kubus",
+            "text": "kubus"
+          }
+        ],
+        "accepted_answers": [
+          "persegi"
+        ],
+        "hints": [
+          {
+            "level": 1,
+            "text": "Bayangkan bentuk bendanya."
+          },
+          {
+            "level": 2,
+            "text": "Perhatikan sisi, sudut, atau permukaan bangun."
+          },
+          {
+            "level": 3,
+            "text": "Bandingkan ciri yang diminta dengan pilihan."
+          }
+        ],
+        "explanation": "Persegi merupakan bidang datar.",
+        "visual": null,
+        "curriculum_category": "wajib",
+        "mode": "diagnostic",
+        "optional": false,
+        "sourceId": "AP-G2-C09-D01",
+        "hint3Reveal": "uncertain"
+      },
+      {
+        "id": "AP-G2-C09-D02",
+        "grade": 2,
+        "competency_id": "G2-C09",
+        "difficulty": 1,
+        "question": "Manakah yang merupakan bangun ruang?",
+        "options": [
+          {
+            "option_id": "opt-1",
+            "value": "lingkaran",
+            "text": "lingkaran"
+          },
+          {
+            "option_id": "opt-2",
+            "value": "balok",
+            "text": "balok"
+          },
+          {
+            "option_id": "opt-3",
+            "value": "segitiga",
+            "text": "segitiga"
+          }
+        ],
+        "accepted_answers": [
+          "balok"
+        ],
+        "hints": [
+          {
+            "level": 1,
+            "text": "Bayangkan bentuk bendanya."
+          },
+          {
+            "level": 2,
+            "text": "Perhatikan sisi, sudut, atau permukaan bangun."
+          },
+          {
+            "level": 3,
+            "text": "Bandingkan ciri yang diminta dengan pilihan."
+          }
+        ],
+        "explanation": "Balok menempati ruang.",
+        "visual": null,
+        "curriculum_category": "wajib",
+        "mode": "diagnostic",
+        "optional": false,
+        "sourceId": "AP-G2-C09-D02",
+        "hint3Reveal": "uncertain"
+      },
+      {
+        "id": "AP-G2-C09-D03",
+        "grade": 2,
+        "competency_id": "G2-C09",
+        "difficulty": 1,
+        "question": "Kaleng minuman berbentuk seperti apa?",
+        "options": [
+          {
+            "option_id": "opt-1",
+            "value": "kerucut",
+            "text": "kerucut"
+          },
+          {
+            "option_id": "opt-2",
+            "value": "tabung",
+            "text": "tabung"
+          },
+          {
+            "option_id": "opt-3",
+            "value": "kubus",
+            "text": "kubus"
+          },
+          {
+            "option_id": "opt-4",
+            "value": "bola",
+            "text": "bola"
+          }
+        ],
+        "accepted_answers": [
+          "tabung"
+        ],
+        "hints": [
+          {
+            "level": 1,
+            "text": "Bayangkan bentuk bendanya."
+          },
+          {
+            "level": 2,
+            "text": "Perhatikan sisi, sudut, atau permukaan bangun."
+          },
+          {
+            "level": 3,
+            "text": "Bandingkan ciri yang diminta dengan pilihan."
+          }
+        ],
+        "explanation": "Kaleng memiliki bentuk tabung.",
+        "visual": null,
+        "curriculum_category": "wajib",
+        "mode": "diagnostic",
+        "optional": false,
+        "sourceId": "AP-G2-C09-D03",
+        "hint3Reveal": "uncertain"
+      },
+      {
+        "id": "AP-G2-C09-D04",
+        "grade": 2,
+        "competency_id": "G2-C09",
+        "difficulty": 2,
+        "question": "Bangun ruang mana yang dapat menggelinding ke berbagai arah tanpa sisi datar?",
+        "options": [
+          {
+            "option_id": "opt-1",
+            "value": "balok",
+            "text": "balok"
+          },
+          {
+            "option_id": "opt-2",
+            "value": "bola",
+            "text": "bola"
+          },
+          {
+            "option_id": "opt-3",
+            "value": "kubus",
+            "text": "kubus"
+          }
+        ],
+        "accepted_answers": [
+          "bola"
+        ],
+        "hints": [
+          {
+            "level": 1,
+            "text": "Bayangkan bentuk bendanya."
+          },
+          {
+            "level": 2,
+            "text": "Perhatikan sisi, sudut, atau permukaan bangun."
+          },
+          {
+            "level": 3,
+            "text": "Bandingkan ciri yang diminta dengan pilihan."
+          }
+        ],
+        "explanation": "Bola memiliki permukaan melengkung dan tidak memiliki sisi datar.",
+        "visual": null,
+        "curriculum_category": "wajib",
+        "mode": "diagnostic",
+        "optional": false,
+        "sourceId": "AP-G2-C09-D04",
+        "hint3Reveal": "uncertain"
+      },
+      {
+        "id": "AP-G2-C09-D05",
+        "grade": 2,
+        "competency_id": "G2-C09",
+        "difficulty": 2,
+        "question": "Berapa sudut pada sebuah persegi panjang?",
+        "options": [
+          {
+            "option_id": "opt-1",
+            "value": 5,
+            "text": "5"
+          },
+          {
+            "option_id": "opt-2",
+            "value": 2,
+            "text": "2"
+          },
+          {
+            "option_id": "opt-3",
+            "value": 3,
+            "text": "3"
+          },
+          {
+            "option_id": "opt-4",
+            "value": 4,
+            "text": "4"
+          }
+        ],
+        "accepted_answers": [
+          4
+        ],
+        "hints": [
+          {
+            "level": 1,
+            "text": "Bayangkan bentuk bendanya."
+          },
+          {
+            "level": 2,
+            "text": "Perhatikan sisi, sudut, atau permukaan bangun."
+          },
+          {
+            "level": 3,
+            "text": "Bandingkan ciri yang diminta dengan pilihan."
+          }
+        ],
+        "explanation": "Persegi panjang memiliki empat sudut.",
+        "visual": null,
+        "curriculum_category": "wajib",
+        "mode": "diagnostic",
+        "optional": false,
+        "sourceId": "AP-G2-C09-D05",
+        "hint3Reveal": "uncertain"
+      },
+      {
+        "id": "AP-G2-C09-D06",
+        "grade": 2,
+        "competency_id": "G2-C09",
+        "difficulty": 2,
+        "question": "Manakah yang memiliki lebih banyak sisi lurus: segitiga atau persegi panjang?",
+        "options": [
+          {
+            "option_id": "opt-1",
+            "value": "sama banyak",
+            "text": "sama banyak"
+          },
+          {
+            "option_id": "opt-2",
+            "value": "persegi panjang",
+            "text": "persegi panjang"
+          },
+          {
+            "option_id": "opt-3",
+            "value": "segitiga",
+            "text": "segitiga"
+          }
+        ],
+        "accepted_answers": [
+          "persegi panjang"
+        ],
+        "hints": [
+          {
+            "level": 1,
+            "text": "Bayangkan bentuk bendanya."
+          },
+          {
+            "level": 2,
+            "text": "Perhatikan sisi, sudut, atau permukaan bangun."
+          },
+          {
+            "level": 3,
+            "text": "Bandingkan ciri yang diminta dengan pilihan."
+          }
+        ],
+        "explanation": "Persegi panjang memiliki empat sisi, segitiga tiga sisi.",
+        "visual": null,
+        "curriculum_category": "wajib",
+        "mode": "diagnostic",
+        "optional": false,
+        "sourceId": "AP-G2-C09-D06",
+        "hint3Reveal": "uncertain"
+      },
+      {
+        "id": "AP-G2-C09-D07",
+        "grade": 2,
+        "competency_id": "G2-C09",
+        "difficulty": 3,
+        "question": "Persegi dipotong dari satu sudut ke sudut yang berseberangan. Terbentuk dua bangun apa?",
+        "options": [
+          {
+            "option_id": "opt-1",
+            "value": "persegi panjang",
+            "text": "persegi panjang"
+          },
+          {
+            "option_id": "opt-2",
+            "value": "lingkaran",
+            "text": "lingkaran"
+          },
+          {
+            "option_id": "opt-3",
+            "value": "segitiga",
+            "text": "segitiga"
+          }
+        ],
+        "accepted_answers": [
+          "segitiga"
+        ],
+        "hints": [
+          {
+            "level": 1,
+            "text": "Bayangkan bentuk bendanya."
+          },
+          {
+            "level": 2,
+            "text": "Perhatikan sisi, sudut, atau permukaan bangun."
+          },
+          {
+            "level": 3,
+            "text": "Bandingkan ciri yang diminta dengan pilihan."
+          }
+        ],
+        "explanation": "Potongan diagonal membentuk dua segitiga.",
+        "visual": null,
+        "curriculum_category": "wajib",
+        "mode": "diagnostic",
+        "optional": false,
+        "sourceId": "AP-G2-C09-D07",
+        "hint3Reveal": "uncertain"
+      },
+      {
+        "id": "AP-G2-C09-D08",
+        "grade": 2,
+        "competency_id": "G2-C09",
+        "difficulty": 3,
+        "question": "Apa ciri yang sama pada persegi dan persegi panjang?",
+        "options": [
+          {
+            "option_id": "opt-1",
+            "value": "keduanya memiliki tiga sisi",
+            "text": "keduanya memiliki tiga sisi"
+          },
+          {
+            "option_id": "opt-2",
+            "value": "keduanya tidak punya sudut",
+            "text": "keduanya tidak punya sudut"
+          },
+          {
+            "option_id": "opt-3",
+            "value": "keduanya memiliki empat sudut",
+            "text": "keduanya memiliki empat sudut"
+          }
+        ],
+        "accepted_answers": [
+          "keduanya memiliki empat sudut"
+        ],
+        "hints": [
+          {
+            "level": 1,
+            "text": "Bayangkan bentuk bendanya."
+          },
+          {
+            "level": 2,
+            "text": "Perhatikan sisi, sudut, atau permukaan bangun."
+          },
+          {
+            "level": 3,
+            "text": "Bandingkan ciri yang diminta dengan pilihan."
+          }
+        ],
+        "explanation": "Kedua bangun mempunyai empat sudut.",
+        "visual": null,
+        "curriculum_category": "wajib",
+        "mode": "diagnostic",
+        "optional": false,
+        "sourceId": "AP-G2-C09-D08",
+        "hint3Reveal": "uncertain"
+      },
+      {
+        "id": "AP-G2-C10-D01",
+        "grade": 2,
+        "competency_id": "G2-C10",
+        "difficulty": 1,
+        "question": "Dita memasukkan tas ke lemari lalu menutup pintunya. Di mana tas sekarang?",
+        "options": [
+          {
+            "option_id": "opt-1",
+            "value": "di atas lemari",
+            "text": "di atas lemari"
+          },
+          {
+            "option_id": "opt-2",
+            "value": "di luar lemari",
+            "text": "di luar lemari"
+          },
+          {
+            "option_id": "opt-3",
+            "value": "di dalam lemari",
+            "text": "di dalam lemari"
+          }
+        ],
+        "accepted_answers": [
+          "di dalam lemari"
+        ],
+        "hints": [
+          {
+            "level": 1,
+            "text": "Pilih benda yang menjadi patokan."
+          },
+          {
+            "level": 2,
+            "text": "Bayangkan susunannya dari arah yang disebutkan."
+          },
+          {
+            "level": 3,
+            "text": "Ikuti arah atau urutan satu langkah demi satu langkah."
+          }
+        ],
+        "explanation": "Tas dimasukkan ke ruang di dalam lemari.",
+        "visual": null,
+        "curriculum_category": "wajib",
+        "mode": "diagnostic",
+        "optional": false,
+        "sourceId": "AP-G2-C10-D01",
+        "hint3Reveal": "uncertain"
+      },
+      {
+        "id": "AP-G2-C10-D02",
+        "grade": 2,
+        "competency_id": "G2-C10",
+        "difficulty": 1,
+        "question": "Nina membawa sepatu keluar rumah dan menaruhnya di teras. Di mana sepatu terhadap rumah?",
+        "options": [
+          {
+            "option_id": "opt-1",
+            "value": "di atas rumah",
+            "text": "di atas rumah"
+          },
+          {
+            "option_id": "opt-2",
+            "value": "di luar rumah",
+            "text": "di luar rumah"
+          },
+          {
+            "option_id": "opt-3",
+            "value": "di dalam rumah",
+            "text": "di dalam rumah"
+          }
+        ],
+        "accepted_answers": [
+          "di luar rumah"
+        ],
+        "hints": [
+          {
+            "level": 1,
+            "text": "Pilih benda yang menjadi patokan."
+          },
+          {
+            "level": 2,
+            "text": "Bayangkan susunannya dari arah yang disebutkan."
+          },
+          {
+            "level": 3,
+            "text": "Ikuti arah atau urutan satu langkah demi satu langkah."
+          }
+        ],
+        "explanation": "Sepatu berada di luar rumah.",
+        "visual": null,
+        "curriculum_category": "wajib",
+        "mode": "diagnostic",
+        "optional": false,
+        "sourceId": "AP-G2-C10-D02",
+        "hint3Reveal": "uncertain"
+      },
+      {
+        "id": "AP-G2-C10-D03",
+        "grade": 2,
+        "competency_id": "G2-C10",
+        "difficulty": 2,
+        "question": "Urutan dari kiri ke kanan: apel, pisang, jeruk. Buah apa di tengah?",
+        "options": [
+          {
+            "option_id": "opt-1",
+            "value": "apel",
+            "text": "apel"
+          },
+          {
+            "option_id": "opt-2",
+            "value": "pisang",
+            "text": "pisang"
+          },
+          {
+            "option_id": "opt-3",
+            "value": "jeruk",
+            "text": "jeruk"
+          }
+        ],
+        "accepted_answers": [
+          "pisang"
+        ],
+        "hints": [
+          {
+            "level": 1,
+            "text": "Pilih benda yang menjadi patokan."
+          },
+          {
+            "level": 2,
+            "text": "Bayangkan susunannya dari arah yang disebutkan."
+          },
+          {
+            "level": 3,
+            "text": "Ikuti arah atau urutan satu langkah demi satu langkah."
+          }
+        ],
+        "explanation": "Pisang berada di antara apel dan jeruk.",
+        "visual": null,
+        "curriculum_category": "wajib",
+        "mode": "diagnostic",
+        "optional": false,
+        "sourceId": "AP-G2-C10-D03",
+        "hint3Reveal": "uncertain"
+      },
+      {
+        "id": "AP-G2-C10-D04",
+        "grade": 2,
+        "competency_id": "G2-C10",
+        "difficulty": 2,
+        "question": "Roti ada di atas piring. Piring ada di atas meja. Benda mana paling atas?",
+        "options": [
+          {
+            "option_id": "opt-1",
+            "value": "piring",
+            "text": "piring"
+          },
+          {
+            "option_id": "opt-2",
+            "value": "meja",
+            "text": "meja"
+          },
+          {
+            "option_id": "opt-3",
+            "value": "roti",
+            "text": "roti"
+          }
+        ],
+        "accepted_answers": [
+          "roti"
+        ],
+        "hints": [
+          {
+            "level": 1,
+            "text": "Pilih benda yang menjadi patokan."
+          },
+          {
+            "level": 2,
+            "text": "Bayangkan susunannya dari arah yang disebutkan."
+          },
+          {
+            "level": 3,
+            "text": "Ikuti arah atau urutan satu langkah demi satu langkah."
+          }
+        ],
+        "explanation": "Susunannya dari bawah: meja, piring, roti.",
+        "visual": null,
+        "curriculum_category": "wajib",
+        "mode": "diagnostic",
+        "optional": false,
+        "sourceId": "AP-G2-C10-D04",
+        "hint3Reveal": "uncertain"
+      },
+      {
+        "id": "AP-G2-C10-D05",
+        "grade": 2,
+        "competency_id": "G2-C10",
+        "difficulty": 2,
+        "question": "Tiga anak menghadap papan tulis. Urutan dari depan ke belakang: Rani, Budi, Sita. Siapa paling belakang?",
+        "options": [
+          {
+            "option_id": "opt-1",
+            "value": "Rani",
+            "text": "Rani"
+          },
+          {
+            "option_id": "opt-2",
+            "value": "Budi",
+            "text": "Budi"
+          },
+          {
+            "option_id": "opt-3",
+            "value": "Sita",
+            "text": "Sita"
+          }
+        ],
+        "accepted_answers": [
+          "Sita"
+        ],
+        "hints": [
+          {
+            "level": 1,
+            "text": "Pilih benda yang menjadi patokan."
+          },
+          {
+            "level": 2,
+            "text": "Bayangkan susunannya dari arah yang disebutkan."
+          },
+          {
+            "level": 3,
+            "text": "Ikuti arah atau urutan satu langkah demi satu langkah."
+          }
+        ],
+        "explanation": "Sita berada di akhir urutan.",
+        "visual": null,
+        "curriculum_category": "wajib",
+        "mode": "diagnostic",
+        "optional": false,
+        "sourceId": "AP-G2-C10-D05",
+        "hint3Reveal": "uncertain"
+      },
+      {
+        "id": "AP-G2-C10-D06",
+        "grade": 2,
+        "competency_id": "G2-C10",
+        "difficulty": 3,
+        "question": "Dari kiri ke kanan: bola, kotak, buku. Benda mana di kanan bola sekaligus di kiri buku?",
+        "options": [
+          {
+            "option_id": "opt-1",
+            "value": "buku",
+            "text": "buku"
+          },
+          {
+            "option_id": "opt-2",
+            "value": "kotak",
+            "text": "kotak"
+          },
+          {
+            "option_id": "opt-3",
+            "value": "bola",
+            "text": "bola"
+          }
+        ],
+        "accepted_answers": [
+          "kotak"
+        ],
+        "hints": [
+          {
+            "level": 1,
+            "text": "Pilih benda yang menjadi patokan."
+          },
+          {
+            "level": 2,
+            "text": "Bayangkan susunannya dari arah yang disebutkan."
+          },
+          {
+            "level": 3,
+            "text": "Ikuti arah atau urutan satu langkah demi satu langkah."
+          }
+        ],
+        "explanation": "Kotak berada di tengah kedua benda.",
+        "visual": null,
+        "curriculum_category": "wajib",
+        "mode": "diagnostic",
+        "optional": false,
+        "sourceId": "AP-G2-C10-D06",
+        "hint3Reveal": "uncertain"
+      },
+      {
+        "id": "AP-G2-C10-D07",
+        "grade": 2,
+        "competency_id": "G2-C10",
+        "difficulty": 3,
+        "question": "Dari bawah ke atas: buku merah, buku biru, buku hijau. Buku mana tepat di bawah buku hijau?",
+        "options": [
+          {
+            "option_id": "opt-1",
+            "value": "buku hijau",
+            "text": "buku hijau"
+          },
+          {
+            "option_id": "opt-2",
+            "value": "buku merah",
+            "text": "buku merah"
+          },
+          {
+            "option_id": "opt-3",
+            "value": "buku biru",
+            "text": "buku biru"
+          }
+        ],
+        "accepted_answers": [
+          "buku biru"
+        ],
+        "hints": [
+          {
+            "level": 1,
+            "text": "Pilih benda yang menjadi patokan."
+          },
+          {
+            "level": 2,
+            "text": "Bayangkan susunannya dari arah yang disebutkan."
+          },
+          {
+            "level": 3,
+            "text": "Ikuti arah atau urutan satu langkah demi satu langkah."
+          }
+        ],
+        "explanation": "Buku biru berada tepat sebelum buku hijau.",
+        "visual": null,
+        "curriculum_category": "wajib",
+        "mode": "diagnostic",
+        "optional": false,
+        "sourceId": "AP-G2-C10-D07",
+        "hint3Reveal": "uncertain"
+      },
+      {
+        "id": "AP-G2-C10-D08",
+        "grade": 2,
+        "competency_id": "G2-C10",
+        "difficulty": 3,
+        "question": "Dari posisi tengah, Raka melangkah satu kali ke kanan lalu satu kali ke kiri. Di mana ia sekarang?",
+        "options": [
+          {
+            "option_id": "opt-1",
+            "value": "sebelah kiri",
+            "text": "sebelah kiri"
+          },
+          {
+            "option_id": "opt-2",
+            "value": "posisi tengah",
+            "text": "posisi tengah"
+          },
+          {
+            "option_id": "opt-3",
+            "value": "sebelah kanan",
+            "text": "sebelah kanan"
+          }
+        ],
+        "accepted_answers": [
+          "posisi tengah"
+        ],
+        "hints": [
+          {
+            "level": 1,
+            "text": "Pilih benda yang menjadi patokan."
+          },
+          {
+            "level": 2,
+            "text": "Bayangkan susunannya dari arah yang disebutkan."
+          },
+          {
+            "level": 3,
+            "text": "Ikuti arah atau urutan satu langkah demi satu langkah."
+          }
+        ],
+        "explanation": "Dua langkah berlawanan saling membatalkan.",
+        "visual": null,
+        "curriculum_category": "wajib",
+        "mode": "diagnostic",
+        "optional": false,
+        "sourceId": "AP-G2-C10-D08",
+        "hint3Reveal": "uncertain"
+      }
+    ]
+  },
+  "note": "Append only after checking current app IDs and source version. Do not overwrite complete files."
+}

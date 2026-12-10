@@ -27,4 +27,4 @@ for x in diag:
  assert x['grade']==cs[x['competency_id']]['grade'] and x['mode']=='diagnostic' and not x['optional'] and x['visual'] is None and x['difficulty'] in [1,2,3] and len(x['hints'])==3 and x['explanation']
  options=[(type(o['value']).__name__,o['value']) for o in x['options']];keys={(type(a).__name__,a) for a in x['accepted_answers']};assert 2<=len(options)<=4 and len(set(options))==len(options) and sum(o in keys for o in options)==1,x['id']
 assert set(cs)-{x['competency_id'] for x in diag}=={'G2-C06','G2-C09','G2-C10'}
-print('PASS: extension 25 lessons, 291 practice + 171 provisional diagnostic; 4517 runtime; formal mastery remains gated')
+print('PASS: pinned original extension 25 lessons, 291 practice + 171 diagnostic; academic overlay checked separately')

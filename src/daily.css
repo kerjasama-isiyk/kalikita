@@ -14,3 +14,5 @@
 @media(max-width:430px){.daily-lesson,.learning-progress-panel{gap:9px;padding:13px}.daily-metrics>div{padding:8px}.real-answers .arena-answer[data-reviewed=true]{min-height:60px}}
 
 .candidate-banner{font-size:12px;color:#78350f;background:#fffbeb;border:1px solid #fcd34d;border-radius:10px;padding:7px 10px;margin:0 0 8px}.visual-empty{min-height:34px;display:grid;place-items:center;font-size:13px;color:#475569;border:1px dashed #c4b5fd;border-radius:8px}.learning-progress-panel{margin-top:8px}.real-question h3{overflow-wrap:anywhere}
+
+.academic-table{border-collapse:collapse;width:min(100%,360px);margin:auto;text-align:left}.academic-table th,.academic-table td{padding:.55rem .75rem;border:1px solid currentColor}.academic-table td{text-align:right}

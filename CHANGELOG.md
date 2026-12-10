@@ -1,3 +1,16 @@
+## 0.9.4-alpha R2 — Academic integration (candidate for family preview)
+
+- Activate grade 2/5 academic registry, 25 lessons, prerequisites and Daily Quest; 11 and 13 core competencies, respectively.
+- Append the approved 76 supplier questions plus 7 new visual items, retaining all historical IDs. Total runtime: 4600; 325 evaluation links for grades 2/5 after guided-example exclusion.
+- Separate concept review from mastery (1/3/7/14/30-day intervals, error or assistance resets to next day); no same-day repeated evaluation items in these grades.
+- Existing grade 1/4 policy, profile and learning history retained. Backup schema 4 still readable; new grade 2/5 daily events and concept_review require R2 or later for restore.
+- Require Mac full quality gate, manual acceptance and new revision-specific release approval before GitHub Pages.
+
+## v0.9.4-alpha — CP09.4 answer feedback and academic staging
+
+- Explicit persisted answer statuses, distinct retry cue, offline regression coverage.
+- Stage Academic Parity v1.3.0 with isolated actual-engine verification; formal grades 2/5 remain gated pending academic approval.
+
 ## CP09.3 R2 — Unified Numeria navigation
 
 - Three dashboard entries: Petualangan Numeria, Latihan bebas / Lanjutkan latihan, Koleksiku.

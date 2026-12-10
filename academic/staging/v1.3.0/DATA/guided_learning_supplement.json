@@ -1,0 +1,252 @@
+{
+  "G2-C01": {
+    "lesson_id": "LES-G2-C01",
+    "learning_objective": "Menjelaskan nilai puluhan dan satuan serta menyusun atau mengurai bilangan sampai 100.",
+    "guided_example": "34 = 30 + 4. Artinya 3 puluhan dan 4 satuan.",
+    "concrete_action": "Ikat 10 stik menjadi satu ikat. Susun 3 ikat dan 4 stik lepas.",
+    "guided_practice_candidate_id": "G2-C01-002",
+    "feedback": "Gunakan penjelasan soal. Minta anak menjelaskan langkahnya sebelum memilih jawaban.",
+    "remedial_activity": "Ikat 10 stik menjadi satu ikat. Susun 3 ikat dan 4 stik lepas.",
+    "evidence_exclusion": "Guided practice tidak dihitung sebagai ketuntasan mandiri."
+  },
+  "G2-C02": {
+    "lesson_id": "LES-G2-C02",
+    "learning_objective": "Membandingkan dua bilangan dan mengurutkan beberapa bilangan dalam dua arah.",
+    "guided_example": "47 lebih besar dari 39 karena 4 puluhan lebih banyak daripada 3 puluhan.",
+    "concrete_action": "Susun kartu bilangan dari yang terkecil.",
+    "guided_practice_candidate_id": "G2-C02-002",
+    "feedback": "Gunakan penjelasan soal. Minta anak menjelaskan langkahnya sebelum memilih jawaban.",
+    "remedial_activity": "Susun kartu bilangan dari yang terkecil.",
+    "evidence_exclusion": "Guided practice tidak dihitung sebagai ketuntasan mandiri."
+  },
+  "G2-C03": {
+    "lesson_id": "LES-G2-C03",
+    "learning_objective": "Menjumlahkan dua bilangan dengan hasil sampai 20 dan menyelesaikan cerita penggabungan.",
+    "guided_example": "8 + 5 = 8 + 2 + 3 = 13.",
+    "concrete_action": "Gunakan dua kelompok kancing. Pindahkan 2 kancing ke kelompok 8.",
+    "guided_practice_candidate_id": "G2-C03-002",
+    "feedback": "Gunakan penjelasan soal. Minta anak menjelaskan langkahnya sebelum memilih jawaban.",
+    "remedial_activity": "Gunakan dua kelompok kancing. Pindahkan 2 kancing ke kelompok 8.",
+    "evidence_exclusion": "Guided practice tidak dihitung sebagai ketuntasan mandiri."
+  },
+  "G2-C04": {
+    "lesson_id": "LES-G2-C04",
+    "learning_objective": "Mengurangi bilangan sampai 20 dan menyelesaikan cerita sisa atau selisih.",
+    "guided_example": "14 − 6 = 14 − 4 − 2 = 8.",
+    "concrete_action": "Siapkan 14 kancing, ambil 6, lalu hitung sisanya.",
+    "guided_practice_candidate_id": "G2-C04-002",
+    "feedback": "Gunakan penjelasan soal. Minta anak menjelaskan langkahnya sebelum memilih jawaban.",
+    "remedial_activity": "Siapkan 14 kancing, ambil 6, lalu hitung sisanya.",
+    "evidence_exclusion": "Guided practice tidak dihitung sebagai ketuntasan mandiri."
+  },
+  "G2-C05": {
+    "lesson_id": "LES-G2-C05",
+    "learning_objective": "Memahami kesetaraan dua ekspresi dan mencari nilai yang hilang.",
+    "guided_example": "7 + 3 = 6 + 4 karena kedua sisi bernilai 10.",
+    "concrete_action": "Gunakan dua piring dengan jumlah benda sama.",
+    "guided_practice_candidate_id": "G2-C05-002",
+    "feedback": "Gunakan penjelasan soal. Minta anak menjelaskan langkahnya sebelum memilih jawaban.",
+    "remedial_activity": "Gunakan dua piring dengan jumlah benda sama.",
+    "evidence_exclusion": "Guided practice tidak dihitung sebagai ketuntasan mandiri."
+  },
+  "G2-C06": {
+    "lesson_id": "LES-G2-C06",
+    "learning_objective": "Mengenali bagian sama besar, setengah dan seperempat, serta menerapkan pada benda.",
+    "guided_example": "8 potong roti dibagi rata kepada 4 anak. Setiap anak mendapat 2 potong, yaitu seperempat dari semuanya.",
+    "concrete_action": "Lipat kertas menjadi dua atau empat bagian sama besar.",
+    "guided_practice_candidate_id": "G2-C06-001",
+    "feedback": "Gunakan penjelasan soal. Minta anak menjelaskan langkahnya sebelum memilih jawaban.",
+    "remedial_activity": "Lipat kertas menjadi dua atau empat bagian sama besar.",
+    "evidence_exclusion": "Guided practice tidak dihitung sebagai ketuntasan mandiri."
+  },
+  "G2-C07": {
+    "lesson_id": "LES-G2-C07",
+    "learning_objective": "Mengenali unit pola dan melanjutkan pola berulang.",
+    "guided_example": "Merah, biru, merah, biru. Berikutnya merah.",
+    "concrete_action": "Susun benda dengan pola warna, lalu lanjutkan.",
+    "guided_practice_candidate_id": "G2-C07-002",
+    "feedback": "Gunakan penjelasan soal. Minta anak menjelaskan langkahnya sebelum memilih jawaban.",
+    "remedial_activity": "Susun benda dengan pola warna, lalu lanjutkan.",
+    "evidence_exclusion": "Guided practice tidak dihitung sebagai ketuntasan mandiri."
+  },
+  "G2-C08": {
+    "lesson_id": "LES-G2-C08",
+    "learning_objective": "Membandingkan panjang, berat, dan durasi dengan satuan sejenis.",
+    "guided_example": "Pita A sepanjang 8 klip dan pita B sepanjang 5 klip yang sama. Pita A lebih panjang.",
+    "concrete_action": "Ukur dua benda memakai klip atau balok yang ukurannya sama. Bandingkan dengan timbangan sederhana.",
+    "guided_practice_candidate_id": "G2-C08-002",
+    "feedback": "Gunakan penjelasan soal. Minta anak menjelaskan langkahnya sebelum memilih jawaban.",
+    "remedial_activity": "Ukur dua benda memakai klip atau balok yang ukurannya sama. Bandingkan dengan timbangan sederhana.",
+    "evidence_exclusion": "Guided practice tidak dihitung sebagai ketuntasan mandiri."
+  },
+  "G2-C09": {
+    "lesson_id": "LES-G2-C09",
+    "learning_objective": "Membedakan bangun datar dan ruang, mengenali ciri, serta komposisi sederhana.",
+    "guided_example": "Bola menyerupai bentuk bola; kotak sepatu menyerupai balok. Segitiga memiliki 3 sisi lurus.",
+    "concrete_action": "Cari bentuk pada benda sekitar. Susun dua segitiga kertas menjadi bentuk lain.",
+    "guided_practice_candidate_id": "G2-C09-001",
+    "feedback": "Gunakan penjelasan soal. Minta anak menjelaskan langkahnya sebelum memilih jawaban.",
+    "remedial_activity": "Cari bentuk pada benda sekitar. Susun dua segitiga kertas menjadi bentuk lain.",
+    "evidence_exclusion": "Guided practice tidak dihitung sebagai ketuntasan mandiri."
+  },
+  "G2-C10": {
+    "lesson_id": "LES-G2-C10",
+    "learning_objective": "Menentukan posisi relatif dari acuan dan arah pandang yang sama.",
+    "guided_example": "Buku di atas meja berarti meja berada di bawah buku.",
+    "concrete_action": "Letakkan pensil di kiri buku, lalu tukar posisi.",
+    "guided_practice_candidate_id": "G2-C10-001",
+    "feedback": "Gunakan penjelasan soal. Minta anak menjelaskan langkahnya sebelum memilih jawaban.",
+    "remedial_activity": "Letakkan pensil di kiri buku, lalu tukar posisi.",
+    "evidence_exclusion": "Guided practice tidak dihitung sebagai ketuntasan mandiri."
+  },
+  "G2-C11": {
+    "lesson_id": "LES-G2-C11",
+    "learning_objective": "Membaca, membandingkan, menjumlahkan dan mencari selisih data sederhana.",
+    "guided_example": "Apel 4, jeruk 6, pisang 3. Jeruk paling banyak.",
+    "concrete_action": "Kelompokkan benda menurut warna lalu catat jumlah tiap warna dengan turus.",
+    "guided_practice_candidate_id": "G2-C11-002",
+    "feedback": "Gunakan penjelasan soal. Minta anak menjelaskan langkahnya sebelum memilih jawaban.",
+    "remedial_activity": "Kelompokkan benda menurut warna lalu catat jumlah tiap warna dengan turus.",
+    "evidence_exclusion": "Guided practice tidak dihitung sebagai ketuntasan mandiri."
+  },
+  "G5-C01": {
+    "lesson_id": "LES-G5-C01",
+    "learning_objective": "Menyusun, mengurai, membandingkan dan mengurutkan bilangan sampai 1.000.000.",
+    "guided_example": "305.200 = 300.000 + 5.000 + 200.",
+    "concrete_action": "Susun kartu nilai tempat dan bandingkan dua bilangan.",
+    "guided_practice_candidate_id": "G5-C01-002",
+    "feedback": "Gunakan penjelasan soal. Minta anak menjelaskan langkahnya sebelum memilih jawaban.",
+    "remedial_activity": "Susun kartu nilai tempat dan bandingkan dua bilangan.",
+    "evidence_exclusion": "Guided practice tidak dihitung sebagai ketuntasan mandiri."
+  },
+  "G5-C02": {
+    "lesson_id": "LES-G5-C02",
+    "learning_objective": "Menjumlahkan dan mengurangi bilangan besar dengan nilai tempat.",
+    "guided_example": "12.450 + 7.380 = 19.830.",
+    "concrete_action": "Uraikan kedua bilangan lalu hitung per nilai tempat.",
+    "guided_practice_candidate_id": "G5-C02-002",
+    "feedback": "Gunakan penjelasan soal. Minta anak menjelaskan langkahnya sebelum memilih jawaban.",
+    "remedial_activity": "Uraikan kedua bilangan lalu hitung per nilai tempat.",
+    "evidence_exclusion": "Guided practice tidak dihitung sebagai ketuntasan mandiri."
+  },
+  "G5-C03": {
+    "lesson_id": "LES-G5-C03",
+    "learning_objective": "Mengalikan dan membagi bilangan melalui strategi kelompok atau nilai tempat.",
+    "guided_example": "240 × 12 = 2.400 + 480 = 2.880. Sebaliknya 2.880 ÷ 12 = 240.",
+    "concrete_action": "Pecah pengali menjadi puluhan dan satuan. Periksa pembagian dengan perkalian.",
+    "guided_practice_candidate_id": "G5-C03-002",
+    "feedback": "Gunakan penjelasan soal. Minta anak menjelaskan langkahnya sebelum memilih jawaban.",
+    "remedial_activity": "Pecah pengali menjadi puluhan dan satuan. Periksa pembagian dengan perkalian.",
+    "evidence_exclusion": "Guided practice tidak dihitung sebagai ketuntasan mandiri."
+  },
+  "G5-C04": {
+    "lesson_id": "LES-G5-C04",
+    "learning_objective": "Menghitung total, kembalian, sisa anggaran, dan perbandingan harga.",
+    "guided_example": "Bayar Rp20.000 untuk barang Rp13.500. Kembalian Rp6.500.",
+    "concrete_action": "Bermain toko dengan uang kertas tiruan dan daftar harga.",
+    "guided_practice_candidate_id": "G5-C04-002",
+    "feedback": "Gunakan penjelasan soal. Minta anak menjelaskan langkahnya sebelum memilih jawaban.",
+    "remedial_activity": "Bermain toko dengan uang kertas tiruan dan daftar harga.",
+    "evidence_exclusion": "Guided practice tidak dihitung sebagai ketuntasan mandiri."
+  },
+  "G5-C05": {
+    "lesson_id": "LES-G5-C05",
+    "learning_objective": "Menentukan KPK dan FPB serta memilih penerapannya dalam konteks.",
+    "guided_example": "KPK 6 dan 8 = 24. FPB 6 dan 8 = 2.",
+    "concrete_action": "Tulis kelipatan atau daftar faktor kedua bilangan, lalu bandingkan.",
+    "guided_practice_candidate_id": "G5-C05-002",
+    "feedback": "Gunakan penjelasan soal. Minta anak menjelaskan langkahnya sebelum memilih jawaban.",
+    "remedial_activity": "Tulis kelipatan atau daftar faktor kedua bilangan, lalu bandingkan.",
+    "evidence_exclusion": "Guided practice tidak dihitung sebagai ketuntasan mandiri."
+  },
+  "G5-C06": {
+    "lesson_id": "LES-G5-C06",
+    "learning_objective": "Membandingkan dan mengurutkan pecahan biasa dan campuran.",
+    "guided_example": "2/3 = 4/6, sehingga 2/3 lebih besar dari 1/2 = 3/6.",
+    "concrete_action": "Gunakan potongan kertas dengan ukuran keseluruhan yang sama.",
+    "guided_practice_candidate_id": "G5-C06-002",
+    "feedback": "Gunakan penjelasan soal. Minta anak menjelaskan langkahnya sebelum memilih jawaban.",
+    "remedial_activity": "Gunakan potongan kertas dengan ukuran keseluruhan yang sama.",
+    "evidence_exclusion": "Guided practice tidak dihitung sebagai ketuntasan mandiri."
+  },
+  "G5-C07": {
+    "lesson_id": "LES-G5-C07",
+    "learning_objective": "Menjumlahkan dan mengurangi pecahan dengan penyebut berbeda dalam konteks.",
+    "guided_example": "1/2 + 1/4 = 2/4 + 1/4 = 3/4.",
+    "concrete_action": "Gambar dua batang pecahan dengan panjang sama dan beri sekat yang sama.",
+    "guided_practice_candidate_id": "G5-C07-002",
+    "feedback": "Gunakan penjelasan soal. Minta anak menjelaskan langkahnya sebelum memilih jawaban.",
+    "remedial_activity": "Gambar dua batang pecahan dengan panjang sama dan beri sekat yang sama.",
+    "evidence_exclusion": "Guided practice tidak dihitung sebagai ketuntasan mandiri."
+  },
+  "G5-C08": {
+    "lesson_id": "LES-G5-C08",
+    "learning_objective": "Menghubungkan pecahan, desimal, dan persen secara dua arah.",
+    "guided_example": "1/2 = 0,5 = 50%.",
+    "concrete_action": "Warnai 50 dari 100 petak untuk melihat hubungan ketiganya.",
+    "guided_practice_candidate_id": "G5-C08-002",
+    "feedback": "Gunakan penjelasan soal. Minta anak menjelaskan langkahnya sebelum memilih jawaban.",
+    "remedial_activity": "Warnai 50 dari 100 petak untuk melihat hubungan ketiganya.",
+    "evidence_exclusion": "Guided practice tidak dihitung sebagai ketuntasan mandiri."
+  },
+  "G5-C09": {
+    "lesson_id": "LES-G5-C09",
+    "learning_objective": "Mencari nilai tak diketahui dan meneruskan pola bilangan.",
+    "guided_example": "7 × … = 63, maka bilangan yang hilang adalah 9.",
+    "concrete_action": "Periksa jawaban dengan memasukkan nilai ke persamaan awal.",
+    "guided_practice_candidate_id": "G5-C09-002",
+    "feedback": "Gunakan penjelasan soal. Minta anak menjelaskan langkahnya sebelum memilih jawaban.",
+    "remedial_activity": "Periksa jawaban dengan memasukkan nilai ke persamaan awal.",
+    "evidence_exclusion": "Guided practice tidak dihitung sebagai ketuntasan mandiri."
+  },
+  "G5-C10": {
+    "lesson_id": "LES-G5-C10",
+    "learning_objective": "Menentukan keliling bangun melalui panjang seluruh sisi.",
+    "guided_example": "Persegi panjang dengan panjang 9 cm dan lebar 4 cm memiliki keliling 2 × (9 + 4) = 26 cm.",
+    "concrete_action": "Ukur sisi-sisi buku lalu jumlahkan.",
+    "guided_practice_candidate_id": "G5-C10-002",
+    "feedback": "Gunakan penjelasan soal. Minta anak menjelaskan langkahnya sebelum memilih jawaban.",
+    "remedial_activity": "Ukur sisi-sisi buku lalu jumlahkan.",
+    "evidence_exclusion": "Guided practice tidak dihitung sebagai ketuntasan mandiri."
+  },
+  "G5-C11": {
+    "lesson_id": "LES-G5-C11",
+    "learning_objective": "Menentukan luas bangun datar dan gabungan sederhana dalam satuan persegi.",
+    "guided_example": "Segitiga dengan alas 8 cm dan tinggi 5 cm luasnya 20 cm².",
+    "concrete_action": "Potong persegi panjang sepanjang diagonal untuk melihat dua segitiga sama luas.",
+    "guided_practice_candidate_id": "G5-C11-002",
+    "feedback": "Gunakan penjelasan soal. Minta anak menjelaskan langkahnya sebelum memilih jawaban.",
+    "remedial_activity": "Potong persegi panjang sepanjang diagonal untuk melihat dua segitiga sama luas.",
+    "evidence_exclusion": "Guided practice tidak dihitung sebagai ketuntasan mandiri."
+  },
+  "G5-C12": {
+    "lesson_id": "LES-G5-C12",
+    "learning_objective": "Menghitung durasi dan mengenali jenis sudut.",
+    "guided_example": "Mulai 08.15, selesai 09.00, durasi 45 menit. Sudut 120° adalah sudut tumpul.",
+    "concrete_action": "Gunakan jam dan sudut kertas yang dilipat.",
+    "guided_practice_candidate_id": "G5-C12-002",
+    "feedback": "Gunakan penjelasan soal. Minta anak menjelaskan langkahnya sebelum memilih jawaban.",
+    "remedial_activity": "Gunakan jam dan sudut kertas yang dilipat.",
+    "evidence_exclusion": "Guided practice tidak dihitung sebagai ketuntasan mandiri."
+  },
+  "G5-C13": {
+    "lesson_id": "LES-G5-C13",
+    "learning_objective": "Mengenali ciri kubus dan balok serta menentukan posisi pada petak.",
+    "guided_example": "Dari B2 bergerak satu petak ke kanan menuju C2.",
+    "concrete_action": "Susun kubus kecil dan lihat dari depan, samping, serta atas.",
+    "guided_practice_candidate_id": "G5-C13-002",
+    "feedback": "Gunakan penjelasan soal. Minta anak menjelaskan langkahnya sebelum memilih jawaban.",
+    "remedial_activity": "Susun kubus kecil dan lihat dari depan, samping, serta atas.",
+    "evidence_exclusion": "Guided practice tidak dihitung sebagai ketuntasan mandiri."
+  },
+  "G5-C14": {
+    "lesson_id": "LES-G5-C14",
+    "learning_objective": "Membaca frekuensi, membandingkan, menjumlahkan dan menginterpretasi data.",
+    "guided_example": "Buku 8, pensil 5, penghapus 3. Jumlah barang 16.",
+    "concrete_action": "Buat tabel hasil pengamatan lalu bandingkan kategori.",
+    "guided_practice_candidate_id": "G5-C14-002",
+    "feedback": "Gunakan penjelasan soal. Minta anak menjelaskan langkahnya sebelum memilih jawaban.",
+    "remedial_activity": "Buat tabel hasil pengamatan lalu bandingkan kategori.",
+    "evidence_exclusion": "Guided practice tidak dihitung sebagai ketuntasan mandiri."
+  }
+}

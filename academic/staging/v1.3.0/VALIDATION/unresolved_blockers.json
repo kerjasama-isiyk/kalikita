@@ -1,0 +1,14 @@
+{
+  "production": "BLOCKED",
+  "count_competencies": 25,
+  "blocking": [
+    "Full source and daily metadata/engine missing",
+    "No proof of exact gradeRules and evidence tag contract",
+    "Need independent pedagogical validation, equivalence review, and exact runtime QA",
+    "Need guided lesson priority fix: lessonRegistry returns extension first with guided:false",
+    "Need update CP09.3 parity test expectation only after legitimate approval",
+    "Need full app bank/variant inventory to validate 4517 total; source patch does not contain bank",
+    "Need distinguish old optional practice events from fresh approved evaluation evidence",
+    "No unsupported visual dependency activation"
+  ]
+}

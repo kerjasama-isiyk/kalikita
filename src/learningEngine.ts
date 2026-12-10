@@ -1,5 +1,6 @@
 import {compatibleEvidence} from './contentCompatibility';
 import bank from './learning-bank.json';
+import academic from './academic-runtime.json';
 import extension from './learning-extension.json';
 import extensionDiagnostic from './extension-diagnostics.json';
 import {gradeConfig} from './grades';
@@ -10,11 +11,12 @@ export type Value=number|string|boolean;
 export type Outcome='C'|'H'|'W';
 export type Mode='diagnostic'|'practice';
 export type DiagnosticResult='verified_for_entry'|'remedial'|'practice_needed'|'unconfirmed';
-export type Visual={type:'object_count';object:string;count:number}|{type:'two_groups';object:string;group_a:number;group_b:number}|{type:'group_array';object:string;groups:number;members_per_group:number;answer_sensitive?:string;extra?:number}|{type:'number_line';terms:number[];missing_index:number}|{type:'area_model';parts:number[];multiplier:number};
+export type Visual={type:'object_count';object:string;count:number}|{type:'two_groups';object:string;group_a:number;group_b:number}|{type:'group_array';object:string;groups:number;members_per_group:number;answer_sensitive?:string;extra?:number}|{type:'number_line';terms:number[];missing_index:number}|{type:'area_model';parts:number[];multiplier:number}|{type:'bar_chart'|'data_table';labels:string[];values:number[]}|{type:'coordinate_grid';columns:number;rows:number;start:string}|{type:'solid_cube'}|{type:'fraction_bar';parts:number;shaded:number};
 export interface Question {id:string;grade:number;competency_id:string;difficulty:number;question:string;options:{option_id:string;value:Value;text:string}[]|null;accepted_answers:Value[];hints:{level:number;text:string}[];explanation:string;visual:Visual|null;mode:Mode|'variant';optional:boolean;sourceId:string;curriculum_category:string;hint3Reveal?:'explicit'|'uncertain'}
 export const staticQuestions=bank.questions as Question[];
-export const extensionQuestions=extension.questions as Question[];
-export const extensionDiagnostics=extensionDiagnostic.questions as Question[];
+const approvedCore=new Set(academic.competencies.filter(c=>c.required_for_path).map(c=>c.id));
+export const extensionQuestions=([...extension.questions,...academic.questions] as Question[]).map(q=>({...q,optional:!approvedCore.has(q.competency_id)}));
+export const extensionDiagnostics=[...extensionDiagnostic.questions,...academic.diagnostics] as Question[];
 export const questions=[...staticQuestions,...practiceVariants,...extensionQuestions,...extensionDiagnostics];
 export const policy=bank.policy;
 export const contentVersion=bank.version;

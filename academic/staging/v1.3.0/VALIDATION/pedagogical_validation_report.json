@@ -1,0 +1,28 @@
+{
+  "reference": "Kepka BSKAP 046/H/KR/2025 CP Matematika Fase A dan C; CP is phase-level, not grade-specific syllabus. See SOURCES.md.",
+  "status": "CONDITIONAL",
+  "old_bank_audit_scope": "Operation key, option validity, topic and operation coverage; not full human item-by-item certification.",
+  "new_items": "Manually authored and author-reviewed, not independent educator approval.",
+  "known_coverage_limits": {
+    "G2-C11": [
+      "Daily Engine, daily-metadata.json dan format gradeRules belum tersedia dalam patch",
+      "Persetujuan pedagogis dan klasifikasi bukti formal belum diberikan",
+      "Runtime penuh belum diuji",
+      "Interpretasi diagram/piktogram/tabel autentik perlu renderer; bank sekarang berbasis teks."
+    ],
+    "G5-C13": [
+      "Daily Engine, daily-metadata.json dan format gradeRules belum tersedia dalam patch",
+      "Persetujuan pedagogis dan klasifikasi bukti formal belum diberikan",
+      "Runtime penuh belum diuji",
+      "Komposisi/dekomposisi dan jaring-jaring bangun ruang memerlukan desain visual dan pengujian renderer bila ditambahkan."
+    ],
+    "G5-C14": [
+      "Daily Engine, daily-metadata.json dan format gradeRules belum tersedia dalam patch",
+      "Persetujuan pedagogis dan klasifikasi bukti formal belum diberikan",
+      "Runtime penuh belum diuji",
+      "Interpretasi diagram/piktogram/tabel autentik perlu renderer; bank sekarang berbasis teks."
+    ]
+  },
+  "required_evidence_types": "candidate tags; not approved runtime enum",
+  "policy": "No lowering standards; no automatic mastery from XP, practice, or diagnostic."
+}

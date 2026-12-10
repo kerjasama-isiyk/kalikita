@@ -1,0 +1,25 @@
+{
+  "source_zip_integrity": "PASS",
+  "old_operation_keys_checked": 462,
+  "old_issues": [],
+  "new_exchange_questions_schema_valid": 76,
+  "competency_exchange_schema_valid": 25,
+  "ids_unique": true,
+  "old_ids_preserved": true,
+  "dag_check": "PASS",
+  "runtime_schema_full": "NOT_RUN",
+  "new_manual_semantic_review": "author checked; independent review pending",
+  "source_files_missing": [
+    "src/daily-metadata.json",
+    "src/dailyContent.ts",
+    "src/dailyEngine.ts",
+    "src/dailyStore.ts",
+    "src/competencyMap.ts",
+    "src/competency-map.json",
+    "src/learning-bank.json",
+    "src/learning-extension.json",
+    "src/extension-diagnostics.json",
+    "src/contentCompatibility.ts",
+    "src/practiceVariants.ts"
+  ]
+}

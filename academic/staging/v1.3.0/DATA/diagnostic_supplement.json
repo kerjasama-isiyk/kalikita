@@ -1,0 +1,1577 @@
+[
+  {
+    "id": "AP-G2-C06-D01",
+    "grade": 2,
+    "domain_id": "bilangan",
+    "competency_id": "G2-C06",
+    "level": 6,
+    "difficulty": 1,
+    "curriculum_category": "wajib",
+    "question_type": "pilihan_ganda",
+    "question": "Roti dibagi menjadi dua bagian sama besar. Satu bagian disebut apa?",
+    "spoken_text": "Roti dibagi menjadi dua bagian sama besar. Satu bagian disebut apa?",
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "setengah",
+        "text": "setengah"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "seperempat",
+        "text": "seperempat"
+      },
+      {
+        "option_id": "opt-3",
+        "value": "satu utuh",
+        "text": "satu utuh"
+      }
+    ],
+    "correct_answer": "setengah",
+    "accepted_answers": [
+      "setengah"
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Perhatikan apakah semua bagian sama besar."
+      },
+      {
+        "level": 2,
+        "text": "Bayangkan membagi satu benda atau kelompok secara adil."
+      },
+      {
+        "level": 3,
+        "text": "Hitung banyak bagian yang sama besar, bukan ukuran gambarnya."
+      }
+    ],
+    "explanation": "Satu dari dua bagian sama besar disebut setengah.",
+    "visual": null,
+    "fact_ids": [],
+    "misconception_tags": [],
+    "prerequisite_ids": [],
+    "source_refs": [
+      "SRC-CP046-2025"
+    ],
+    "schema_version": "1.0.0",
+    "recall_fact_id": null,
+    "provenance": {
+      "author": "KaliKita Academic Parity",
+      "source_id": "AP-G2-C06-D01"
+    },
+    "candidate_extension": true,
+    "is_diagnostic": true,
+    "diagnostic_purpose": "Pemetaan awal, bukan bukti ketuntasan.",
+    "source_question_id": "AP-G2-C06-D01"
+  },
+  {
+    "id": "AP-G2-C06-D02",
+    "grade": 2,
+    "domain_id": "bilangan",
+    "competency_id": "G2-C06",
+    "level": 6,
+    "difficulty": 1,
+    "curriculum_category": "wajib",
+    "question_type": "pilihan_ganda",
+    "question": "Kertas dibagi menjadi empat bagian sama besar. Satu bagian disebut apa?",
+    "spoken_text": "Kertas dibagi menjadi empat bagian sama besar. Satu bagian disebut apa?",
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "seperempat",
+        "text": "seperempat"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "setengah",
+        "text": "setengah"
+      },
+      {
+        "option_id": "opt-3",
+        "value": "satu utuh",
+        "text": "satu utuh"
+      }
+    ],
+    "correct_answer": "seperempat",
+    "accepted_answers": [
+      "seperempat"
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Perhatikan apakah semua bagian sama besar."
+      },
+      {
+        "level": 2,
+        "text": "Bayangkan membagi satu benda atau kelompok secara adil."
+      },
+      {
+        "level": 3,
+        "text": "Hitung banyak bagian yang sama besar, bukan ukuran gambarnya."
+      }
+    ],
+    "explanation": "Satu dari empat bagian sama besar disebut seperempat.",
+    "visual": null,
+    "fact_ids": [],
+    "misconception_tags": [],
+    "prerequisite_ids": [],
+    "source_refs": [
+      "SRC-CP046-2025"
+    ],
+    "schema_version": "1.0.0",
+    "recall_fact_id": null,
+    "provenance": {
+      "author": "KaliKita Academic Parity",
+      "source_id": "AP-G2-C06-D02"
+    },
+    "candidate_extension": true,
+    "is_diagnostic": true,
+    "diagnostic_purpose": "Pemetaan awal, bukan bukti ketuntasan.",
+    "source_question_id": "AP-G2-C06-D02"
+  },
+  {
+    "id": "AP-G2-C06-D03",
+    "grade": 2,
+    "domain_id": "bilangan",
+    "competency_id": "G2-C06",
+    "level": 6,
+    "difficulty": 2,
+    "curriculum_category": "wajib",
+    "question_type": "pilihan_ganda",
+    "question": "Dua potong kue berbeda ukuran. Apakah masing-masing pasti setengah dari kue?",
+    "spoken_text": "Dua potong kue berbeda ukuran. Apakah masing-masing pasti setengah dari kue?",
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "ya",
+        "text": "ya"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "tidak",
+        "text": "tidak"
+      }
+    ],
+    "correct_answer": "tidak",
+    "accepted_answers": [
+      "tidak"
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Perhatikan apakah semua bagian sama besar."
+      },
+      {
+        "level": 2,
+        "text": "Bayangkan membagi satu benda atau kelompok secara adil."
+      },
+      {
+        "level": 3,
+        "text": "Hitung banyak bagian yang sama besar, bukan ukuran gambarnya."
+      }
+    ],
+    "explanation": "Setengah harus berasal dari dua bagian sama besar.",
+    "visual": null,
+    "fact_ids": [],
+    "misconception_tags": [],
+    "prerequisite_ids": [],
+    "source_refs": [
+      "SRC-CP046-2025"
+    ],
+    "schema_version": "1.0.0",
+    "recall_fact_id": null,
+    "provenance": {
+      "author": "KaliKita Academic Parity",
+      "source_id": "AP-G2-C06-D03"
+    },
+    "candidate_extension": true,
+    "is_diagnostic": true,
+    "diagnostic_purpose": "Pemetaan awal, bukan bukti ketuntasan.",
+    "source_question_id": "AP-G2-C06-D03"
+  },
+  {
+    "id": "AP-G2-C06-D04",
+    "grade": 2,
+    "domain_id": "bilangan",
+    "competency_id": "G2-C06",
+    "level": 6,
+    "difficulty": 2,
+    "curriculum_category": "wajib",
+    "question_type": "pilihan_ganda",
+    "question": "Separuh isi kantong adalah 4 kelereng. Berapa kelereng isi kantong semula?",
+    "spoken_text": "Separuh isi kantong adalah 4 kelereng. Berapa kelereng isi kantong semula?",
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": 8,
+        "text": "8"
+      },
+      {
+        "option_id": "opt-2",
+        "value": 4,
+        "text": "4"
+      },
+      {
+        "option_id": "opt-3",
+        "value": 12,
+        "text": "12"
+      },
+      {
+        "option_id": "opt-4",
+        "value": 2,
+        "text": "2"
+      }
+    ],
+    "correct_answer": 8,
+    "accepted_answers": [
+      8
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Perhatikan apakah semua bagian sama besar."
+      },
+      {
+        "level": 2,
+        "text": "Bayangkan membagi satu benda atau kelompok secara adil."
+      },
+      {
+        "level": 3,
+        "text": "Hitung banyak bagian yang sama besar, bukan ukuran gambarnya."
+      }
+    ],
+    "explanation": "Dua kelompok berisi 4 menjadi 8 kelereng.",
+    "visual": null,
+    "fact_ids": [],
+    "misconception_tags": [],
+    "prerequisite_ids": [],
+    "source_refs": [
+      "SRC-CP046-2025"
+    ],
+    "schema_version": "1.0.0",
+    "recall_fact_id": null,
+    "provenance": {
+      "author": "KaliKita Academic Parity",
+      "source_id": "AP-G2-C06-D04"
+    },
+    "candidate_extension": true,
+    "is_diagnostic": true,
+    "diagnostic_purpose": "Pemetaan awal, bukan bukti ketuntasan.",
+    "source_question_id": "AP-G2-C06-D04"
+  },
+  {
+    "id": "AP-G2-C06-D05",
+    "grade": 2,
+    "domain_id": "bilangan",
+    "competency_id": "G2-C06",
+    "level": 6,
+    "difficulty": 2,
+    "curriculum_category": "wajib",
+    "question_type": "pilihan_ganda",
+    "question": "Empat anak berbagi 12 stiker sama banyak. Satu anak memperoleh bagian apa dari semua stiker?",
+    "spoken_text": "Empat anak berbagi 12 stiker sama banyak. Satu anak memperoleh bagian apa dari semua stiker?",
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "seperempat",
+        "text": "seperempat"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "setengah",
+        "text": "setengah"
+      },
+      {
+        "option_id": "opt-3",
+        "value": "satu utuh",
+        "text": "satu utuh"
+      }
+    ],
+    "correct_answer": "seperempat",
+    "accepted_answers": [
+      "seperempat"
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Perhatikan apakah semua bagian sama besar."
+      },
+      {
+        "level": 2,
+        "text": "Bayangkan membagi satu benda atau kelompok secara adil."
+      },
+      {
+        "level": 3,
+        "text": "Hitung banyak bagian yang sama besar, bukan ukuran gambarnya."
+      }
+    ],
+    "explanation": "Setiap anak memperoleh satu dari empat kelompok sama banyak.",
+    "visual": null,
+    "fact_ids": [],
+    "misconception_tags": [],
+    "prerequisite_ids": [],
+    "source_refs": [
+      "SRC-CP046-2025"
+    ],
+    "schema_version": "1.0.0",
+    "recall_fact_id": null,
+    "provenance": {
+      "author": "KaliKita Academic Parity",
+      "source_id": "AP-G2-C06-D05"
+    },
+    "candidate_extension": true,
+    "is_diagnostic": true,
+    "diagnostic_purpose": "Pemetaan awal, bukan bukti ketuntasan.",
+    "source_question_id": "AP-G2-C06-D05"
+  },
+  {
+    "id": "AP-G2-C06-D06",
+    "grade": 2,
+    "domain_id": "bilangan",
+    "competency_id": "G2-C06",
+    "level": 6,
+    "difficulty": 3,
+    "curriculum_category": "wajib",
+    "question_type": "pilihan_ganda",
+    "question": "Dua roti sama besar. Rani mendapat setengah roti, Bima mendapat seperempat roti. Siapa mendapat lebih banyak?",
+    "spoken_text": "Dua roti sama besar. Rani mendapat setengah roti, Bima mendapat seperempat roti. Siapa mendapat lebih banyak?",
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "Rani",
+        "text": "Rani"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "sama banyak",
+        "text": "sama banyak"
+      },
+      {
+        "option_id": "opt-3",
+        "value": "Bima",
+        "text": "Bima"
+      }
+    ],
+    "correct_answer": "Rani",
+    "accepted_answers": [
+      "Rani"
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Perhatikan apakah semua bagian sama besar."
+      },
+      {
+        "level": 2,
+        "text": "Bayangkan membagi satu benda atau kelompok secara adil."
+      },
+      {
+        "level": 3,
+        "text": "Hitung banyak bagian yang sama besar, bukan ukuran gambarnya."
+      }
+    ],
+    "explanation": "Setengah lebih besar daripada seperempat jika ukuran utuh sama.",
+    "visual": null,
+    "fact_ids": [],
+    "misconception_tags": [],
+    "prerequisite_ids": [],
+    "source_refs": [
+      "SRC-CP046-2025"
+    ],
+    "schema_version": "1.0.0",
+    "recall_fact_id": null,
+    "provenance": {
+      "author": "KaliKita Academic Parity",
+      "source_id": "AP-G2-C06-D06"
+    },
+    "candidate_extension": true,
+    "is_diagnostic": true,
+    "diagnostic_purpose": "Pemetaan awal, bukan bukti ketuntasan.",
+    "source_question_id": "AP-G2-C06-D06"
+  },
+  {
+    "id": "AP-G2-C06-D07",
+    "grade": 2,
+    "domain_id": "bilangan",
+    "competency_id": "G2-C06",
+    "level": 6,
+    "difficulty": 3,
+    "curriculum_category": "wajib",
+    "question_type": "pilihan_ganda",
+    "question": "Seperempat jumlah pensil adalah 2 batang. Berapa jumlah pensil seluruhnya?",
+    "spoken_text": "Seperempat jumlah pensil adalah 2 batang. Berapa jumlah pensil seluruhnya?",
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": 6,
+        "text": "6"
+      },
+      {
+        "option_id": "opt-2",
+        "value": 8,
+        "text": "8"
+      },
+      {
+        "option_id": "opt-3",
+        "value": 4,
+        "text": "4"
+      },
+      {
+        "option_id": "opt-4",
+        "value": 10,
+        "text": "10"
+      }
+    ],
+    "correct_answer": 8,
+    "accepted_answers": [
+      8
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Perhatikan apakah semua bagian sama besar."
+      },
+      {
+        "level": 2,
+        "text": "Bayangkan membagi satu benda atau kelompok secara adil."
+      },
+      {
+        "level": 3,
+        "text": "Hitung banyak bagian yang sama besar, bukan ukuran gambarnya."
+      }
+    ],
+    "explanation": "Ada empat kelompok sama banyak, masing-masing 2 pensil.",
+    "visual": null,
+    "fact_ids": [],
+    "misconception_tags": [],
+    "prerequisite_ids": [],
+    "source_refs": [
+      "SRC-CP046-2025"
+    ],
+    "schema_version": "1.0.0",
+    "recall_fact_id": null,
+    "provenance": {
+      "author": "KaliKita Academic Parity",
+      "source_id": "AP-G2-C06-D07"
+    },
+    "candidate_extension": true,
+    "is_diagnostic": true,
+    "diagnostic_purpose": "Pemetaan awal, bukan bukti ketuntasan.",
+    "source_question_id": "AP-G2-C06-D07"
+  },
+  {
+    "id": "AP-G2-C06-D08",
+    "grade": 2,
+    "domain_id": "bilangan",
+    "competency_id": "G2-C06",
+    "level": 6,
+    "difficulty": 3,
+    "curriculum_category": "wajib",
+    "question_type": "pilihan_ganda",
+    "question": "Kue dipotong menjadi empat bagian sama besar. Dua potong sama dengan bagian apa?",
+    "spoken_text": "Kue dipotong menjadi empat bagian sama besar. Dua potong sama dengan bagian apa?",
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "seperempat",
+        "text": "seperempat"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "setengah",
+        "text": "setengah"
+      },
+      {
+        "option_id": "opt-3",
+        "value": "satu utuh",
+        "text": "satu utuh"
+      }
+    ],
+    "correct_answer": "setengah",
+    "accepted_answers": [
+      "setengah"
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Perhatikan apakah semua bagian sama besar."
+      },
+      {
+        "level": 2,
+        "text": "Bayangkan membagi satu benda atau kelompok secara adil."
+      },
+      {
+        "level": 3,
+        "text": "Hitung banyak bagian yang sama besar, bukan ukuran gambarnya."
+      }
+    ],
+    "explanation": "Dua dari empat bagian sama besar adalah setengah.",
+    "visual": null,
+    "fact_ids": [],
+    "misconception_tags": [],
+    "prerequisite_ids": [],
+    "source_refs": [
+      "SRC-CP046-2025"
+    ],
+    "schema_version": "1.0.0",
+    "recall_fact_id": null,
+    "provenance": {
+      "author": "KaliKita Academic Parity",
+      "source_id": "AP-G2-C06-D08"
+    },
+    "candidate_extension": true,
+    "is_diagnostic": true,
+    "diagnostic_purpose": "Pemetaan awal, bukan bukti ketuntasan.",
+    "source_question_id": "AP-G2-C06-D08"
+  },
+  {
+    "id": "AP-G2-C09-D01",
+    "grade": 2,
+    "domain_id": "geometri",
+    "competency_id": "G2-C09",
+    "level": 9,
+    "difficulty": 1,
+    "curriculum_category": "wajib",
+    "question_type": "pilihan_ganda",
+    "question": "Manakah yang merupakan bangun datar?",
+    "spoken_text": "Manakah yang merupakan bangun datar?",
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "persegi",
+        "text": "persegi"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "bola",
+        "text": "bola"
+      },
+      {
+        "option_id": "opt-3",
+        "value": "kubus",
+        "text": "kubus"
+      }
+    ],
+    "correct_answer": "persegi",
+    "accepted_answers": [
+      "persegi"
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Bayangkan bentuk bendanya."
+      },
+      {
+        "level": 2,
+        "text": "Perhatikan sisi, sudut, atau permukaan bangun."
+      },
+      {
+        "level": 3,
+        "text": "Bandingkan ciri yang diminta dengan pilihan."
+      }
+    ],
+    "explanation": "Persegi merupakan bidang datar.",
+    "visual": null,
+    "fact_ids": [],
+    "misconception_tags": [],
+    "prerequisite_ids": [],
+    "source_refs": [
+      "SRC-CP046-2025"
+    ],
+    "schema_version": "1.0.0",
+    "recall_fact_id": null,
+    "provenance": {
+      "author": "KaliKita Academic Parity",
+      "source_id": "AP-G2-C09-D01"
+    },
+    "candidate_extension": true,
+    "is_diagnostic": true,
+    "diagnostic_purpose": "Pemetaan awal, bukan bukti ketuntasan.",
+    "source_question_id": "AP-G2-C09-D01"
+  },
+  {
+    "id": "AP-G2-C09-D02",
+    "grade": 2,
+    "domain_id": "geometri",
+    "competency_id": "G2-C09",
+    "level": 9,
+    "difficulty": 1,
+    "curriculum_category": "wajib",
+    "question_type": "pilihan_ganda",
+    "question": "Manakah yang merupakan bangun ruang?",
+    "spoken_text": "Manakah yang merupakan bangun ruang?",
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "lingkaran",
+        "text": "lingkaran"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "balok",
+        "text": "balok"
+      },
+      {
+        "option_id": "opt-3",
+        "value": "segitiga",
+        "text": "segitiga"
+      }
+    ],
+    "correct_answer": "balok",
+    "accepted_answers": [
+      "balok"
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Bayangkan bentuk bendanya."
+      },
+      {
+        "level": 2,
+        "text": "Perhatikan sisi, sudut, atau permukaan bangun."
+      },
+      {
+        "level": 3,
+        "text": "Bandingkan ciri yang diminta dengan pilihan."
+      }
+    ],
+    "explanation": "Balok menempati ruang.",
+    "visual": null,
+    "fact_ids": [],
+    "misconception_tags": [],
+    "prerequisite_ids": [],
+    "source_refs": [
+      "SRC-CP046-2025"
+    ],
+    "schema_version": "1.0.0",
+    "recall_fact_id": null,
+    "provenance": {
+      "author": "KaliKita Academic Parity",
+      "source_id": "AP-G2-C09-D02"
+    },
+    "candidate_extension": true,
+    "is_diagnostic": true,
+    "diagnostic_purpose": "Pemetaan awal, bukan bukti ketuntasan.",
+    "source_question_id": "AP-G2-C09-D02"
+  },
+  {
+    "id": "AP-G2-C09-D03",
+    "grade": 2,
+    "domain_id": "geometri",
+    "competency_id": "G2-C09",
+    "level": 9,
+    "difficulty": 1,
+    "curriculum_category": "wajib",
+    "question_type": "pilihan_ganda",
+    "question": "Kaleng minuman berbentuk seperti apa?",
+    "spoken_text": "Kaleng minuman berbentuk seperti apa?",
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "kerucut",
+        "text": "kerucut"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "tabung",
+        "text": "tabung"
+      },
+      {
+        "option_id": "opt-3",
+        "value": "kubus",
+        "text": "kubus"
+      },
+      {
+        "option_id": "opt-4",
+        "value": "bola",
+        "text": "bola"
+      }
+    ],
+    "correct_answer": "tabung",
+    "accepted_answers": [
+      "tabung"
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Bayangkan bentuk bendanya."
+      },
+      {
+        "level": 2,
+        "text": "Perhatikan sisi, sudut, atau permukaan bangun."
+      },
+      {
+        "level": 3,
+        "text": "Bandingkan ciri yang diminta dengan pilihan."
+      }
+    ],
+    "explanation": "Kaleng memiliki bentuk tabung.",
+    "visual": null,
+    "fact_ids": [],
+    "misconception_tags": [],
+    "prerequisite_ids": [],
+    "source_refs": [
+      "SRC-CP046-2025"
+    ],
+    "schema_version": "1.0.0",
+    "recall_fact_id": null,
+    "provenance": {
+      "author": "KaliKita Academic Parity",
+      "source_id": "AP-G2-C09-D03"
+    },
+    "candidate_extension": true,
+    "is_diagnostic": true,
+    "diagnostic_purpose": "Pemetaan awal, bukan bukti ketuntasan.",
+    "source_question_id": "AP-G2-C09-D03"
+  },
+  {
+    "id": "AP-G2-C09-D04",
+    "grade": 2,
+    "domain_id": "geometri",
+    "competency_id": "G2-C09",
+    "level": 9,
+    "difficulty": 2,
+    "curriculum_category": "wajib",
+    "question_type": "pilihan_ganda",
+    "question": "Bangun ruang mana yang dapat menggelinding ke berbagai arah tanpa sisi datar?",
+    "spoken_text": "Bangun ruang mana yang dapat menggelinding ke berbagai arah tanpa sisi datar?",
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "balok",
+        "text": "balok"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "bola",
+        "text": "bola"
+      },
+      {
+        "option_id": "opt-3",
+        "value": "kubus",
+        "text": "kubus"
+      }
+    ],
+    "correct_answer": "bola",
+    "accepted_answers": [
+      "bola"
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Bayangkan bentuk bendanya."
+      },
+      {
+        "level": 2,
+        "text": "Perhatikan sisi, sudut, atau permukaan bangun."
+      },
+      {
+        "level": 3,
+        "text": "Bandingkan ciri yang diminta dengan pilihan."
+      }
+    ],
+    "explanation": "Bola memiliki permukaan melengkung dan tidak memiliki sisi datar.",
+    "visual": null,
+    "fact_ids": [],
+    "misconception_tags": [],
+    "prerequisite_ids": [],
+    "source_refs": [
+      "SRC-CP046-2025"
+    ],
+    "schema_version": "1.0.0",
+    "recall_fact_id": null,
+    "provenance": {
+      "author": "KaliKita Academic Parity",
+      "source_id": "AP-G2-C09-D04"
+    },
+    "candidate_extension": true,
+    "is_diagnostic": true,
+    "diagnostic_purpose": "Pemetaan awal, bukan bukti ketuntasan.",
+    "source_question_id": "AP-G2-C09-D04"
+  },
+  {
+    "id": "AP-G2-C09-D05",
+    "grade": 2,
+    "domain_id": "geometri",
+    "competency_id": "G2-C09",
+    "level": 9,
+    "difficulty": 2,
+    "curriculum_category": "wajib",
+    "question_type": "pilihan_ganda",
+    "question": "Berapa sudut pada sebuah persegi panjang?",
+    "spoken_text": "Berapa sudut pada sebuah persegi panjang?",
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": 5,
+        "text": "5"
+      },
+      {
+        "option_id": "opt-2",
+        "value": 2,
+        "text": "2"
+      },
+      {
+        "option_id": "opt-3",
+        "value": 3,
+        "text": "3"
+      },
+      {
+        "option_id": "opt-4",
+        "value": 4,
+        "text": "4"
+      }
+    ],
+    "correct_answer": 4,
+    "accepted_answers": [
+      4
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Bayangkan bentuk bendanya."
+      },
+      {
+        "level": 2,
+        "text": "Perhatikan sisi, sudut, atau permukaan bangun."
+      },
+      {
+        "level": 3,
+        "text": "Bandingkan ciri yang diminta dengan pilihan."
+      }
+    ],
+    "explanation": "Persegi panjang memiliki empat sudut.",
+    "visual": null,
+    "fact_ids": [],
+    "misconception_tags": [],
+    "prerequisite_ids": [],
+    "source_refs": [
+      "SRC-CP046-2025"
+    ],
+    "schema_version": "1.0.0",
+    "recall_fact_id": null,
+    "provenance": {
+      "author": "KaliKita Academic Parity",
+      "source_id": "AP-G2-C09-D05"
+    },
+    "candidate_extension": true,
+    "is_diagnostic": true,
+    "diagnostic_purpose": "Pemetaan awal, bukan bukti ketuntasan.",
+    "source_question_id": "AP-G2-C09-D05"
+  },
+  {
+    "id": "AP-G2-C09-D06",
+    "grade": 2,
+    "domain_id": "geometri",
+    "competency_id": "G2-C09",
+    "level": 9,
+    "difficulty": 2,
+    "curriculum_category": "wajib",
+    "question_type": "pilihan_ganda",
+    "question": "Manakah yang memiliki lebih banyak sisi lurus: segitiga atau persegi panjang?",
+    "spoken_text": "Manakah yang memiliki lebih banyak sisi lurus: segitiga atau persegi panjang?",
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "sama banyak",
+        "text": "sama banyak"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "persegi panjang",
+        "text": "persegi panjang"
+      },
+      {
+        "option_id": "opt-3",
+        "value": "segitiga",
+        "text": "segitiga"
+      }
+    ],
+    "correct_answer": "persegi panjang",
+    "accepted_answers": [
+      "persegi panjang"
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Bayangkan bentuk bendanya."
+      },
+      {
+        "level": 2,
+        "text": "Perhatikan sisi, sudut, atau permukaan bangun."
+      },
+      {
+        "level": 3,
+        "text": "Bandingkan ciri yang diminta dengan pilihan."
+      }
+    ],
+    "explanation": "Persegi panjang memiliki empat sisi, segitiga tiga sisi.",
+    "visual": null,
+    "fact_ids": [],
+    "misconception_tags": [],
+    "prerequisite_ids": [],
+    "source_refs": [
+      "SRC-CP046-2025"
+    ],
+    "schema_version": "1.0.0",
+    "recall_fact_id": null,
+    "provenance": {
+      "author": "KaliKita Academic Parity",
+      "source_id": "AP-G2-C09-D06"
+    },
+    "candidate_extension": true,
+    "is_diagnostic": true,
+    "diagnostic_purpose": "Pemetaan awal, bukan bukti ketuntasan.",
+    "source_question_id": "AP-G2-C09-D06"
+  },
+  {
+    "id": "AP-G2-C09-D07",
+    "grade": 2,
+    "domain_id": "geometri",
+    "competency_id": "G2-C09",
+    "level": 9,
+    "difficulty": 3,
+    "curriculum_category": "wajib",
+    "question_type": "pilihan_ganda",
+    "question": "Persegi dipotong dari satu sudut ke sudut yang berseberangan. Terbentuk dua bangun apa?",
+    "spoken_text": "Persegi dipotong dari satu sudut ke sudut yang berseberangan. Terbentuk dua bangun apa?",
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "persegi panjang",
+        "text": "persegi panjang"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "lingkaran",
+        "text": "lingkaran"
+      },
+      {
+        "option_id": "opt-3",
+        "value": "segitiga",
+        "text": "segitiga"
+      }
+    ],
+    "correct_answer": "segitiga",
+    "accepted_answers": [
+      "segitiga"
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Bayangkan bentuk bendanya."
+      },
+      {
+        "level": 2,
+        "text": "Perhatikan sisi, sudut, atau permukaan bangun."
+      },
+      {
+        "level": 3,
+        "text": "Bandingkan ciri yang diminta dengan pilihan."
+      }
+    ],
+    "explanation": "Potongan diagonal membentuk dua segitiga.",
+    "visual": null,
+    "fact_ids": [],
+    "misconception_tags": [],
+    "prerequisite_ids": [],
+    "source_refs": [
+      "SRC-CP046-2025"
+    ],
+    "schema_version": "1.0.0",
+    "recall_fact_id": null,
+    "provenance": {
+      "author": "KaliKita Academic Parity",
+      "source_id": "AP-G2-C09-D07"
+    },
+    "candidate_extension": true,
+    "is_diagnostic": true,
+    "diagnostic_purpose": "Pemetaan awal, bukan bukti ketuntasan.",
+    "source_question_id": "AP-G2-C09-D07"
+  },
+  {
+    "id": "AP-G2-C09-D08",
+    "grade": 2,
+    "domain_id": "geometri",
+    "competency_id": "G2-C09",
+    "level": 9,
+    "difficulty": 3,
+    "curriculum_category": "wajib",
+    "question_type": "pilihan_ganda",
+    "question": "Apa ciri yang sama pada persegi dan persegi panjang?",
+    "spoken_text": "Apa ciri yang sama pada persegi dan persegi panjang?",
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "keduanya memiliki tiga sisi",
+        "text": "keduanya memiliki tiga sisi"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "keduanya tidak punya sudut",
+        "text": "keduanya tidak punya sudut"
+      },
+      {
+        "option_id": "opt-3",
+        "value": "keduanya memiliki empat sudut",
+        "text": "keduanya memiliki empat sudut"
+      }
+    ],
+    "correct_answer": "keduanya memiliki empat sudut",
+    "accepted_answers": [
+      "keduanya memiliki empat sudut"
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Bayangkan bentuk bendanya."
+      },
+      {
+        "level": 2,
+        "text": "Perhatikan sisi, sudut, atau permukaan bangun."
+      },
+      {
+        "level": 3,
+        "text": "Bandingkan ciri yang diminta dengan pilihan."
+      }
+    ],
+    "explanation": "Kedua bangun mempunyai empat sudut.",
+    "visual": null,
+    "fact_ids": [],
+    "misconception_tags": [],
+    "prerequisite_ids": [],
+    "source_refs": [
+      "SRC-CP046-2025"
+    ],
+    "schema_version": "1.0.0",
+    "recall_fact_id": null,
+    "provenance": {
+      "author": "KaliKita Academic Parity",
+      "source_id": "AP-G2-C09-D08"
+    },
+    "candidate_extension": true,
+    "is_diagnostic": true,
+    "diagnostic_purpose": "Pemetaan awal, bukan bukti ketuntasan.",
+    "source_question_id": "AP-G2-C09-D08"
+  },
+  {
+    "id": "AP-G2-C10-D01",
+    "grade": 2,
+    "domain_id": "geometri",
+    "competency_id": "G2-C10",
+    "level": 10,
+    "difficulty": 1,
+    "curriculum_category": "wajib",
+    "question_type": "pilihan_ganda",
+    "question": "Dita memasukkan tas ke lemari lalu menutup pintunya. Di mana tas sekarang?",
+    "spoken_text": "Dita memasukkan tas ke lemari lalu menutup pintunya. Di mana tas sekarang?",
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "di atas lemari",
+        "text": "di atas lemari"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "di luar lemari",
+        "text": "di luar lemari"
+      },
+      {
+        "option_id": "opt-3",
+        "value": "di dalam lemari",
+        "text": "di dalam lemari"
+      }
+    ],
+    "correct_answer": "di dalam lemari",
+    "accepted_answers": [
+      "di dalam lemari"
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Pilih benda yang menjadi patokan."
+      },
+      {
+        "level": 2,
+        "text": "Bayangkan susunannya dari arah yang disebutkan."
+      },
+      {
+        "level": 3,
+        "text": "Ikuti arah atau urutan satu langkah demi satu langkah."
+      }
+    ],
+    "explanation": "Tas dimasukkan ke ruang di dalam lemari.",
+    "visual": null,
+    "fact_ids": [],
+    "misconception_tags": [],
+    "prerequisite_ids": [],
+    "source_refs": [
+      "SRC-CP046-2025"
+    ],
+    "schema_version": "1.0.0",
+    "recall_fact_id": null,
+    "provenance": {
+      "author": "KaliKita Academic Parity",
+      "source_id": "AP-G2-C10-D01"
+    },
+    "candidate_extension": true,
+    "is_diagnostic": true,
+    "diagnostic_purpose": "Pemetaan awal, bukan bukti ketuntasan.",
+    "source_question_id": "AP-G2-C10-D01"
+  },
+  {
+    "id": "AP-G2-C10-D02",
+    "grade": 2,
+    "domain_id": "geometri",
+    "competency_id": "G2-C10",
+    "level": 10,
+    "difficulty": 1,
+    "curriculum_category": "wajib",
+    "question_type": "pilihan_ganda",
+    "question": "Nina membawa sepatu keluar rumah dan menaruhnya di teras. Di mana sepatu terhadap rumah?",
+    "spoken_text": "Nina membawa sepatu keluar rumah dan menaruhnya di teras. Di mana sepatu terhadap rumah?",
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "di atas rumah",
+        "text": "di atas rumah"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "di luar rumah",
+        "text": "di luar rumah"
+      },
+      {
+        "option_id": "opt-3",
+        "value": "di dalam rumah",
+        "text": "di dalam rumah"
+      }
+    ],
+    "correct_answer": "di luar rumah",
+    "accepted_answers": [
+      "di luar rumah"
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Pilih benda yang menjadi patokan."
+      },
+      {
+        "level": 2,
+        "text": "Bayangkan susunannya dari arah yang disebutkan."
+      },
+      {
+        "level": 3,
+        "text": "Ikuti arah atau urutan satu langkah demi satu langkah."
+      }
+    ],
+    "explanation": "Sepatu berada di luar rumah.",
+    "visual": null,
+    "fact_ids": [],
+    "misconception_tags": [],
+    "prerequisite_ids": [],
+    "source_refs": [
+      "SRC-CP046-2025"
+    ],
+    "schema_version": "1.0.0",
+    "recall_fact_id": null,
+    "provenance": {
+      "author": "KaliKita Academic Parity",
+      "source_id": "AP-G2-C10-D02"
+    },
+    "candidate_extension": true,
+    "is_diagnostic": true,
+    "diagnostic_purpose": "Pemetaan awal, bukan bukti ketuntasan.",
+    "source_question_id": "AP-G2-C10-D02"
+  },
+  {
+    "id": "AP-G2-C10-D03",
+    "grade": 2,
+    "domain_id": "geometri",
+    "competency_id": "G2-C10",
+    "level": 10,
+    "difficulty": 2,
+    "curriculum_category": "wajib",
+    "question_type": "pilihan_ganda",
+    "question": "Urutan dari kiri ke kanan: apel, pisang, jeruk. Buah apa di tengah?",
+    "spoken_text": "Urutan dari kiri ke kanan: apel, pisang, jeruk. Buah apa di tengah?",
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "apel",
+        "text": "apel"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "pisang",
+        "text": "pisang"
+      },
+      {
+        "option_id": "opt-3",
+        "value": "jeruk",
+        "text": "jeruk"
+      }
+    ],
+    "correct_answer": "pisang",
+    "accepted_answers": [
+      "pisang"
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Pilih benda yang menjadi patokan."
+      },
+      {
+        "level": 2,
+        "text": "Bayangkan susunannya dari arah yang disebutkan."
+      },
+      {
+        "level": 3,
+        "text": "Ikuti arah atau urutan satu langkah demi satu langkah."
+      }
+    ],
+    "explanation": "Pisang berada di antara apel dan jeruk.",
+    "visual": null,
+    "fact_ids": [],
+    "misconception_tags": [],
+    "prerequisite_ids": [],
+    "source_refs": [
+      "SRC-CP046-2025"
+    ],
+    "schema_version": "1.0.0",
+    "recall_fact_id": null,
+    "provenance": {
+      "author": "KaliKita Academic Parity",
+      "source_id": "AP-G2-C10-D03"
+    },
+    "candidate_extension": true,
+    "is_diagnostic": true,
+    "diagnostic_purpose": "Pemetaan awal, bukan bukti ketuntasan.",
+    "source_question_id": "AP-G2-C10-D03"
+  },
+  {
+    "id": "AP-G2-C10-D04",
+    "grade": 2,
+    "domain_id": "geometri",
+    "competency_id": "G2-C10",
+    "level": 10,
+    "difficulty": 2,
+    "curriculum_category": "wajib",
+    "question_type": "pilihan_ganda",
+    "question": "Roti ada di atas piring. Piring ada di atas meja. Benda mana paling atas?",
+    "spoken_text": "Roti ada di atas piring. Piring ada di atas meja. Benda mana paling atas?",
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "piring",
+        "text": "piring"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "meja",
+        "text": "meja"
+      },
+      {
+        "option_id": "opt-3",
+        "value": "roti",
+        "text": "roti"
+      }
+    ],
+    "correct_answer": "roti",
+    "accepted_answers": [
+      "roti"
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Pilih benda yang menjadi patokan."
+      },
+      {
+        "level": 2,
+        "text": "Bayangkan susunannya dari arah yang disebutkan."
+      },
+      {
+        "level": 3,
+        "text": "Ikuti arah atau urutan satu langkah demi satu langkah."
+      }
+    ],
+    "explanation": "Susunannya dari bawah: meja, piring, roti.",
+    "visual": null,
+    "fact_ids": [],
+    "misconception_tags": [],
+    "prerequisite_ids": [],
+    "source_refs": [
+      "SRC-CP046-2025"
+    ],
+    "schema_version": "1.0.0",
+    "recall_fact_id": null,
+    "provenance": {
+      "author": "KaliKita Academic Parity",
+      "source_id": "AP-G2-C10-D04"
+    },
+    "candidate_extension": true,
+    "is_diagnostic": true,
+    "diagnostic_purpose": "Pemetaan awal, bukan bukti ketuntasan.",
+    "source_question_id": "AP-G2-C10-D04"
+  },
+  {
+    "id": "AP-G2-C10-D05",
+    "grade": 2,
+    "domain_id": "geometri",
+    "competency_id": "G2-C10",
+    "level": 10,
+    "difficulty": 2,
+    "curriculum_category": "wajib",
+    "question_type": "pilihan_ganda",
+    "question": "Tiga anak menghadap papan tulis. Urutan dari depan ke belakang: Rani, Budi, Sita. Siapa paling belakang?",
+    "spoken_text": "Tiga anak menghadap papan tulis. Urutan dari depan ke belakang: Rani, Budi, Sita. Siapa paling belakang?",
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "Rani",
+        "text": "Rani"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "Budi",
+        "text": "Budi"
+      },
+      {
+        "option_id": "opt-3",
+        "value": "Sita",
+        "text": "Sita"
+      }
+    ],
+    "correct_answer": "Sita",
+    "accepted_answers": [
+      "Sita"
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Pilih benda yang menjadi patokan."
+      },
+      {
+        "level": 2,
+        "text": "Bayangkan susunannya dari arah yang disebutkan."
+      },
+      {
+        "level": 3,
+        "text": "Ikuti arah atau urutan satu langkah demi satu langkah."
+      }
+    ],
+    "explanation": "Sita berada di akhir urutan.",
+    "visual": null,
+    "fact_ids": [],
+    "misconception_tags": [],
+    "prerequisite_ids": [],
+    "source_refs": [
+      "SRC-CP046-2025"
+    ],
+    "schema_version": "1.0.0",
+    "recall_fact_id": null,
+    "provenance": {
+      "author": "KaliKita Academic Parity",
+      "source_id": "AP-G2-C10-D05"
+    },
+    "candidate_extension": true,
+    "is_diagnostic": true,
+    "diagnostic_purpose": "Pemetaan awal, bukan bukti ketuntasan.",
+    "source_question_id": "AP-G2-C10-D05"
+  },
+  {
+    "id": "AP-G2-C10-D06",
+    "grade": 2,
+    "domain_id": "geometri",
+    "competency_id": "G2-C10",
+    "level": 10,
+    "difficulty": 3,
+    "curriculum_category": "wajib",
+    "question_type": "pilihan_ganda",
+    "question": "Dari kiri ke kanan: bola, kotak, buku. Benda mana di kanan bola sekaligus di kiri buku?",
+    "spoken_text": "Dari kiri ke kanan: bola, kotak, buku. Benda mana di kanan bola sekaligus di kiri buku?",
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "buku",
+        "text": "buku"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "kotak",
+        "text": "kotak"
+      },
+      {
+        "option_id": "opt-3",
+        "value": "bola",
+        "text": "bola"
+      }
+    ],
+    "correct_answer": "kotak",
+    "accepted_answers": [
+      "kotak"
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Pilih benda yang menjadi patokan."
+      },
+      {
+        "level": 2,
+        "text": "Bayangkan susunannya dari arah yang disebutkan."
+      },
+      {
+        "level": 3,
+        "text": "Ikuti arah atau urutan satu langkah demi satu langkah."
+      }
+    ],
+    "explanation": "Kotak berada di tengah kedua benda.",
+    "visual": null,
+    "fact_ids": [],
+    "misconception_tags": [],
+    "prerequisite_ids": [],
+    "source_refs": [
+      "SRC-CP046-2025"
+    ],
+    "schema_version": "1.0.0",
+    "recall_fact_id": null,
+    "provenance": {
+      "author": "KaliKita Academic Parity",
+      "source_id": "AP-G2-C10-D06"
+    },
+    "candidate_extension": true,
+    "is_diagnostic": true,
+    "diagnostic_purpose": "Pemetaan awal, bukan bukti ketuntasan.",
+    "source_question_id": "AP-G2-C10-D06"
+  },
+  {
+    "id": "AP-G2-C10-D07",
+    "grade": 2,
+    "domain_id": "geometri",
+    "competency_id": "G2-C10",
+    "level": 10,
+    "difficulty": 3,
+    "curriculum_category": "wajib",
+    "question_type": "pilihan_ganda",
+    "question": "Dari bawah ke atas: buku merah, buku biru, buku hijau. Buku mana tepat di bawah buku hijau?",
+    "spoken_text": "Dari bawah ke atas: buku merah, buku biru, buku hijau. Buku mana tepat di bawah buku hijau?",
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "buku hijau",
+        "text": "buku hijau"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "buku merah",
+        "text": "buku merah"
+      },
+      {
+        "option_id": "opt-3",
+        "value": "buku biru",
+        "text": "buku biru"
+      }
+    ],
+    "correct_answer": "buku biru",
+    "accepted_answers": [
+      "buku biru"
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Pilih benda yang menjadi patokan."
+      },
+      {
+        "level": 2,
+        "text": "Bayangkan susunannya dari arah yang disebutkan."
+      },
+      {
+        "level": 3,
+        "text": "Ikuti arah atau urutan satu langkah demi satu langkah."
+      }
+    ],
+    "explanation": "Buku biru berada tepat sebelum buku hijau.",
+    "visual": null,
+    "fact_ids": [],
+    "misconception_tags": [],
+    "prerequisite_ids": [],
+    "source_refs": [
+      "SRC-CP046-2025"
+    ],
+    "schema_version": "1.0.0",
+    "recall_fact_id": null,
+    "provenance": {
+      "author": "KaliKita Academic Parity",
+      "source_id": "AP-G2-C10-D07"
+    },
+    "candidate_extension": true,
+    "is_diagnostic": true,
+    "diagnostic_purpose": "Pemetaan awal, bukan bukti ketuntasan.",
+    "source_question_id": "AP-G2-C10-D07"
+  },
+  {
+    "id": "AP-G2-C10-D08",
+    "grade": 2,
+    "domain_id": "geometri",
+    "competency_id": "G2-C10",
+    "level": 10,
+    "difficulty": 3,
+    "curriculum_category": "wajib",
+    "question_type": "pilihan_ganda",
+    "question": "Dari posisi tengah, Raka melangkah satu kali ke kanan lalu satu kali ke kiri. Di mana ia sekarang?",
+    "spoken_text": "Dari posisi tengah, Raka melangkah satu kali ke kanan lalu satu kali ke kiri. Di mana ia sekarang?",
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "sebelah kiri",
+        "text": "sebelah kiri"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "posisi tengah",
+        "text": "posisi tengah"
+      },
+      {
+        "option_id": "opt-3",
+        "value": "sebelah kanan",
+        "text": "sebelah kanan"
+      }
+    ],
+    "correct_answer": "posisi tengah",
+    "accepted_answers": [
+      "posisi tengah"
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Pilih benda yang menjadi patokan."
+      },
+      {
+        "level": 2,
+        "text": "Bayangkan susunannya dari arah yang disebutkan."
+      },
+      {
+        "level": 3,
+        "text": "Ikuti arah atau urutan satu langkah demi satu langkah."
+      }
+    ],
+    "explanation": "Dua langkah berlawanan saling membatalkan.",
+    "visual": null,
+    "fact_ids": [],
+    "misconception_tags": [],
+    "prerequisite_ids": [],
+    "source_refs": [
+      "SRC-CP046-2025"
+    ],
+    "schema_version": "1.0.0",
+    "recall_fact_id": null,
+    "provenance": {
+      "author": "KaliKita Academic Parity",
+      "source_id": "AP-G2-C10-D08"
+    },
+    "candidate_extension": true,
+    "is_diagnostic": true,
+    "diagnostic_purpose": "Pemetaan awal, bukan bukti ketuntasan.",
+    "source_question_id": "AP-G2-C10-D08"
+  }
+]

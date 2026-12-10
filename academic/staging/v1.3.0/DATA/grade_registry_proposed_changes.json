@@ -1,0 +1,17 @@
+{
+  "2": {
+    "practiceCap": 12,
+    "practiceMinutes": 10,
+    "diagnosticCap": 12,
+    "diagnosticMinutes": 10,
+    "formalApproved": false
+  },
+  "5": {
+    "practiceCap": 25,
+    "practiceMinutes": 20,
+    "diagnosticCap": 20,
+    "diagnosticMinutes": 15,
+    "formalApproved": false
+  },
+  "note": "Proposal only; changes practice cap for grade 2 from 10 to 12 and grade 5 from 12 to 25, target grade 5 from 15 to 20. Do not alter Quick Training caps."
+}

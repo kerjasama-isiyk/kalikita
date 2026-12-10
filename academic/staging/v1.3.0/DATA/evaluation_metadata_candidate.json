@@ -1,0 +1,3089 @@
+[
+  {
+    "question_id": "G2-C01-002",
+    "competency_id": "G2-C01",
+    "grade": 2,
+    "evidence_type": "place_value",
+    "equivalence_group_id": "2279a925910279f795a4bc95",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C01-003",
+    "competency_id": "G2-C01",
+    "grade": 2,
+    "evidence_type": "place_value",
+    "equivalence_group_id": "213a938597f6d749dc49b3ea",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C01-005",
+    "competency_id": "G2-C01",
+    "grade": 2,
+    "evidence_type": "place_value",
+    "equivalence_group_id": "52761802cc17d58828609e79",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C01-007",
+    "competency_id": "G2-C01",
+    "grade": 2,
+    "evidence_type": "place_value",
+    "equivalence_group_id": "33d57809ca3c0fceea598b08",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C01-008",
+    "competency_id": "G2-C01",
+    "grade": 2,
+    "evidence_type": "decomposition",
+    "equivalence_group_id": "f7c14a384e55f584f8910752",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C01-010",
+    "competency_id": "G2-C01",
+    "grade": 2,
+    "evidence_type": "place_value",
+    "equivalence_group_id": "e0542c2d4d69eb4102f7ce6d",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C01-011",
+    "competency_id": "G2-C01",
+    "grade": 2,
+    "evidence_type": "place_value",
+    "equivalence_group_id": "663b675212ac4127ceae4192",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C01-013",
+    "competency_id": "G2-C01",
+    "grade": 2,
+    "evidence_type": "place_value",
+    "equivalence_group_id": "0943143e8d22c5a7071db039",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C01-014",
+    "competency_id": "G2-C01",
+    "grade": 2,
+    "evidence_type": "place_value",
+    "equivalence_group_id": "50b6e61f50de32c4963bcc87",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C01-016",
+    "competency_id": "G2-C01",
+    "grade": 2,
+    "evidence_type": "decomposition",
+    "equivalence_group_id": "779136de7a52a46eafcf24ca",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C01-018",
+    "competency_id": "G2-C01",
+    "grade": 2,
+    "evidence_type": "place_value",
+    "equivalence_group_id": "fbfae2355236e78c91a417a2",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C01-019",
+    "competency_id": "G2-C01",
+    "grade": 2,
+    "evidence_type": "place_value",
+    "equivalence_group_id": "54a3f7f2b96b616e07f053d6",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C02-002",
+    "competency_id": "G2-C02",
+    "grade": 2,
+    "evidence_type": "compare",
+    "equivalence_group_id": "7c9f73926850c84a9cd81cb9",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C02-003",
+    "competency_id": "G2-C02",
+    "grade": 2,
+    "evidence_type": "ascending",
+    "equivalence_group_id": "295c6a2ed0f3fb493344d365",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C02-005",
+    "competency_id": "G2-C02",
+    "grade": 2,
+    "evidence_type": "compare",
+    "equivalence_group_id": "7c71ec176ad736257fe33caf",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C02-007",
+    "competency_id": "G2-C02",
+    "grade": 2,
+    "evidence_type": "ascending",
+    "equivalence_group_id": "37db391106081d5b81766a7b",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C02-008",
+    "competency_id": "G2-C02",
+    "grade": 2,
+    "evidence_type": "successor",
+    "equivalence_group_id": "3056045ba305ae894331327a",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C02-010",
+    "competency_id": "G2-C02",
+    "grade": 2,
+    "evidence_type": "compare",
+    "equivalence_group_id": "5750b182b68ada06387f8fb1",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C02-011",
+    "competency_id": "G2-C02",
+    "grade": 2,
+    "evidence_type": "ascending",
+    "equivalence_group_id": "543fb4d69a2796bb5c59a158",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C02-013",
+    "competency_id": "G2-C02",
+    "grade": 2,
+    "evidence_type": "compare",
+    "equivalence_group_id": "5efd15092150c4f52ccd911a",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C02-014",
+    "competency_id": "G2-C02",
+    "grade": 2,
+    "evidence_type": "compare",
+    "equivalence_group_id": "b1f7d3f2666aeddcff97fa36",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C02-016",
+    "competency_id": "G2-C02",
+    "grade": 2,
+    "evidence_type": "successor",
+    "equivalence_group_id": "9d0c9e86df7042d9cc29c71e",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C02-018",
+    "competency_id": "G2-C02",
+    "grade": 2,
+    "evidence_type": "compare",
+    "equivalence_group_id": "d71d1cb0af74c4c42464b875",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C02-019",
+    "competency_id": "G2-C02",
+    "grade": 2,
+    "evidence_type": "ascending",
+    "equivalence_group_id": "ca989cecf7d1833bf49b3b2f",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "AP-G2-C02-P01",
+    "competency_id": "G2-C02",
+    "grade": 2,
+    "evidence_type": "descending",
+    "equivalence_group_id": "0d8f990125ab6f3fdfead9",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "AP-G2-C02-P02",
+    "competency_id": "G2-C02",
+    "grade": 2,
+    "evidence_type": "descending",
+    "equivalence_group_id": "a675c13b63577b356c944e",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C03-002",
+    "competency_id": "G2-C03",
+    "grade": 2,
+    "evidence_type": "story",
+    "equivalence_group_id": "109bb3eea25510502bd8f941",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C03-003",
+    "competency_id": "G2-C03",
+    "grade": 2,
+    "evidence_type": "calculation",
+    "equivalence_group_id": "6f5a429adc5b92d157c88944",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C03-005",
+    "competency_id": "G2-C03",
+    "grade": 2,
+    "evidence_type": "calculation",
+    "equivalence_group_id": "aaf603f3811114adee1ab6d2",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C03-007",
+    "competency_id": "G2-C03",
+    "grade": 2,
+    "evidence_type": "calculation",
+    "equivalence_group_id": "8e1e20d45c7eb5af337567f6",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C03-008",
+    "competency_id": "G2-C03",
+    "grade": 2,
+    "evidence_type": "story",
+    "equivalence_group_id": "60babfe243c1b49462765cef",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C03-010",
+    "competency_id": "G2-C03",
+    "grade": 2,
+    "evidence_type": "story",
+    "equivalence_group_id": "c2cbca1366fc4c790b14e4e1",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C03-011",
+    "competency_id": "G2-C03",
+    "grade": 2,
+    "evidence_type": "calculation",
+    "equivalence_group_id": "eba1933e2ba904930e1a23ed",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C03-013",
+    "competency_id": "G2-C03",
+    "grade": 2,
+    "evidence_type": "calculation",
+    "equivalence_group_id": "a21e0029586236a033cbc5b5",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C03-014",
+    "competency_id": "G2-C03",
+    "grade": 2,
+    "evidence_type": "story",
+    "equivalence_group_id": "c15a12314db0dfbba77150bc",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C03-016",
+    "competency_id": "G2-C03",
+    "grade": 2,
+    "evidence_type": "story",
+    "equivalence_group_id": "ea6e970156cf532c3c33e75b",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C03-018",
+    "competency_id": "G2-C03",
+    "grade": 2,
+    "evidence_type": "story",
+    "equivalence_group_id": "c022cc4bb382f1c9923e5420",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C03-019",
+    "competency_id": "G2-C03",
+    "grade": 2,
+    "evidence_type": "calculation",
+    "equivalence_group_id": "85adab9f2cebedbac7b34469",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C04-002",
+    "competency_id": "G2-C04",
+    "grade": 2,
+    "evidence_type": "story",
+    "equivalence_group_id": "fa6f1059c6dfccb2f8ada461",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C04-003",
+    "competency_id": "G2-C04",
+    "grade": 2,
+    "evidence_type": "calculation",
+    "equivalence_group_id": "08bb8ee56d88116c3cfad95c",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C04-005",
+    "competency_id": "G2-C04",
+    "grade": 2,
+    "evidence_type": "calculation",
+    "equivalence_group_id": "4a74b46d896bfb93a7b8871d",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C04-007",
+    "competency_id": "G2-C04",
+    "grade": 2,
+    "evidence_type": "calculation",
+    "equivalence_group_id": "06f24f6459281edd443defe9",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C04-008",
+    "competency_id": "G2-C04",
+    "grade": 2,
+    "evidence_type": "story",
+    "equivalence_group_id": "c865760ecf9bfe0d8b2843be",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C04-010",
+    "competency_id": "G2-C04",
+    "grade": 2,
+    "evidence_type": "story",
+    "equivalence_group_id": "4aca89fcf0d66602eba2cbb8",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C04-011",
+    "competency_id": "G2-C04",
+    "grade": 2,
+    "evidence_type": "calculation",
+    "equivalence_group_id": "5405d9e5a468147f9311b097",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C04-013",
+    "competency_id": "G2-C04",
+    "grade": 2,
+    "evidence_type": "calculation",
+    "equivalence_group_id": "9fbca9be654bc1b55e3be6f4",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C04-014",
+    "competency_id": "G2-C04",
+    "grade": 2,
+    "evidence_type": "story",
+    "equivalence_group_id": "1da393b3c68bad3d98b55154",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C04-016",
+    "competency_id": "G2-C04",
+    "grade": 2,
+    "evidence_type": "story",
+    "equivalence_group_id": "79968957077fb98ad401061d",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C04-018",
+    "competency_id": "G2-C04",
+    "grade": 2,
+    "evidence_type": "story",
+    "equivalence_group_id": "105040478cbe54503a45ab21",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C04-019",
+    "competency_id": "G2-C04",
+    "grade": 2,
+    "evidence_type": "calculation",
+    "equivalence_group_id": "325d05630cabfd9ce7e7264d",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C05-002",
+    "competency_id": "G2-C05",
+    "grade": 2,
+    "evidence_type": "missing_value",
+    "equivalence_group_id": "d487e3fbecf05e21975c9d59",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C05-003",
+    "competency_id": "G2-C05",
+    "grade": 2,
+    "evidence_type": "missing_value",
+    "equivalence_group_id": "9153f38f580fde346f6e9cc9",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C05-005",
+    "competency_id": "G2-C05",
+    "grade": 2,
+    "evidence_type": "missing_value",
+    "equivalence_group_id": "5f0521831df8cdebc8be970b",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C05-006",
+    "competency_id": "G2-C05",
+    "grade": 2,
+    "evidence_type": "missing_value",
+    "equivalence_group_id": "16c107731be410386d817334",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C05-007",
+    "competency_id": "G2-C05",
+    "grade": 2,
+    "evidence_type": "missing_value",
+    "equivalence_group_id": "b2bdc599e53befdd8e0f2670",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C05-009",
+    "competency_id": "G2-C05",
+    "grade": 2,
+    "evidence_type": "missing_value",
+    "equivalence_group_id": "917035d8c8b0825962f57b19",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C05-010",
+    "competency_id": "G2-C05",
+    "grade": 2,
+    "evidence_type": "missing_value",
+    "equivalence_group_id": "0f3086f1093a21e44c5a00e3",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C05-012",
+    "competency_id": "G2-C05",
+    "grade": 2,
+    "evidence_type": "missing_value",
+    "equivalence_group_id": "e7635bd39b47954295bdfd31",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C05-014",
+    "competency_id": "G2-C05",
+    "grade": 2,
+    "evidence_type": "missing_value",
+    "equivalence_group_id": "49b3115bd89a86038bf0427e",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C05-015",
+    "competency_id": "G2-C05",
+    "grade": 2,
+    "evidence_type": "missing_value",
+    "equivalence_group_id": "59f7dba54f0be931bb52d5c8",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C05-018",
+    "competency_id": "G2-C05",
+    "grade": 2,
+    "evidence_type": "missing_value",
+    "equivalence_group_id": "23865d90ae2d3d05767c89e0",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C05-019",
+    "competency_id": "G2-C05",
+    "grade": 2,
+    "evidence_type": "missing_value",
+    "equivalence_group_id": "d3832a4608b5bf4b38a10224",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "AP-G2-C05-P01",
+    "competency_id": "G2-C05",
+    "grade": 2,
+    "evidence_type": "equality_concept",
+    "equivalence_group_id": "7bd1d88121061596b4d371",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "AP-G2-C05-P02",
+    "competency_id": "G2-C05",
+    "grade": 2,
+    "evidence_type": "equality_concept",
+    "equivalence_group_id": "3542bcc7c402b07e2111bf",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "AP-G2-C05-P03",
+    "competency_id": "G2-C05",
+    "grade": 2,
+    "evidence_type": "equality_concept",
+    "equivalence_group_id": "58bfafb7c54ff59ddddccc",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C06-001",
+    "competency_id": "G2-C06",
+    "grade": 2,
+    "evidence_type": "part_of_group",
+    "equivalence_group_id": "99fe1c454b1f199a24e54037",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C06-002",
+    "competency_id": "G2-C06",
+    "grade": 2,
+    "evidence_type": "part_of_group",
+    "equivalence_group_id": "585afe1f9f4a1e3e5e2fa2f5",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C06-003",
+    "competency_id": "G2-C06",
+    "grade": 2,
+    "evidence_type": "part_of_group",
+    "equivalence_group_id": "cbaad116475b31df3f286ad5",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C06-004",
+    "competency_id": "G2-C06",
+    "grade": 2,
+    "evidence_type": "part_of_group",
+    "equivalence_group_id": "e3f3ccf9842f8c3291ea6460",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C06-005",
+    "competency_id": "G2-C06",
+    "grade": 2,
+    "evidence_type": "part_of_group",
+    "equivalence_group_id": "92af35c9b361d3b7b2f96817",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C06-006",
+    "competency_id": "G2-C06",
+    "grade": 2,
+    "evidence_type": "part_of_group",
+    "equivalence_group_id": "7984d6aef5fc37f47562b4c6",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C06-007",
+    "competency_id": "G2-C06",
+    "grade": 2,
+    "evidence_type": "part_of_group",
+    "equivalence_group_id": "e05dc652bebb10783c67b55e",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C06-011",
+    "competency_id": "G2-C06",
+    "grade": 2,
+    "evidence_type": "part_of_group",
+    "equivalence_group_id": "2660a36b8143ff2f47511d7c",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C06-015",
+    "competency_id": "G2-C06",
+    "grade": 2,
+    "evidence_type": "part_of_group",
+    "equivalence_group_id": "fcfc5051d948ffd0e6b7d498",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C06-019",
+    "competency_id": "G2-C06",
+    "grade": 2,
+    "evidence_type": "part_of_group",
+    "equivalence_group_id": "5d004678c5f4ff4cd86a14d1",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "AP-G2-C06-P01",
+    "competency_id": "G2-C06",
+    "grade": 2,
+    "evidence_type": "equal_parts",
+    "equivalence_group_id": "1b7c491a107926080ec97f",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "AP-G2-C06-P02",
+    "competency_id": "G2-C06",
+    "grade": 2,
+    "evidence_type": "unequal_parts",
+    "equivalence_group_id": "9c9e725bcc60f503e679f7",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "AP-G2-C06-P03",
+    "competency_id": "G2-C06",
+    "grade": 2,
+    "evidence_type": "compare_parts",
+    "equivalence_group_id": "c5eaa8a8ea7e5d422a8aab",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "AP-G2-C06-P04",
+    "competency_id": "G2-C06",
+    "grade": 2,
+    "evidence_type": "whole_reconstruction",
+    "equivalence_group_id": "71dfe297e98342e25f172a",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "AP-G2-C06-P05",
+    "competency_id": "G2-C06",
+    "grade": 2,
+    "evidence_type": "combine_parts",
+    "equivalence_group_id": "0e78e8a8e0a73a65fcdac7",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C07-002",
+    "competency_id": "G2-C07",
+    "grade": 2,
+    "evidence_type": "pattern_repeat",
+    "equivalence_group_id": "e2280d85aec343c3c530a2eb",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C07-003",
+    "competency_id": "G2-C07",
+    "grade": 2,
+    "evidence_type": "pattern_repeat",
+    "equivalence_group_id": "ca227c28fa94493c2d8890ea",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C07-005",
+    "competency_id": "G2-C07",
+    "grade": 2,
+    "evidence_type": "pattern_repeat",
+    "equivalence_group_id": "2e11e36efeac968bdf169555",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C07-007",
+    "competency_id": "G2-C07",
+    "grade": 2,
+    "evidence_type": "pattern_repeat",
+    "equivalence_group_id": "a9ddc1b99ba31490bbe46abd",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C07-008",
+    "competency_id": "G2-C07",
+    "grade": 2,
+    "evidence_type": "pattern_repeat",
+    "equivalence_group_id": "74abcb47e7295ed7d496a010",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C07-010",
+    "competency_id": "G2-C07",
+    "grade": 2,
+    "evidence_type": "pattern_repeat",
+    "equivalence_group_id": "d9535f4f8cd065dc106280a8",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C07-011",
+    "competency_id": "G2-C07",
+    "grade": 2,
+    "evidence_type": "pattern_repeat",
+    "equivalence_group_id": "da21355bae1e0c8261839929",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C07-013",
+    "competency_id": "G2-C07",
+    "grade": 2,
+    "evidence_type": "pattern_repeat",
+    "equivalence_group_id": "e12e6569929154fbe8d7e2bb",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C07-014",
+    "competency_id": "G2-C07",
+    "grade": 2,
+    "evidence_type": "pattern_repeat",
+    "equivalence_group_id": "9af04bf0bb85c589a0e7d109",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C07-016",
+    "competency_id": "G2-C07",
+    "grade": 2,
+    "evidence_type": "pattern_repeat",
+    "equivalence_group_id": "cb11386d6d815de69a233ce8",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C07-018",
+    "competency_id": "G2-C07",
+    "grade": 2,
+    "evidence_type": "pattern_repeat",
+    "equivalence_group_id": "c93f63a9cb35fa93b5a1e9bd",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C07-019",
+    "competency_id": "G2-C07",
+    "grade": 2,
+    "evidence_type": "pattern_repeat",
+    "equivalence_group_id": "2cea9cc30cefc15d8c9b334c",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C08-002",
+    "competency_id": "G2-C08",
+    "grade": 2,
+    "evidence_type": "weight",
+    "equivalence_group_id": "480d2ca4efd9169abfe53272",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C08-003",
+    "competency_id": "G2-C08",
+    "grade": 2,
+    "evidence_type": "time",
+    "equivalence_group_id": "71bca0b3bf52d36317cabf8f",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C08-005",
+    "competency_id": "G2-C08",
+    "grade": 2,
+    "evidence_type": "length",
+    "equivalence_group_id": "65d28f3f9c10a1b1d8517a17",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C08-007",
+    "competency_id": "G2-C08",
+    "grade": 2,
+    "evidence_type": "time",
+    "equivalence_group_id": "e6a6f540e146dba76d495e57",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C08-008",
+    "competency_id": "G2-C08",
+    "grade": 2,
+    "evidence_type": "length",
+    "equivalence_group_id": "bf2b37be50e0996e51fd95bf",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C08-010",
+    "competency_id": "G2-C08",
+    "grade": 2,
+    "evidence_type": "weight",
+    "equivalence_group_id": "1c48bf5ecf76196a72110413",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C08-011",
+    "competency_id": "G2-C08",
+    "grade": 2,
+    "evidence_type": "time",
+    "equivalence_group_id": "595681959169568883ed14da",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C08-013",
+    "competency_id": "G2-C08",
+    "grade": 2,
+    "evidence_type": "length",
+    "equivalence_group_id": "dc9e7ad711c607169d6715dd",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C08-014",
+    "competency_id": "G2-C08",
+    "grade": 2,
+    "evidence_type": "weight",
+    "equivalence_group_id": "edf4918b8e4bcbfa9faf83a9",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C08-016",
+    "competency_id": "G2-C08",
+    "grade": 2,
+    "evidence_type": "length",
+    "equivalence_group_id": "8d5f961339a195e2c67eed4f",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C08-018",
+    "competency_id": "G2-C08",
+    "grade": 2,
+    "evidence_type": "weight",
+    "equivalence_group_id": "f4b14a8e39496ab9f757a172",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C08-019",
+    "competency_id": "G2-C08",
+    "grade": 2,
+    "evidence_type": "time",
+    "equivalence_group_id": "216b85fe4ffe88db0d064ba8",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C09-001",
+    "competency_id": "G2-C09",
+    "grade": 2,
+    "evidence_type": "flat_shape",
+    "equivalence_group_id": "796889801757757fd7a64d4b",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C09-002",
+    "competency_id": "G2-C09",
+    "grade": 2,
+    "evidence_type": "flat_shape",
+    "equivalence_group_id": "e9b63e5380d4d296e64f9aaf",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C09-003",
+    "competency_id": "G2-C09",
+    "grade": 2,
+    "evidence_type": "flat_shape",
+    "equivalence_group_id": "3f4cf6020e2280d787a31db4",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C09-004",
+    "competency_id": "G2-C09",
+    "grade": 2,
+    "evidence_type": "flat_shape",
+    "equivalence_group_id": "5772da279e23fe76659f3445",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C09-005",
+    "competency_id": "G2-C09",
+    "grade": 2,
+    "evidence_type": "solid_shape",
+    "equivalence_group_id": "ae3aa1445b2cf2f9070a077f",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C09-006",
+    "competency_id": "G2-C09",
+    "grade": 2,
+    "evidence_type": "solid_shape",
+    "equivalence_group_id": "781a0a8c1ee806dcf3c0172f",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C09-007",
+    "competency_id": "G2-C09",
+    "grade": 2,
+    "evidence_type": "solid_shape",
+    "equivalence_group_id": "3e2b3700f003212800b23607",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C09-008",
+    "competency_id": "G2-C09",
+    "grade": 2,
+    "evidence_type": "solid_shape",
+    "equivalence_group_id": "64e7d96f01001229fb8ab3bb",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C09-009",
+    "competency_id": "G2-C09",
+    "grade": 2,
+    "evidence_type": "flat_shape",
+    "equivalence_group_id": "f08ab0859748e6b755af6531",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C09-010",
+    "competency_id": "G2-C09",
+    "grade": 2,
+    "evidence_type": "flat_shape",
+    "equivalence_group_id": "54c42b28184559f6dba1de9f",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C09-011",
+    "competency_id": "G2-C09",
+    "grade": 2,
+    "evidence_type": "flat_shape",
+    "equivalence_group_id": "695d3093ae59df19b392e9dc",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C09-012",
+    "competency_id": "G2-C09",
+    "grade": 2,
+    "evidence_type": "flat_shape",
+    "equivalence_group_id": "74bb178106fbe5397352f707",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C09-013",
+    "competency_id": "G2-C09",
+    "grade": 2,
+    "evidence_type": "composition",
+    "equivalence_group_id": "25577199a01e23a72f0f61b4",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "AP-G2-C09-P01",
+    "competency_id": "G2-C09",
+    "grade": 2,
+    "evidence_type": "object_shape",
+    "equivalence_group_id": "5c5498ceeaa191febc87b4",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "AP-G2-C09-P02",
+    "competency_id": "G2-C09",
+    "grade": 2,
+    "evidence_type": "flat_space",
+    "equivalence_group_id": "4e663448e9bcf76e9643c6",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C10-001",
+    "competency_id": "G2-C10",
+    "grade": 2,
+    "evidence_type": "inverse",
+    "equivalence_group_id": "d13d928851dacfc4e5c4d088",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C10-002",
+    "competency_id": "G2-C10",
+    "grade": 2,
+    "evidence_type": "inverse",
+    "equivalence_group_id": "89842ab403fcc467cc0b6a85",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C10-003",
+    "competency_id": "G2-C10",
+    "grade": 2,
+    "evidence_type": "inverse",
+    "equivalence_group_id": "455589c1cd5dd3abc8025baa",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C10-004",
+    "competency_id": "G2-C10",
+    "grade": 2,
+    "evidence_type": "inverse",
+    "equivalence_group_id": "30977dabb98125ac7d447816",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C10-005",
+    "competency_id": "G2-C10",
+    "grade": 2,
+    "evidence_type": "inverse",
+    "equivalence_group_id": "af2a427e7896ab5af44fd26d",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C10-006",
+    "competency_id": "G2-C10",
+    "grade": 2,
+    "evidence_type": "inverse",
+    "equivalence_group_id": "5080801602cb818eceb42762",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "AP-G2-C10-P01",
+    "competency_id": "G2-C10",
+    "grade": 2,
+    "evidence_type": "between",
+    "equivalence_group_id": "74ae514e7695c53daca911",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "AP-G2-C10-P02",
+    "competency_id": "G2-C10",
+    "grade": 2,
+    "evidence_type": "direct",
+    "equivalence_group_id": "89ec6525a8bd358f6403c2",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "AP-G2-C10-P03",
+    "competency_id": "G2-C10",
+    "grade": 2,
+    "evidence_type": "two_relations",
+    "equivalence_group_id": "28d4f35ef5b74c3962f73a",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "AP-G2-C10-P04",
+    "competency_id": "G2-C10",
+    "grade": 2,
+    "evidence_type": "order",
+    "equivalence_group_id": "d76bff11f404cdbd4bc151",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "AP-G2-C10-P05",
+    "competency_id": "G2-C10",
+    "grade": 2,
+    "evidence_type": "two_relations",
+    "equivalence_group_id": "0306bbe6aca856e095a169",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "AP-G2-C10-P06",
+    "competency_id": "G2-C10",
+    "grade": 2,
+    "evidence_type": "movement",
+    "equivalence_group_id": "e92c0bf72abdc5b6f78d0e",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "AP-G2-C10-P07",
+    "competency_id": "G2-C10",
+    "grade": 2,
+    "evidence_type": "containment",
+    "equivalence_group_id": "b2aa9460147bb67b45fc69",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "AP-G2-C10-P08",
+    "competency_id": "G2-C10",
+    "grade": 2,
+    "evidence_type": "order",
+    "equivalence_group_id": "d2681c8df18cd1447d0c92",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C11-002",
+    "competency_id": "G2-C11",
+    "grade": 2,
+    "evidence_type": "compare",
+    "equivalence_group_id": "1154119e3c8e8fd701c6dbc3",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C11-003",
+    "competency_id": "G2-C11",
+    "grade": 2,
+    "evidence_type": "total",
+    "equivalence_group_id": "887b92ee040732426ddc4b9e",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C11-005",
+    "competency_id": "G2-C11",
+    "grade": 2,
+    "evidence_type": "compare",
+    "equivalence_group_id": "3806e9a20de09baa6ea32795",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C11-007",
+    "competency_id": "G2-C11",
+    "grade": 2,
+    "evidence_type": "total",
+    "equivalence_group_id": "72c38cceb940b87bc77e5d8d",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C11-008",
+    "competency_id": "G2-C11",
+    "grade": 2,
+    "evidence_type": "difference",
+    "equivalence_group_id": "961698bcbf47a1cc357e71cb",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C11-010",
+    "competency_id": "G2-C11",
+    "grade": 2,
+    "evidence_type": "compare",
+    "equivalence_group_id": "70d00159ea6fdc327ee83f46",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C11-011",
+    "competency_id": "G2-C11",
+    "grade": 2,
+    "evidence_type": "total",
+    "equivalence_group_id": "d9fcaf4e4cef48b0d274be1d",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C11-013",
+    "competency_id": "G2-C11",
+    "grade": 2,
+    "evidence_type": "compare",
+    "equivalence_group_id": "4d219302df8692f910aca069",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C11-014",
+    "competency_id": "G2-C11",
+    "grade": 2,
+    "evidence_type": "compare",
+    "equivalence_group_id": "7d262dfdc12ba87a65a22cd8",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C11-016",
+    "competency_id": "G2-C11",
+    "grade": 2,
+    "evidence_type": "difference",
+    "equivalence_group_id": "80800cddba283c293be0f5f2",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C11-018",
+    "competency_id": "G2-C11",
+    "grade": 2,
+    "evidence_type": "compare",
+    "equivalence_group_id": "51734b212e56cb16c10536dc",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G2-C11-019",
+    "competency_id": "G2-C11",
+    "grade": 2,
+    "evidence_type": "total",
+    "equivalence_group_id": "8ee1a29c0becc3c5de115d6a",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C01-002",
+    "competency_id": "G5-C01",
+    "grade": 5,
+    "evidence_type": "place_value",
+    "equivalence_group_id": "7fb18b8dadf2a1f2700ad930",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C01-003",
+    "competency_id": "G5-C01",
+    "grade": 5,
+    "evidence_type": "place_value",
+    "equivalence_group_id": "b47cebb26b3ca7ba204f22f3",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C01-005",
+    "competency_id": "G5-C01",
+    "grade": 5,
+    "evidence_type": "place_value",
+    "equivalence_group_id": "9697dbfc718beeb01eeef079",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C01-007",
+    "competency_id": "G5-C01",
+    "grade": 5,
+    "evidence_type": "place_value",
+    "equivalence_group_id": "8f5f0ecbbf1607158787bd1b",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C01-008",
+    "competency_id": "G5-C01",
+    "grade": 5,
+    "evidence_type": "place_value",
+    "equivalence_group_id": "fe27d1cd5d6bf92bc0f728b3",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C01-010",
+    "competency_id": "G5-C01",
+    "grade": 5,
+    "evidence_type": "place_value",
+    "equivalence_group_id": "2ff2f94d8cc7d93f382680c9",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C01-011",
+    "competency_id": "G5-C01",
+    "grade": 5,
+    "evidence_type": "place_value",
+    "equivalence_group_id": "db98fb909d35714ffa173a67",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C01-013",
+    "competency_id": "G5-C01",
+    "grade": 5,
+    "evidence_type": "place_value",
+    "equivalence_group_id": "90359e914d841414a5be3a0d",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C01-014",
+    "competency_id": "G5-C01",
+    "grade": 5,
+    "evidence_type": "place_value",
+    "equivalence_group_id": "26740b2c6866633aec29c08f",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C01-016",
+    "competency_id": "G5-C01",
+    "grade": 5,
+    "evidence_type": "place_value",
+    "equivalence_group_id": "3b77d55c7819723cccafdf18",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C01-018",
+    "competency_id": "G5-C01",
+    "grade": 5,
+    "evidence_type": "place_value",
+    "equivalence_group_id": "fe46684d19beaa5280a92071",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C01-019",
+    "competency_id": "G5-C01",
+    "grade": 5,
+    "evidence_type": "place_value",
+    "equivalence_group_id": "32b02c65fb6a8d52903ae85e",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "AP-G5-C01-P01",
+    "competency_id": "G5-C01",
+    "grade": 5,
+    "evidence_type": "number_read",
+    "equivalence_group_id": "6342c33651d4f84fd653cd",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "AP-G5-C01-P02",
+    "competency_id": "G5-C01",
+    "grade": 5,
+    "evidence_type": "compare",
+    "equivalence_group_id": "6430f45691f8f7e81c7ec6",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "AP-G5-C01-P03",
+    "competency_id": "G5-C01",
+    "grade": 5,
+    "evidence_type": "order",
+    "equivalence_group_id": "8480164edad825cff344d3",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C02-002",
+    "competency_id": "G5-C02",
+    "grade": 5,
+    "evidence_type": "subtraction",
+    "equivalence_group_id": "f5fae3039fb2db30f0f400b9",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C02-003",
+    "competency_id": "G5-C02",
+    "grade": 5,
+    "evidence_type": "addition",
+    "equivalence_group_id": "33b74959ded0b93b2c871ba7",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C02-005",
+    "competency_id": "G5-C02",
+    "grade": 5,
+    "evidence_type": "addition",
+    "equivalence_group_id": "e53494e0d69dcfbb2e6065ec",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C02-007",
+    "competency_id": "G5-C02",
+    "grade": 5,
+    "evidence_type": "addition",
+    "equivalence_group_id": "6ecfbd18eb2d481b0a75146e",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C02-008",
+    "competency_id": "G5-C02",
+    "grade": 5,
+    "evidence_type": "subtraction",
+    "equivalence_group_id": "ccdf80fce369e3f93edd519b",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C02-010",
+    "competency_id": "G5-C02",
+    "grade": 5,
+    "evidence_type": "subtraction",
+    "equivalence_group_id": "9628767bee9d8aadd49dd54b",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C02-011",
+    "competency_id": "G5-C02",
+    "grade": 5,
+    "evidence_type": "addition",
+    "equivalence_group_id": "761c54d4611b1de67713dcfe",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C02-013",
+    "competency_id": "G5-C02",
+    "grade": 5,
+    "evidence_type": "addition",
+    "equivalence_group_id": "0e6ac822bc0739ee2bed6efe",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C02-014",
+    "competency_id": "G5-C02",
+    "grade": 5,
+    "evidence_type": "subtraction",
+    "equivalence_group_id": "6b160666d1d3b05242c39600",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C02-016",
+    "competency_id": "G5-C02",
+    "grade": 5,
+    "evidence_type": "subtraction",
+    "equivalence_group_id": "391823cebded9512f04aba7a",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C02-018",
+    "competency_id": "G5-C02",
+    "grade": 5,
+    "evidence_type": "subtraction",
+    "equivalence_group_id": "c7d5ba33a52bcabe9b65b737",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C02-019",
+    "competency_id": "G5-C02",
+    "grade": 5,
+    "evidence_type": "addition",
+    "equivalence_group_id": "a01cd83b3c4365ccc777be10",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C03-002",
+    "competency_id": "G5-C03",
+    "grade": 5,
+    "evidence_type": "division",
+    "equivalence_group_id": "bfd50afbcaefb57b97c9f6de",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C03-003",
+    "competency_id": "G5-C03",
+    "grade": 5,
+    "evidence_type": "multiplication",
+    "equivalence_group_id": "836452e25b0ed50e797d5cf8",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C03-005",
+    "competency_id": "G5-C03",
+    "grade": 5,
+    "evidence_type": "multiplication",
+    "equivalence_group_id": "250c4e04abbba50b2194670f",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C03-007",
+    "competency_id": "G5-C03",
+    "grade": 5,
+    "evidence_type": "multiplication",
+    "equivalence_group_id": "dba374056817099ec48766d0",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C03-008",
+    "competency_id": "G5-C03",
+    "grade": 5,
+    "evidence_type": "division",
+    "equivalence_group_id": "d16aa5e56980e9794adeebe6",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C03-010",
+    "competency_id": "G5-C03",
+    "grade": 5,
+    "evidence_type": "division",
+    "equivalence_group_id": "59293cc240349cb47e844bbf",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C03-011",
+    "competency_id": "G5-C03",
+    "grade": 5,
+    "evidence_type": "multiplication",
+    "equivalence_group_id": "a1854b0f7b0e43bff371f835",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C03-013",
+    "competency_id": "G5-C03",
+    "grade": 5,
+    "evidence_type": "multiplication",
+    "equivalence_group_id": "f489e8840a6d2aab762f11c9",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C03-014",
+    "competency_id": "G5-C03",
+    "grade": 5,
+    "evidence_type": "division",
+    "equivalence_group_id": "1fc26e2a2a1d888616c2af9b",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C03-016",
+    "competency_id": "G5-C03",
+    "grade": 5,
+    "evidence_type": "division",
+    "equivalence_group_id": "eea83a30c8ff73d9734f57cc",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C03-018",
+    "competency_id": "G5-C03",
+    "grade": 5,
+    "evidence_type": "division",
+    "equivalence_group_id": "a2620d1db6ef8026038953ed",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C03-019",
+    "competency_id": "G5-C03",
+    "grade": 5,
+    "evidence_type": "multiplication",
+    "equivalence_group_id": "082828211e7a0c5c9485c874",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C04-002",
+    "competency_id": "G5-C04",
+    "grade": 5,
+    "evidence_type": "change",
+    "equivalence_group_id": "791eec75250ce1e162d066fa",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C04-003",
+    "competency_id": "G5-C04",
+    "grade": 5,
+    "evidence_type": "change",
+    "equivalence_group_id": "3440140ab769cd8c77035440",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C04-005",
+    "competency_id": "G5-C04",
+    "grade": 5,
+    "evidence_type": "change",
+    "equivalence_group_id": "df6ccd31b3eb91c6a2cc73ff",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C04-007",
+    "competency_id": "G5-C04",
+    "grade": 5,
+    "evidence_type": "change",
+    "equivalence_group_id": "e767cbc47650d628e64637ca",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C04-008",
+    "competency_id": "G5-C04",
+    "grade": 5,
+    "evidence_type": "change",
+    "equivalence_group_id": "6d10bb6bea64d1390b090606",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C04-010",
+    "competency_id": "G5-C04",
+    "grade": 5,
+    "evidence_type": "change",
+    "equivalence_group_id": "b4513c043cc36aa8b56d0fb5",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C04-011",
+    "competency_id": "G5-C04",
+    "grade": 5,
+    "evidence_type": "change",
+    "equivalence_group_id": "f15043cad20ee00f7085e971",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C04-013",
+    "competency_id": "G5-C04",
+    "grade": 5,
+    "evidence_type": "change",
+    "equivalence_group_id": "44a3c2fd34222c48508ff61a",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C04-014",
+    "competency_id": "G5-C04",
+    "grade": 5,
+    "evidence_type": "change",
+    "equivalence_group_id": "a50e33a07a71d65528e256e8",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C04-016",
+    "competency_id": "G5-C04",
+    "grade": 5,
+    "evidence_type": "change",
+    "equivalence_group_id": "7d4224132f463bfbc613c75b",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C04-018",
+    "competency_id": "G5-C04",
+    "grade": 5,
+    "evidence_type": "change",
+    "equivalence_group_id": "102bc64bc013243f542ee9fe",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C04-019",
+    "competency_id": "G5-C04",
+    "grade": 5,
+    "evidence_type": "change",
+    "equivalence_group_id": "1e0f18a5a43b2b4168c07e0e",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "AP-G5-C04-P01",
+    "competency_id": "G5-C04",
+    "grade": 5,
+    "evidence_type": "total_price",
+    "equivalence_group_id": "e7f328df91a4a2d5a4ccc6",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "AP-G5-C04-P02",
+    "competency_id": "G5-C04",
+    "grade": 5,
+    "evidence_type": "budget",
+    "equivalence_group_id": "4afa42f0ba09fc16f41ffd",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "AP-G5-C04-P03",
+    "competency_id": "G5-C04",
+    "grade": 5,
+    "evidence_type": "compare_cost",
+    "equivalence_group_id": "5308186c521cd59a5d9b7d",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C05-002",
+    "competency_id": "G5-C05",
+    "grade": 5,
+    "evidence_type": "gcd",
+    "equivalence_group_id": "089a91ffc9d08ef337f4717e",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C05-003",
+    "competency_id": "G5-C05",
+    "grade": 5,
+    "evidence_type": "lcm",
+    "equivalence_group_id": "b28e5611c77745dc675d7fda",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C05-005",
+    "competency_id": "G5-C05",
+    "grade": 5,
+    "evidence_type": "lcm",
+    "equivalence_group_id": "28bba799cd68519ba392dc29",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C05-007",
+    "competency_id": "G5-C05",
+    "grade": 5,
+    "evidence_type": "lcm",
+    "equivalence_group_id": "27096bd7b7022b837cbe0474",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C05-008",
+    "competency_id": "G5-C05",
+    "grade": 5,
+    "evidence_type": "gcd",
+    "equivalence_group_id": "bb14f1a95a1989749063b390",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C05-010",
+    "competency_id": "G5-C05",
+    "grade": 5,
+    "evidence_type": "gcd",
+    "equivalence_group_id": "e54b9f0b4c187bacd9a0638b",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C05-011",
+    "competency_id": "G5-C05",
+    "grade": 5,
+    "evidence_type": "lcm",
+    "equivalence_group_id": "f506e9ce6348314c24bf9d32",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C05-013",
+    "competency_id": "G5-C05",
+    "grade": 5,
+    "evidence_type": "lcm",
+    "equivalence_group_id": "55c8fc95adbf155b7c045916",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C05-014",
+    "competency_id": "G5-C05",
+    "grade": 5,
+    "evidence_type": "gcd",
+    "equivalence_group_id": "ef5fd474b8b458c9f4efd6f9",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C05-016",
+    "competency_id": "G5-C05",
+    "grade": 5,
+    "evidence_type": "gcd",
+    "equivalence_group_id": "4c773cb32396be9ca3c46051",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C05-018",
+    "competency_id": "G5-C05",
+    "grade": 5,
+    "evidence_type": "gcd",
+    "equivalence_group_id": "b2309b61e8f8e4c9ef4a13e9",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C05-019",
+    "competency_id": "G5-C05",
+    "grade": 5,
+    "evidence_type": "lcm",
+    "equivalence_group_id": "6a557d6bb273d3f83e0a0fb6",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "AP-G5-C05-P01",
+    "competency_id": "G5-C05",
+    "grade": 5,
+    "evidence_type": "story_lcm",
+    "equivalence_group_id": "25a06c6fcdbd1e11f83ae8",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "AP-G5-C05-P02",
+    "competency_id": "G5-C05",
+    "grade": 5,
+    "evidence_type": "story_gcd",
+    "equivalence_group_id": "4c14067d9832d17ff39bfc",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C06-002",
+    "competency_id": "G5-C06",
+    "grade": 5,
+    "evidence_type": "comparison",
+    "equivalence_group_id": "16508e49dfe39718177f0f1d",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C06-003",
+    "competency_id": "G5-C06",
+    "grade": 5,
+    "evidence_type": "comparison",
+    "equivalence_group_id": "ffd6a6c0c44466ef4c58673b",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C06-005",
+    "competency_id": "G5-C06",
+    "grade": 5,
+    "evidence_type": "comparison",
+    "equivalence_group_id": "19c32fb4174735f2fe71edab",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C06-007",
+    "competency_id": "G5-C06",
+    "grade": 5,
+    "evidence_type": "comparison",
+    "equivalence_group_id": "bcc1a41bddf77970f82beaea",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C06-008",
+    "competency_id": "G5-C06",
+    "grade": 5,
+    "evidence_type": "mixed_compare",
+    "equivalence_group_id": "f3dbc8b1871ab5c617ce6e59",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C06-010",
+    "competency_id": "G5-C06",
+    "grade": 5,
+    "evidence_type": "comparison",
+    "equivalence_group_id": "dcd26585067a4887b245ebe6",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C06-011",
+    "competency_id": "G5-C06",
+    "grade": 5,
+    "evidence_type": "comparison",
+    "equivalence_group_id": "93aebf916c226a3abfd6afea",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C06-013",
+    "competency_id": "G5-C06",
+    "grade": 5,
+    "evidence_type": "comparison",
+    "equivalence_group_id": "40a04f4fa01e4533ee74476d",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C06-014",
+    "competency_id": "G5-C06",
+    "grade": 5,
+    "evidence_type": "comparison",
+    "equivalence_group_id": "6338ee31ce55e7bfa60439d0",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C06-016",
+    "competency_id": "G5-C06",
+    "grade": 5,
+    "evidence_type": "mixed_compare",
+    "equivalence_group_id": "5f58280426bbef0d54fe3f55",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C06-018",
+    "competency_id": "G5-C06",
+    "grade": 5,
+    "evidence_type": "comparison",
+    "equivalence_group_id": "6b7ca59de1b043c558b80936",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C06-019",
+    "competency_id": "G5-C06",
+    "grade": 5,
+    "evidence_type": "comparison",
+    "equivalence_group_id": "2432ee22ec9a20dd5ac4d0da",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "AP-G5-C06-P01",
+    "competency_id": "G5-C06",
+    "grade": 5,
+    "evidence_type": "mixed_compare",
+    "equivalence_group_id": "63bcd178fcbd2dfae81a90",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "AP-G5-C06-P02",
+    "competency_id": "G5-C06",
+    "grade": 5,
+    "evidence_type": "ordering",
+    "equivalence_group_id": "dbec15cab48bebf6bd81f4",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C07-002",
+    "competency_id": "G5-C07",
+    "grade": 5,
+    "evidence_type": "subtraction",
+    "equivalence_group_id": "073770d0a0bedbbc57687e9b",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C07-003",
+    "competency_id": "G5-C07",
+    "grade": 5,
+    "evidence_type": "addition",
+    "equivalence_group_id": "50c0107e0da457f42f017dba",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C07-005",
+    "competency_id": "G5-C07",
+    "grade": 5,
+    "evidence_type": "addition",
+    "equivalence_group_id": "039336e47541d04c43a6e51d",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C07-007",
+    "competency_id": "G5-C07",
+    "grade": 5,
+    "evidence_type": "addition",
+    "equivalence_group_id": "aa03edbf6efa4c41ed7c7d31",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C07-008",
+    "competency_id": "G5-C07",
+    "grade": 5,
+    "evidence_type": "subtraction",
+    "equivalence_group_id": "f41d5558e59837e842547207",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C07-010",
+    "competency_id": "G5-C07",
+    "grade": 5,
+    "evidence_type": "subtraction",
+    "equivalence_group_id": "eaaf2708d810b356389c8663",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C07-011",
+    "competency_id": "G5-C07",
+    "grade": 5,
+    "evidence_type": "addition",
+    "equivalence_group_id": "f9c363a84bcc9a21ab249f03",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C07-013",
+    "competency_id": "G5-C07",
+    "grade": 5,
+    "evidence_type": "addition",
+    "equivalence_group_id": "b8402fb009db2bcb71d614fc",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C07-014",
+    "competency_id": "G5-C07",
+    "grade": 5,
+    "evidence_type": "subtraction",
+    "equivalence_group_id": "aba0422f7338dd4a3d683a4e",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C07-016",
+    "competency_id": "G5-C07",
+    "grade": 5,
+    "evidence_type": "subtraction",
+    "equivalence_group_id": "edc1846664f265d063895817",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C07-018",
+    "competency_id": "G5-C07",
+    "grade": 5,
+    "evidence_type": "subtraction",
+    "equivalence_group_id": "f99fe998a28e65596423b7bc",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C07-019",
+    "competency_id": "G5-C07",
+    "grade": 5,
+    "evidence_type": "addition",
+    "equivalence_group_id": "4e7569694df84b3acef29208",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "AP-G5-C07-P01",
+    "competency_id": "G5-C07",
+    "grade": 5,
+    "evidence_type": "story_fraction",
+    "equivalence_group_id": "5c06d4d04626e7077fc688",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "AP-G5-C07-P02",
+    "competency_id": "G5-C07",
+    "grade": 5,
+    "evidence_type": "story_fraction",
+    "equivalence_group_id": "fdf3cfc6f32de9f114d478",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C08-002",
+    "competency_id": "G5-C08",
+    "grade": 5,
+    "evidence_type": "percent",
+    "equivalence_group_id": "20092161fb728bbba75a0cef",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C08-003",
+    "competency_id": "G5-C08",
+    "grade": 5,
+    "evidence_type": "percent",
+    "equivalence_group_id": "c14a50ea6cee580173c4bc9a",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C08-005",
+    "competency_id": "G5-C08",
+    "grade": 5,
+    "evidence_type": "percent",
+    "equivalence_group_id": "3a2ce29e56e97d471fface30",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C08-007",
+    "competency_id": "G5-C08",
+    "grade": 5,
+    "evidence_type": "percent",
+    "equivalence_group_id": "a61cc03c73a938930e70fb2a",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C08-008",
+    "competency_id": "G5-C08",
+    "grade": 5,
+    "evidence_type": "percent",
+    "equivalence_group_id": "ca12775d2766d56b19e96b34",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C08-010",
+    "competency_id": "G5-C08",
+    "grade": 5,
+    "evidence_type": "percent",
+    "equivalence_group_id": "33233e7694c083dfdea96d24",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C08-011",
+    "competency_id": "G5-C08",
+    "grade": 5,
+    "evidence_type": "decimal",
+    "equivalence_group_id": "b3be7874f1a0b76da3d523ee",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C08-013",
+    "competency_id": "G5-C08",
+    "grade": 5,
+    "evidence_type": "decimal",
+    "equivalence_group_id": "1d9111d3ae6ee2cdfa717bae",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C08-014",
+    "competency_id": "G5-C08",
+    "grade": 5,
+    "evidence_type": "decimal",
+    "equivalence_group_id": "ad2ff6ce944fe443f0a6018a",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C08-016",
+    "competency_id": "G5-C08",
+    "grade": 5,
+    "evidence_type": "decimal",
+    "equivalence_group_id": "6258b9e22693379c77fc11ce",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C08-018",
+    "competency_id": "G5-C08",
+    "grade": 5,
+    "evidence_type": "decimal",
+    "equivalence_group_id": "4cd64838cff65b28324e2c97",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C08-019",
+    "competency_id": "G5-C08",
+    "grade": 5,
+    "evidence_type": "decimal",
+    "equivalence_group_id": "8a93a1b5422ae7224afe165c",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "AP-G5-C08-P01",
+    "competency_id": "G5-C08",
+    "grade": 5,
+    "evidence_type": "hundredths",
+    "equivalence_group_id": "e2e2535de56b4d3efdc247",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "AP-G5-C08-P02",
+    "competency_id": "G5-C08",
+    "grade": 5,
+    "evidence_type": "reverse_percent",
+    "equivalence_group_id": "4fecbf2a1a89ead116c434",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "AP-G5-C08-P03",
+    "competency_id": "G5-C08",
+    "grade": 5,
+    "evidence_type": "compare_representations",
+    "equivalence_group_id": "54bb76a0b04825a3af735d",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C09-002",
+    "competency_id": "G5-C09",
+    "grade": 5,
+    "evidence_type": "equation_mul",
+    "equivalence_group_id": "9ad3edd9a6a361dd064e5205",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C09-003",
+    "competency_id": "G5-C09",
+    "grade": 5,
+    "evidence_type": "equation_mul",
+    "equivalence_group_id": "fba3bc1b17c7e367e73e37de",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C09-005",
+    "competency_id": "G5-C09",
+    "grade": 5,
+    "evidence_type": "equation_mul",
+    "equivalence_group_id": "8182d770e14737ea40471a39",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C09-007",
+    "competency_id": "G5-C09",
+    "grade": 5,
+    "evidence_type": "equation_mul",
+    "equivalence_group_id": "deacf446e94aea5562cbf648",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C09-008",
+    "competency_id": "G5-C09",
+    "grade": 5,
+    "evidence_type": "pattern_mul",
+    "equivalence_group_id": "7b42beeeabca4498fa679703",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C09-010",
+    "competency_id": "G5-C09",
+    "grade": 5,
+    "evidence_type": "equation_mul",
+    "equivalence_group_id": "417515ff2a3b2949d9846cce",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C09-011",
+    "competency_id": "G5-C09",
+    "grade": 5,
+    "evidence_type": "equation_mul",
+    "equivalence_group_id": "13bfe17b0465df38c0a65661",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C09-013",
+    "competency_id": "G5-C09",
+    "grade": 5,
+    "evidence_type": "equation_mul",
+    "equivalence_group_id": "a22261bd8b068d1543de269c",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C09-014",
+    "competency_id": "G5-C09",
+    "grade": 5,
+    "evidence_type": "equation_mul",
+    "equivalence_group_id": "f6f2c36f1a1cd5f4dfdb1043",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C09-016",
+    "competency_id": "G5-C09",
+    "grade": 5,
+    "evidence_type": "pattern_mul",
+    "equivalence_group_id": "349e94a0ee8fc485d84d9fe5",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C09-018",
+    "competency_id": "G5-C09",
+    "grade": 5,
+    "evidence_type": "equation_mul",
+    "equivalence_group_id": "8d8fd1f5122260757c6d56f6",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C09-019",
+    "competency_id": "G5-C09",
+    "grade": 5,
+    "evidence_type": "equation_mul",
+    "equivalence_group_id": "c54a402aeddec8d25cf8e9d0",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "AP-G5-C09-P01",
+    "competency_id": "G5-C09",
+    "grade": 5,
+    "evidence_type": "equation_add",
+    "equivalence_group_id": "bc7ca101226816d15a7ffc",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "AP-G5-C09-P02",
+    "competency_id": "G5-C09",
+    "grade": 5,
+    "evidence_type": "pattern_add",
+    "equivalence_group_id": "56fbfbc64833c6bfcb1b0a",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "AP-G5-C09-P03",
+    "competency_id": "G5-C09",
+    "grade": 5,
+    "evidence_type": "pattern_div",
+    "equivalence_group_id": "2dd7ef63d7d4c54ace29f8",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C10-002",
+    "competency_id": "G5-C10",
+    "grade": 5,
+    "evidence_type": "square",
+    "equivalence_group_id": "87f3f4a1d3f567f488ab5a6a",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C10-003",
+    "competency_id": "G5-C10",
+    "grade": 5,
+    "evidence_type": "rectangle",
+    "equivalence_group_id": "d9db379725fa688aad3f3878",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C10-005",
+    "competency_id": "G5-C10",
+    "grade": 5,
+    "evidence_type": "rectangle",
+    "equivalence_group_id": "be1477ca6235bf89f4e3d285",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C10-007",
+    "competency_id": "G5-C10",
+    "grade": 5,
+    "evidence_type": "rectangle",
+    "equivalence_group_id": "c86a7d4878333bdfe4497011",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C10-009",
+    "competency_id": "G5-C10",
+    "grade": 5,
+    "evidence_type": "rectangle",
+    "equivalence_group_id": "fead133f3ca75e3d1b8250a5",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C10-011",
+    "competency_id": "G5-C10",
+    "grade": 5,
+    "evidence_type": "rectangle",
+    "equivalence_group_id": "2f9fa5eae1b8d3c4b6135a5e",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C10-013",
+    "competency_id": "G5-C10",
+    "grade": 5,
+    "evidence_type": "rectangle",
+    "equivalence_group_id": "e15f41748354df90d4fc16e0",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C10-015",
+    "competency_id": "G5-C10",
+    "grade": 5,
+    "evidence_type": "rectangle",
+    "equivalence_group_id": "0d33aa5760c059acb284c705",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C10-017",
+    "competency_id": "G5-C10",
+    "grade": 5,
+    "evidence_type": "rectangle",
+    "equivalence_group_id": "25739ed443353e00c3ac08fd",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C10-018",
+    "competency_id": "G5-C10",
+    "grade": 5,
+    "evidence_type": "square",
+    "equivalence_group_id": "982c781dd97720ac98ff3239",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "AP-G5-C10-P01",
+    "competency_id": "G5-C10",
+    "grade": 5,
+    "evidence_type": "perimeter_polygon",
+    "equivalence_group_id": "78ff5b6779e6ba3aa91771",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "AP-G5-C10-P02",
+    "competency_id": "G5-C10",
+    "grade": 5,
+    "evidence_type": "missing_side",
+    "equivalence_group_id": "e3a5b105f1d18fd89abc03",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "AP-G5-C10-P03",
+    "competency_id": "G5-C10",
+    "grade": 5,
+    "evidence_type": "context_perimeter",
+    "equivalence_group_id": "260e753e6b29ec8f6d02ce",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C11-002",
+    "competency_id": "G5-C11",
+    "grade": 5,
+    "evidence_type": "triangle",
+    "equivalence_group_id": "6abf17d02c14e9485839667a",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C11-003",
+    "competency_id": "G5-C11",
+    "grade": 5,
+    "evidence_type": "rectangle",
+    "equivalence_group_id": "283758136d916f4bba8d2dc0",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C11-005",
+    "competency_id": "G5-C11",
+    "grade": 5,
+    "evidence_type": "rectangle",
+    "equivalence_group_id": "ee99d7e475fdd63e11123573",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C11-007",
+    "competency_id": "G5-C11",
+    "grade": 5,
+    "evidence_type": "rectangle",
+    "equivalence_group_id": "67c3253e203f614ebfa8fc98",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C11-008",
+    "competency_id": "G5-C11",
+    "grade": 5,
+    "evidence_type": "triangle",
+    "equivalence_group_id": "c8f073b0e31722f6ecb9d24f",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C11-010",
+    "competency_id": "G5-C11",
+    "grade": 5,
+    "evidence_type": "triangle",
+    "equivalence_group_id": "c6d970b872a9c16d75b5b352",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C11-011",
+    "competency_id": "G5-C11",
+    "grade": 5,
+    "evidence_type": "rectangle",
+    "equivalence_group_id": "41b8dcc767a42ae82bb6be2b",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C11-013",
+    "competency_id": "G5-C11",
+    "grade": 5,
+    "evidence_type": "rectangle",
+    "equivalence_group_id": "993f5d57c923beeea79df191",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C11-014",
+    "competency_id": "G5-C11",
+    "grade": 5,
+    "evidence_type": "triangle",
+    "equivalence_group_id": "758b54154faeb81f4c704b1d",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C11-016",
+    "competency_id": "G5-C11",
+    "grade": 5,
+    "evidence_type": "triangle",
+    "equivalence_group_id": "2a64fbd31ca2f19460655b7b",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C11-018",
+    "competency_id": "G5-C11",
+    "grade": 5,
+    "evidence_type": "triangle",
+    "equivalence_group_id": "778c3e3c6ba9ac892b736d9b",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C11-019",
+    "competency_id": "G5-C11",
+    "grade": 5,
+    "evidence_type": "rectangle",
+    "equivalence_group_id": "03955d7e35cc1f10ead541e5",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "AP-G5-C11-P01",
+    "competency_id": "G5-C11",
+    "grade": 5,
+    "evidence_type": "area_square",
+    "equivalence_group_id": "8942b24b00028e1e3b8fec",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "AP-G5-C11-P02",
+    "competency_id": "G5-C11",
+    "grade": 5,
+    "evidence_type": "area_composite",
+    "equivalence_group_id": "35eed4d68e4f019c405c97",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C12-002",
+    "competency_id": "G5-C12",
+    "grade": 5,
+    "evidence_type": "angle",
+    "equivalence_group_id": "d109d85852ac2cc2bf212c92",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C12-003",
+    "competency_id": "G5-C12",
+    "grade": 5,
+    "evidence_type": "duration",
+    "equivalence_group_id": "f9d09fd55c5d29410eb7fcbd",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C12-005",
+    "competency_id": "G5-C12",
+    "grade": 5,
+    "evidence_type": "duration",
+    "equivalence_group_id": "b93eb3c0d2bbd5f93cc44ddc",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C12-007",
+    "competency_id": "G5-C12",
+    "grade": 5,
+    "evidence_type": "duration",
+    "equivalence_group_id": "9245a09d5a5e34d1c486b202",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C12-008",
+    "competency_id": "G5-C12",
+    "grade": 5,
+    "evidence_type": "angle",
+    "equivalence_group_id": "95f988c4b833ebe93b682367",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C12-010",
+    "competency_id": "G5-C12",
+    "grade": 5,
+    "evidence_type": "angle",
+    "equivalence_group_id": "5114b4e0c7746568180251ea",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C12-011",
+    "competency_id": "G5-C12",
+    "grade": 5,
+    "evidence_type": "duration",
+    "equivalence_group_id": "0dfeee617c4878fce4de531b",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C12-013",
+    "competency_id": "G5-C12",
+    "grade": 5,
+    "evidence_type": "duration",
+    "equivalence_group_id": "fdcc6d08d39c47e01e8642f0",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C12-014",
+    "competency_id": "G5-C12",
+    "grade": 5,
+    "evidence_type": "angle",
+    "equivalence_group_id": "b6983bdbaae713c5527e8c05",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C12-016",
+    "competency_id": "G5-C12",
+    "grade": 5,
+    "evidence_type": "angle",
+    "equivalence_group_id": "7779596b47fbc5b38b181167",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C12-018",
+    "competency_id": "G5-C12",
+    "grade": 5,
+    "evidence_type": "angle",
+    "equivalence_group_id": "b4cffab48b97c6e12b05d720",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C12-019",
+    "competency_id": "G5-C12",
+    "grade": 5,
+    "evidence_type": "duration",
+    "equivalence_group_id": "0954ea878364c8704dc8d95c",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "AP-G5-C12-P01",
+    "competency_id": "G5-C12",
+    "grade": 5,
+    "evidence_type": "right_angle",
+    "equivalence_group_id": "322c937884f4d72deeaa15",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "AP-G5-C12-P02",
+    "competency_id": "G5-C12",
+    "grade": 5,
+    "evidence_type": "time_end",
+    "equivalence_group_id": "49d33c8dd15ae470a6679a",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C13-002",
+    "competency_id": "G5-C13",
+    "grade": 5,
+    "evidence_type": "grid",
+    "equivalence_group_id": "c7089a40236b23e2716013b5",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C13-003",
+    "competency_id": "G5-C13",
+    "grade": 5,
+    "evidence_type": "grid",
+    "equivalence_group_id": "7b6ab38b3a056700a8da5f9c",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C13-005",
+    "competency_id": "G5-C13",
+    "grade": 5,
+    "evidence_type": "grid",
+    "equivalence_group_id": "e88cd11c4408ef52554a1993",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C13-007",
+    "competency_id": "G5-C13",
+    "grade": 5,
+    "evidence_type": "grid",
+    "equivalence_group_id": "14caca2a54d5ef960625554c",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C13-008",
+    "competency_id": "G5-C13",
+    "grade": 5,
+    "evidence_type": "grid",
+    "equivalence_group_id": "00faad02dc59eca748d44b0a",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C13-010",
+    "competency_id": "G5-C13",
+    "grade": 5,
+    "evidence_type": "grid",
+    "equivalence_group_id": "cb1a745745862e13ecad3afb",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C13-011",
+    "competency_id": "G5-C13",
+    "grade": 5,
+    "evidence_type": "grid",
+    "equivalence_group_id": "3ef46df0290d33d5af44dc78",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C13-013",
+    "competency_id": "G5-C13",
+    "grade": 5,
+    "evidence_type": "grid",
+    "equivalence_group_id": "af33bb9fc27cdf4242cd8d73",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C13-014",
+    "competency_id": "G5-C13",
+    "grade": 5,
+    "evidence_type": "grid",
+    "equivalence_group_id": "1f6873e8b6ae5d3bdabee5ea",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C13-016",
+    "competency_id": "G5-C13",
+    "grade": 5,
+    "evidence_type": "grid",
+    "equivalence_group_id": "982f1e082f90486398d5e7da",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C13-018",
+    "competency_id": "G5-C13",
+    "grade": 5,
+    "evidence_type": "grid",
+    "equivalence_group_id": "6582eba1f3899d7fc16730cb",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C13-019",
+    "competency_id": "G5-C13",
+    "grade": 5,
+    "evidence_type": "grid",
+    "equivalence_group_id": "7e82ebafa0a5fda32fb447a2",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "AP-G5-C13-P01",
+    "competency_id": "G5-C13",
+    "grade": 5,
+    "evidence_type": "solid_properties",
+    "equivalence_group_id": "2d71eca2fd12b37364e01a",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "AP-G5-C13-P02",
+    "competency_id": "G5-C13",
+    "grade": 5,
+    "evidence_type": "solid_properties",
+    "equivalence_group_id": "2fc6cc0b876c852429894d",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "AP-G5-C13-P03",
+    "competency_id": "G5-C13",
+    "grade": 5,
+    "evidence_type": "solid_properties",
+    "equivalence_group_id": "90e753b78db1968b6b2631",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "AP-G5-C13-P04",
+    "competency_id": "G5-C13",
+    "grade": 5,
+    "evidence_type": "solid_properties",
+    "equivalence_group_id": "30675429b2ab3979cbcf13",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "AP-G5-C13-P05",
+    "competency_id": "G5-C13",
+    "grade": 5,
+    "evidence_type": "solid_properties",
+    "equivalence_group_id": "1b2fc5b97f0fe871ebc6f9",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "AP-G5-C13-P06",
+    "competency_id": "G5-C13",
+    "grade": 5,
+    "evidence_type": "grid_multistep",
+    "equivalence_group_id": "f80a0c1a4947151cdbd660",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "AP-G5-C13-P07",
+    "competency_id": "G5-C13",
+    "grade": 5,
+    "evidence_type": "grid_multistep",
+    "equivalence_group_id": "d31bb753d8beb7335b3796",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C14-002",
+    "competency_id": "G5-C14",
+    "grade": 5,
+    "evidence_type": "compare",
+    "equivalence_group_id": "5fc7b635d9a9eed47906b8c3",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C14-003",
+    "competency_id": "G5-C14",
+    "grade": 5,
+    "evidence_type": "total",
+    "equivalence_group_id": "75c94027a1eb46923021bd46",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C14-005",
+    "competency_id": "G5-C14",
+    "grade": 5,
+    "evidence_type": "compare",
+    "equivalence_group_id": "4cc4440b2b41a29235f5be5d",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C14-007",
+    "competency_id": "G5-C14",
+    "grade": 5,
+    "evidence_type": "total",
+    "equivalence_group_id": "1f253ef1346d6fa302f6d8cd",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C14-008",
+    "competency_id": "G5-C14",
+    "grade": 5,
+    "evidence_type": "difference",
+    "equivalence_group_id": "d21dd25a706833636fc28fc7",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C14-010",
+    "competency_id": "G5-C14",
+    "grade": 5,
+    "evidence_type": "compare",
+    "equivalence_group_id": "45f02c8c46700d0d5a4b07ae",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C14-011",
+    "competency_id": "G5-C14",
+    "grade": 5,
+    "evidence_type": "total",
+    "equivalence_group_id": "e8d9d4aa65dcc3f99ec7a0a5",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C14-013",
+    "competency_id": "G5-C14",
+    "grade": 5,
+    "evidence_type": "compare",
+    "equivalence_group_id": "a83e72ece56ffe1765c58bf0",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C14-014",
+    "competency_id": "G5-C14",
+    "grade": 5,
+    "evidence_type": "compare",
+    "equivalence_group_id": "45b59497e90e72674a093c49",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C14-016",
+    "competency_id": "G5-C14",
+    "grade": 5,
+    "evidence_type": "difference",
+    "equivalence_group_id": "901571e0405b2282991c5afc",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C14-018",
+    "competency_id": "G5-C14",
+    "grade": 5,
+    "evidence_type": "compare",
+    "equivalence_group_id": "90ad8714255c2731d0c259ce",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  },
+  {
+    "question_id": "G5-C14-019",
+    "competency_id": "G5-C14",
+    "grade": 5,
+    "evidence_type": "total",
+    "equivalence_group_id": "6331f846f76ef3e0b6cdb8cf",
+    "eligibility": "CANDIDATE_ONLY",
+    "requires_fresh_independent_attempt": true
+  }
+]
