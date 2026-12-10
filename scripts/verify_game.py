@@ -25,4 +25,4 @@ for cid,route in routes.items():
  assert f'game/rpg/AS07/monster-{route[1]}.webp' in paths,cid
  if len(route)==3: assert f'game/rpg/AS16/boss-{route[2]}-idle.webp' in paths,cid
 for region in r['regions']: assert f"game/regions/{region['id']}.webp" in paths
-print(f'PASS {len(routes)} encounter routes; no new runtime assets')
+print(f'PASS {len(routes)} encounter routes; existing gameplay mapping preserved')

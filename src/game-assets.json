@@ -1662,6 +1662,86 @@
       "width": 640,
       "height": 585,
       "source": "CP08.6 approved training dummy"
+    },
+    {
+      "path": "game/rpg/AS24/npc-village-guard.webp",
+      "sha256": "5706ad46b9495a73b3cc70359e07374f6a871a09d5290806901141a4b5d3be12",
+      "width": 512,
+      "height": 512,
+      "bytes": 65506,
+      "source": "KaliKita_AS24_Nusantara_Asset_Pack_v1.0.0(2).zip:runtime/npc-village-guard.webp"
+    },
+    {
+      "path": "game/rpg/AS24/npc-market-merchant.webp",
+      "sha256": "d3c5e304586eea315f53b91a7717002a9794542844ae18da94142b06570b053f",
+      "width": 512,
+      "height": 512,
+      "bytes": 54088,
+      "source": "KaliKita_AS24_Nusantara_Asset_Pack_v1.0.0(2).zip:runtime/npc-market-merchant.webp"
+    },
+    {
+      "path": "game/rpg/AS24/npc-farmer.webp",
+      "sha256": "5fd75c101c21b8e0723460af722badc2844c521e27ce4e0e0a97f5ce1c402047",
+      "width": 512,
+      "height": 512,
+      "bytes": 67558,
+      "source": "KaliKita_AS24_Nusantara_Asset_Pack_v1.0.0(2).zip:runtime/npc-farmer.webp"
+    },
+    {
+      "path": "game/rpg/AS24/npc-artisan.webp",
+      "sha256": "b25a28aa3d302130fd68e57424cfc7c300c48de83c7cd9b7a7f689b3808db7a0",
+      "width": 512,
+      "height": 512,
+      "bytes": 59696,
+      "source": "KaliKita_AS24_Nusantara_Asset_Pack_v1.0.0(2).zip:runtime/npc-artisan.webp"
+    },
+    {
+      "path": "game/rpg/AS24/bg-nusantara-market.webp",
+      "sha256": "df3b28c1fc4820863791e45494efffc81e123e22f5a3f1e374d5549c5ecfb11d",
+      "width": 480,
+      "height": 270,
+      "bytes": 62446,
+      "source": "KaliKita_AS24_Nusantara_Asset_Pack_v1.0.0(2).zip:runtime/bg-nusantara-market.webp"
+    },
+    {
+      "path": "game/rpg/AS24/bg-terraced-rice-fields.webp",
+      "sha256": "09244526f77a9ae1452e4fec3e10b2be13edbce8201b08d6ce317c9cfe229098",
+      "width": 480,
+      "height": 270,
+      "bytes": 67108,
+      "source": "KaliKita_AS24_Nusantara_Asset_Pack_v1.0.0(2).zip:runtime/bg-terraced-rice-fields.webp"
+    },
+    {
+      "path": "game/rpg/AS24/bg-village-pendopo.webp",
+      "sha256": "12482ca971c94220d0fa3af7839071df56c8d6b5766d8a3e6c54f140a9a4188f",
+      "width": 480,
+      "height": 270,
+      "bytes": 61474,
+      "source": "KaliKita_AS24_Nusantara_Asset_Pack_v1.0.0(2).zip:runtime/bg-village-pendopo.webp"
+    },
+    {
+      "path": "game/rpg/AS20/vfx-shield-glow.webp",
+      "sha256": "951f1d92aad6d3d2e220e4bb699ad5d3929275dd1aeff52893b620abd4eb52db",
+      "width": 256,
+      "height": 256,
+      "bytes": 5834,
+      "source": "KaliKita_Master_Asset_Pack_v1.4.0.zip:OPTIONAL/AS20/vfx-shield-glow.webp"
+    },
+    {
+      "path": "game/rpg/AS20/vfx-monster-hit-reaction.webp",
+      "sha256": "1a5f5f7935e5e76adba7c36487b75c7573664f4813b706409f456447578246a5",
+      "width": 384,
+      "height": 384,
+      "bytes": 9274,
+      "source": "KaliKita_Master_Asset_Pack_v1.4.0.zip:OPTIONAL/AS20/vfx-monster-hit-reaction.webp"
+    },
+    {
+      "path": "game/rpg/AS20/vfx-quest-completed-burst.webp",
+      "sha256": "812a5073d3c6002899bda1318e3cd1b72a989c1665bbc5b6116b0b041f32ac96",
+      "width": 384,
+      "height": 384,
+      "bytes": 11660,
+      "source": "KaliKita_Master_Asset_Pack_v1.4.0.zip:OPTIONAL/AS20/vfx-quest-completed-burst.webp"
     }
   ]
 }

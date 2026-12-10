@@ -1,0 +1,45 @@
+/* CP10.4. Local art, short finite transitions; game rules and hit counts are unchanged. */
+.lobby-kiko{position:absolute;right:8%;bottom:22%;z-index:1;pointer-events:none;filter:drop-shadow(0 3px 3px #0006)}
+.lobby-kiko .kiko-mascot{width:clamp(42px,12vw,76px);height:auto;object-fit:contain}
+.victory-kiko{position:absolute;bottom:8%;right:8%;z-index:2;pointer-events:none}
+.numeria-guide{display:flex;align-items:center;gap:8px}.numeria-guide p{margin:0}
+.numeria-regions .region-mission{font-size:.86rem;line-height:1.35;margin:0;min-width:0;overflow-wrap:anywhere}
+.numeria-regions article[data-fog=true]>img{filter:saturate(.3) contrast(.75);opacity:.65}
+.numeria-regions article[data-fog=true] .region-mission{color:var(--muted,#555)}
+.living-region{display:grid;grid-template-columns:minmax(0,1fr);gap:0;border-radius:16px;overflow:hidden;border:1px solid #b99249;background:#fff9eb;color:#29213e;min-width:0}
+.living-scene-art{position:relative;isolation:isolate;width:100%;max-width:480px;aspect-ratio:16/9;justify-self:center;overflow:hidden;background:#35334d}
+.living-region-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-1}
+.living-scene-art:after{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(transparent 60%,#15132a80)}
+.living-npc,.living-scene-art>.kiko-mascot{position:absolute;bottom:0;left:50%;transform:translateX(-50%);width:46%;height:90%;object-fit:contain;object-position:center bottom;filter:drop-shadow(0 4px 5px #0007);animation:none}
+.living-scene-dialogue{padding:12px 15px;display:grid;gap:5px;min-width:0;overflow-wrap:anywhere}.living-scene-dialogue p,.living-scene-dialogue h3{margin:0}.living-scene-dialogue h3{font-size:1.05rem;color:#503279}.living-scene-dialogue strong{color:#7b4b14}
+@media(min-width:680px){.living-region{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}.living-scene-art{width:100%}.living-scene-dialogue{padding:16px}}
+/* Align effects to the existing .15s attack and .4s impact audio offsets. Never replay saved results. */
+.rpg-battle[data-animate=false] .rpg-hero,.rpg-battle[data-animate=false] .rpg-monster{animation:none!important}
+.rpg-battle[data-animate=true][data-outcome=correct] .rpg-hero,.rpg-battle[data-animate=true][data-outcome=assisted] .rpg-hero{animation:kk-lunge .38s .15s ease-out both}
+.rpg-battle[data-animate=true][data-outcome=correct] .rpg-monster,.rpg-battle[data-animate=true][data-outcome=assisted] .rpg-monster{animation:kk-hit .38s .4s ease-out both}
+.rpg-battle[data-animate=true][data-counter=true] .rpg-monster{animation:kk-counter .42s .05s ease-out both}
+.rpg-battle[data-animate=true][data-counter=true] .rpg-hero{animation:kk-guard .28s .35s ease-out both}
+.rpg-battle[data-victory=true][data-animate=true] .rpg-monster{animation:kk-defeat .52s .4s ease-out both}
+.rpg-battle .rpg-strike{inset:auto;left:25%;bottom:10%;width:50%;height:80%;animation:kk-projectile .4s .15s ease-out both}
+.rpg-battle .rpg-counter-effect{animation:kk-counter-slash .42s .04s ease-out both}
+.rpg-shield-effect,.rpg-impact-effect{position:absolute;bottom:0;width:42%;height:95%;object-fit:contain;pointer-events:none;z-index:3;animation:kk-impact .43s .4s ease-out both}
+.rpg-shield-effect{left:1%}.rpg-impact-effect{right:1%}
+@keyframes kk-lunge{0%,100%{transform:translateX(0)}45%{transform:translateX(12%)}}
+@keyframes kk-hit{0%,100%{transform:translateX(0)}40%{transform:translateX(9%);filter:brightness(1.22)}}
+@keyframes kk-counter{0%,100%{transform:translateX(0)}48%{transform:translateX(-12%)}}
+@keyframes kk-guard{0%,100%{transform:translateX(0)}45%{transform:translateX(-4%)}}
+@keyframes kk-defeat{0%{opacity:1}45%{transform:translateX(6%);opacity:1}100%{transform:translateX(0);opacity:.35}}
+@keyframes kk-projectile{0%{opacity:0;transform:translateX(-25%) scale(.65)}45%{opacity:1}100%{opacity:0;transform:translateX(35%) scale(1.05)}}
+@keyframes kk-counter-slash{0%{opacity:0;transform:translateX(40%) scaleX(-1)}55%{opacity:1}100%{opacity:0;transform:translateX(0) scaleX(-1)}}
+@keyframes kk-impact{0%{opacity:0;transform:scale(.65)}35%{opacity:1;transform:scale(1)}100%{opacity:0;transform:scale(1.1)}}
+.near-miss,.kiko-process{margin:6px 0;font-weight:600}
+.reward-ceremony{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(150deg,#30234f,#4f3869);color:#fff3d3;border:1px solid #b99249;border-radius:15px;display:grid;gap:8px;padding:12px;text-align:center}
+.reward-ceremony h3,.reward-ceremony p,.reward-ceremony strong{color:#fff3d3;margin:0}.reward-ceremony-heading{display:flex;align-items:center;justify-content:center;gap:8px}.reward-ceremony-heading h3{font-size:1.1rem}.reward-spark{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;z-index:-1;pointer-events:none;animation:kk-impact .85s ease-out both}
+.reward-chest-card{display:grid;justify-items:center;gap:5px}.reward-chest-animation{position:relative;width:clamp(90px,32vw,140px);aspect-ratio:1}.reward-chest-animation img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0;animation-duration:1.05s;animation-fill-mode:both}
+.reward-chest-animation [data-chest-state=closed]{animation-name:kk-chest-closed}.reward-chest-animation [data-chest-state=opening]{animation-name:kk-chest-opening}.reward-chest-animation [data-chest-state=opened]{animation-name:kk-chest-opened;opacity:1}
+@keyframes kk-chest-closed{0%,24%{opacity:1;transform:scale(.94)}25%,100%{opacity:0}}
+@keyframes kk-chest-opening{0%,24%,63%,100%{opacity:0}25%,62%{opacity:1;transform:scale(1.04)}}
+@keyframes kk-chest-opened{0%,62%{opacity:0;transform:scale(.96)}63%,100%{opacity:1;transform:scale(1)}}
+.reward-earned{display:flex;flex-wrap:wrap;justify-content:center;gap:6px}.reward-earned span{background:#fff0c5;color:#472e18;border-radius:8px;font-weight:700;padding:5px 8px;font-size:.85rem}
+.chest-inventory [data-earned=false] img{filter:none;opacity:.85}.chest-inventory [data-earned=false]{border-style:dashed}
+@media(prefers-reduced-motion:reduce){.rpg-battle[data-animate=true] .rpg-hero,.rpg-battle[data-animate=true] .rpg-monster,.rpg-battle .rpg-strike,.rpg-battle .rpg-counter-effect,.rpg-shield-effect,.rpg-impact-effect,.reward-spark,.reward-chest-animation img{animation:none!important}.rpg-shield-effect,.rpg-impact-effect{opacity:.35}.reward-spark{opacity:.18}.reward-chest-animation img{opacity:0}.reward-chest-animation [data-chest-state=opened]{opacity:1}}

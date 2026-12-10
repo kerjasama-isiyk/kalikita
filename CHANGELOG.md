@@ -1,3 +1,11 @@
+## 0.10.4-alpha — CP10.2–CP10.4 Immersive World
+
+- Regional NPC scenes with seven vetted AS24 assets, story context and named encounters.
+- Kiko in Hero lobby and victory; answer-only attack, hit, guard and projectile effects; no replay of a restored answer.
+- Cosmetic reward receipts derived from saved totals; chest animation and first milestone ceremony; no scoring or DB changes.
+- Existing chest colors remain distinct when locked. Conservative near-miss messages for a single integer key.
+- No new dependencies or generated artwork. Existing curriculum, grade gates, scheduling, XP formulas and backup schema unchanged.
+
 ## 0.10.1-alpha — CP10.1 Foundation & Anti-Slop
 
 - Count genuine completed screening and practice days together with Daily Quest, once per profile/date; preserve formal mastery and existing records.
