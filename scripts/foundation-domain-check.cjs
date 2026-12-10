@@ -1,0 +1,12 @@
+const a=require('node:assert/strict'),p=require('node:path'),w=process.argv[2];
+const f=require(p.join(w,'foundationPresentation.js')),g=require(p.join(w,'gameEngine.js')),l=require(p.join(w,'learningEngine.js')),c=require(p.join(w,'competencyMap.js')),x=require(p.join(w,'concreteActivities.js'));
+const s={id:'d',profileId:'a',grade:4,status:'completed',contentVersion:'1.1.4',policyVersion:'1.1.2',mode:'diagnostic',optional:false};const e={sessionId:s.id,profileId:s.profileId,grade:s.grade,contentVersion:s.contentVersion,policyVersion:s.policyVersion,mode:s.mode,localDate:'2026-12-10',value:1};
+const r=(ss,ee)=>g.gameProgress('a',[],[],[],ss,ee);
+a.equal(r([s],[e]).days,1);a.equal(r([s],[e]).coins,5);a.equal(r([s],[e]).xp,20);a.equal(r([s],[e]).completed,0);a.equal(r([s],[e]).achievements[0].unlocked,true);
+a.equal(r([s,s],[e,e]).days,1);for(const [ss,ee] of [[[s],[{...e,value:null}]],[[{...s,status:'paused'}],[e]],[[s],[{...e,profileId:'b'}]],[[s],[{...e,grade:2}]],[[s],[{...e,mode:'practice'}]],[[{...s,optional:true}],[e]],[[s],[{...e,contentVersion:'old'}]]])a.equal(r(ss,ee).days,0);
+const d={...s,id:'daily',grade:1},de={...e,sessionId:'daily',grade:1,purpose:'competency_evaluation'};a.equal(g.gameProgress('a',[d],[de],[],[s],[e]).days,1);
+a.equal(r([s,{...s,id:'p',mode:'practice'}],[e,{...e,sessionId:'p',mode:'practice',localDate:'2026-12-11'}]).days,2);
+a.equal(f.studyDuration(46417),'Kurang dari 1 menit');a.equal(f.studyPercent(46417,20),3);a.equal(f.studyPercent(9000000,20),100);a.equal(f.studyDuration(60000),'1 menit');
+for(const grade of [1,2,4,5]){let z=l.createSession('a',grade,'diagnostic','d',new Date('2026-12-10T08:00:00Z'));const ids=c.competenciesForGrade(grade).filter(q=>q.required_for_path).map(q=>q.id);a.equal(f.diagnosticCoverage(z,ids).attempted,0);z=l.appendAnswer(z,l.currentQuestion(z).accepted_answers[0],100,new Date('2026-12-10T08:00:00Z'));a.equal(f.diagnosticCoverage(z,ids).attempted,1);a.equal(f.diagnosticCoverage(z,ids).confirmed,0);a.equal(f.diagnosticCoverage({...z,results:{[z.events[0].competencyId]:'unconfirmed'}},ids).confirmed,0);}
+const activities=c.competencies.map(q=>x.concreteActivity(q.id));a.equal(activities.length,50);a.ok(activities.every(q=>q&&q.length>30));a.equal(new Set(activities).size,50);a.equal(Object.keys(f.medalRequirements).length,5);
+console.log('PASS CP10.1 reward isolation, date union, skipped-only exclusion, no mastery, duration, four-grade coverage, 50 concrete activities, five medal requirements');

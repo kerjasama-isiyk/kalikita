@@ -1,3 +1,9 @@
+## 0.10.1-alpha — CP10.1 Foundation & Anti-Slop
+
+- Count genuine completed screening and practice days together with Daily Quest, once per profile/date; preserve formal mastery and existing records.
+- Clear minutes, coverage, collection requirements, concrete activities and parent-only detailed evidence.
+- Dynamic release checkpoint, grouped bundle chunks and Node 24 workflow actions.
+
 ## 0.9.4-alpha R2 — Academic integration (candidate for family preview)
 
 - Activate grade 2/5 academic registry, 25 lessons, prerequisites and Daily Quest; 11 and 13 core competencies, respectively.

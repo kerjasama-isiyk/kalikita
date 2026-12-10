@@ -1,3 +1,4 @@
+import {diagnosticCoverage} from './foundationPresentation';
 import {gradeConfig,type Grade} from './grades';
 import {competenciesForGrade} from './competencyMap';
 import bank from './learning-bank.json';
@@ -37,7 +38,7 @@ export function practiceJourney(profileId:string,grade:Grade,diagnostic:Session|
  const practiced=new Set(events.filter(e=>e.profileId===profileId&&e.grade===grade&&e.mode==='practice'&&e.value!==null).map(e=>e.competencyId));
  const positions=topics.map(c=>({...c,practiced:practiced.has(c.id),boss:!!routeIndex[c.id]?.[2]}));
  const available=positions.filter(c=>!c.practiced);const active=unlocked?(available.find(c=>d?.results[c.id]==='remedial')??available.find(c=>d?.results[c.id]!=='verified_for_entry')??available[0]??positions[0]):undefined;
- const preparation=unlocked?undefined:{state:d?.status==='content_error'?'needs_attention' as const:d?'in_progress' as const:'not_started' as const,mapped:cap.screened.filter(id=>d?.results[id]!==undefined&&d.results[id]!=='unconfirmed').length,total:cap.screened.length,answers:d?.events.length??0};
+ const preparation=unlocked?undefined:{state:d?.status==='content_error'?'needs_attention' as const:d?'in_progress' as const:'not_started' as const,mapped:diagnosticCoverage(d,cap.screened).confirmed,attempted:diagnosticCoverage(d,cap.screened).attempted,total:cap.screened.length,answers:d?.events.length??0};
  return {positions,active,preparation,unlocked,practiced:positions.filter(c=>c.practiced).length,total:positions.length};
 }
 export type PracticeJourney=ReturnType<typeof practiceJourney>;

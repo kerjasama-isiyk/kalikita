@@ -1,3 +1,4 @@
+import {diagnosticCoverage} from './foundationPresentation';
 import {compatibleDiagnostic} from './contentCompatibility';
 import {activeCompetency,evidence,type Progress,type Catalog} from './dailyEngine';
 import {competenciesForGrade} from './competencyMap';
@@ -6,8 +7,8 @@ import type {Session} from './learningEngine';
 export function journeyProgress(p:Progress,cat:Catalog,diagnostic:Session|undefined){
  const all=competenciesForGrade(p.grade as Grade),core=all.filter(c=>c.required_for_path);
  const d=diagnostic?.profileId===p.profileId&&diagnostic.grade===p.grade&&diagnostic.mode==='diagnostic'&&!diagnostic.optional&&compatibleDiagnostic(diagnostic,cat.version,cat.policyVersion)&&diagnostic.status!=='archived'?diagnostic:undefined;
- const mapped=core.filter(c=>d?.results[c.id]!==undefined).length;
- const preparation=d?.status==='completed'?undefined:{state:d?.status==='content_error'?'needs_attention' as const:d?'in_progress' as const:'not_started' as const,mapped,total:core.length,answers:d?.events.length??0};
+ const coverage=diagnosticCoverage(d,core.map(c=>c.id));const mapped=coverage.confirmed;
+ const preparation=d?.status==='completed'?undefined:{state:d?.status==='content_error'?'needs_attention' as const:d?'in_progress' as const:'not_started' as const,mapped,attempted:coverage.attempted,total:core.length,answers:d?.events.length??0};
  // Daily progression is the authoritative path. Diagnostics recommend free practice, not automatic mastery.
  const active=preparation?undefined:activeCompetency(p,cat)?.id;
  const positions=all.map(c=>{const rule=cat.competencies.find(x=>x.id===c.id);if(!rule)throw Error('Metadata pos tidak tersedia');const ev=evidence(p,rule,cat.version,cat.policyVersion);const done=!!p.completed[c.id];const ready=c.prerequisite_ids.every(id=>!!p.completed[id]);const status=done?'done':c.id===active?'active':!c.required_for_path&&!p.optional?'optional':ready?'available':'locked';

@@ -8,3 +8,7 @@
 
 /* CP05.12 — diagnostic preparation is not a mastery position. */
 .journey-preparation{margin-block:8px;border-color:#a78bfa;background:#f8f5ff}.journey-preparation span{font-weight:700}.journey-preparation p{font-size:13px;margin:0;color:#475569}.journey-preparation small{color:#475569;overflow-wrap:anywhere}
+
+/* CP10.1 collection text layout */
+.game-hero-card .game-inline-icon{margin-inline-end:0.25rem;vertical-align:middle}
+.family-technical{margin-top:1rem}.family-technical>summary{cursor:pointer;font-weight:600}
