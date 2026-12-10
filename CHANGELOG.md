@@ -198,3 +198,17 @@ Parent Center, PIN lokal, laporan aktual, pengaturan belajar per profil, petuala
 
 ## 0.9.3-alpha — CP09.3
 Registry-driven grade readiness, shared Learning Center, real map/world routes for grades 2/5, practice stages and cosmetic bosses; formal mastery remains gated. Includes CP09.2 R1 test correction.
+
+## CP10.5 R3 — candidate (not released)
+- Unified Kiko guided presentation and independent practice examples across the four active grades.
+- Exhausted daily agenda offers reinforcement rather than a disabled main action; parent controls and mastery rules retained.
+- Added pedagogical domain checks and offline regression scenarios. See docs/CP10.5-R3.md for acceptance and outstanding review.
+
+### CP10.5 R4 — Grand Position Adventure
+- FB-21–28: 12/16/20-question practice positions, three monsters and Mini Boss, adaptive stages, saved breaks, controlled question recycling, completion and XP safeguards. Daily evaluation unchanged.
+
+## 0.10.5-alpha R5 — Adventure Progression & Family UI (candidate)
+
+- Adventure completion derives from completed four-battle position sessions, not academic evidence; next eligible main position becomes recommended. Separate map/dashboard/world progress from academic mastery, preserving free topic exploration.
+- Family information is a native modal, closed explicitly, via Escape/backdrop or navigation. PIN-protected operations stay protected.
+- No schema, content, scoring or dependency changes. Prior R4 completed rounds and partial runs are read from existing history.

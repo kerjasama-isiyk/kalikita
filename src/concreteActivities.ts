@@ -8,7 +8,7 @@ const activities:Record<string,string>={
   "G1-C06": "Susun 3 piring, masing-masing berisi 4 potong buah. Bandingkan jumlah pada tiap piring.",
   "G1-C07": "Buat 5 pasang kaus kaki. Hitung 2, 4, 6, 8, 10 sambil menunjuk setiap pasang.",
   "G1-C08": "Taruh 3 kelompok berisi 4 kancing. Ucapkan 4 + 4 + 4, lalu hitung hasilnya.",
-  "G1-C09": "Susun 3 baris dengan 2 tutup botol per baris. Tulis 3 × 2 dan hitung jumlahnya.",
+  "G1-C09": "Siapkan 3 piring. Taruh 2 tutup botol di tiap piring. Tulis 3 × 2, lalu hitung semuanya.",
   "G1-C10": "Taruh 4 buah di keranjang, lalu tambahkan 3. Ceritakan apa yang terjadi dan hitung semuanya.",
   "G2-C01": "Buat bundel 10 sedotan atau stik kertas. Susun 4 bundel dan 7 satuan, lalu sebutkan bilangannya.",
   "G2-C02": "Buat dua bilangan dengan bundel puluhan dan stik satuan, misalnya 32 dan 27. Bandingkan puluhan dahulu.",

@@ -1,0 +1,12 @@
+/** Compact, local, age-appropriate mathematical models for guided examples. */
+export default function GuideVisual({id}:{id:string}){
+ const frame={width:'100%',maxWidth:340,height:'auto'};
+ switch(id){
+ case 'G2-C10':return <svg role="img" aria-label="Pensil di kiri buku, penghapus di kanan buku" viewBox="0 0 300 90" style={frame}><rect x="16" y="30" width="70" height="9" rx="3" fill="#d97706"/><path d="M86 30L98 34.5 86 39Z" fill="#92400e"/><rect x="126" y="14" width="45" height="48" rx="4" fill="#6478dc"/><path d="M132 18V58" stroke="white"/><rect x="211" y="25" width="57" height="26" rx="4" fill="#ec4899"/>{['Pensil','Buku','Penghapus'].map((v,i)=><text key={v} x={55+i*95} y="82" fontSize="13" textAnchor="middle" fill="currentColor">{v}</text>)}</svg>;
+ case 'G5-C06':return <svg role="img" aria-label="Dua batang sama panjang. Dua dari tiga bagian pada batang pertama dan empat dari enam bagian pada batang kedua diarsir." viewBox="0 0 300 112" style={frame}>{[3,6].map((n,r)=><g key={n}>{Array.from({length:n},(_,i)=><rect key={i} x={12+i*228/n} y={14+r*50} width={228/n} height="30" fill={i<n*2/3?'#6478dc':'none'} stroke="currentColor"/>)}<text x="270" y={34+r*50} textAnchor="middle" fill="currentColor" fontSize="13">{r===0?'2/3':'?/6'}</text></g>)}</svg>;
+ case 'G5-C08':return <svg role="img" aria-label="Seratus petak, empat puluh berwarna" viewBox="0 0 240 240" style={{...frame,maxWidth:240}}>{Array.from({length:100},(_,i)=><rect key={i} x={10+(i%10)*22} y={10+Math.floor(i/10)*22} width="22" height="22" fill={i<40?'#6478dc':'none'} stroke="currentColor" strokeWidth=".7"/>)}</svg>;
+ case 'G5-C10':return <svg role="img" aria-label="Persegi dengan panjang setiap sisi 6 sentimeter" viewBox="0 0 260 180" style={frame}><rect x="76" y="34" width="108" height="108" fill="#ede9fe" stroke="#4338ca" strokeWidth="2"/>{[[130,24],[130,160],[48,90],[212,90]].map(([x,y],i)=><text key={i} x={x} y={y} textAnchor="middle" fontSize="13" fill="currentColor">6 cm</text>)}</svg>;
+ case 'G5-C11':return <svg role="img" aria-label="Persegi panjang dengan tujuh kolom dan empat baris petak satu sentimeter persegi" viewBox="0 0 260 168" style={frame}>{Array.from({length:28},(_,i)=><rect key={i} x={40+(i%7)*26} y={30+Math.floor(i/7)*26} width="26" height="26" fill="#ede9fe" stroke="#4338ca"/>)}<text x="131" y="20" textAnchor="middle" fontSize="13" fill="currentColor">7 cm</text><text x="19" y="86" textAnchor="middle" fontSize="12" fill="currentColor">4 cm</text></svg>;
+ default:return null;
+ }
+}

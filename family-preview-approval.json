@@ -1,8 +1,8 @@
 {
-  "version": "0.10.4-alpha",
+  "version": "0.10.5-alpha",
   "content": "1.1.4",
   "academic": "1.3.0",
-  "revision": "CP10.4",
+  "revision": "CP10.5",
   "releaseType": "family-preview",
   "localQualityGate": true,
   "manualAcceptance": true,

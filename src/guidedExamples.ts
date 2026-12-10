@@ -16,7 +16,7 @@ export const guidedExamples:Record<string,GuidedExample>={
  'G1-C06':example('Setiap baris adalah satu kelompok.',groups(3,2),'Ada berapa titik di setiap kelompok?',2,'2, 2, 2','Setiap kelompok berisi dua titik.'),
  'G1-C07':example('Lompat dua setiap langkah.',[['2','4','6','?','10']],'Bilangan apa yang hilang?',8,'2, 4, 6, 8, 10','Enam ditambah dua menjadi delapan.'),
  'G1-C08':example('Ada tiga kelompok, masing-masing tiga titik.',groups(3,3),'Ada berapa titik semuanya?',9,'3 + 3 + 3 = 9','Jumlahkan isi setiap kelompok.'),
- 'G1-C09':mult(2,4,'Dua kelompok, setiap kelompok berisi empat.','Dua kali empat berarti 4 + 4.'),
+ 'G1-C09':mult(2,4,'Bayangkan tiap baris adalah satu kotak berisi 4 titik.','Ada 2 kotak. Tiap kotak berisi 4 titik. Jadi, 2 × 4 berarti 4 + 4.'),
  'G1-C10':example('Kiko punya 3 kelereng, lalu mendapat 4 lagi.',[dots(3),dots(4)],'Berapa kelereng Kiko sekarang?',7,'3 + 4 = 7','Gabungkan kelereng awal dan tambahan.'),
  'G4-C01':example('Pisahkan ratusan, puluhan, dan satuan.',[['200','40','3'],['100','20','5']],'Berapa hasil 243 + 125?',368,'300 + 60 + 8 = 368','Jumlahkan nilai tempat yang sama.'),
  'G4-C02':mult(4,3,'Empat kelompok dengan tiga titik per kelompok.','3 + 3 + 3 + 3 = 12.'),

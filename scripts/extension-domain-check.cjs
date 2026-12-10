@@ -5,7 +5,7 @@ for(const grade of [2,5]){
  for(const c of new Set(ext.filter(q=>q.grade===grade).map(q=>q.competency_id))){
   let s=e.createSession('p',grade,'practice',c,now,{},c);let count=0;
   while(s.status==='active'&&count++<30){let q=e.currentQuestion(s);a.equal(q.grade,grade);a.equal(q.competency_id,c);a.equal(q.mode,'practice');a.equal(e.shuffledOptions(q,s.id).filter(o=>e.isAccepted(q,o.value)).length,1);s=e.appendAnswer(s,q.accepted_answers[0],10,now);s=e.nextItem(s,[],now);}
-  a.equal(s.status,'completed');a.equal(s.queue.length,new Set(s.queue).size);a.deepEqual(s.results,{});a.ok(s.events.length<= (grade===2?12:25));paths++;
+  a.equal(s.status,'completed');a.equal(s.events.length,grade===2?12:20);a.deepEqual(s.results,{});a.equal(new Set(s.events.map(x=>x.id)).size,s.events.length);a.ok(s.queue.every((id,i)=>i===0||id!==s.queue[i-1]));paths++;
  }
 }
 console.log('PASS Learning Center: '+paths+' topic practice paths, grades isolated, formal mastery separate from practice');

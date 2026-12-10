@@ -2,7 +2,7 @@ import 'fake-indexeddb/auto';
 import Dexie from 'dexie';
 import {beforeEach,afterEach,describe,it,expect} from 'vitest';
 import {KaliKitaDB,createProfile,deleteProfile,updateProfile} from './db';
-import {openSession,saveAnswer,advance,revealHint,pause,learningSummary} from './learningStore';
+import {openSession,saveAnswer,advance,revealHint,pause,learningSummary,confirmPositionGuide} from './learningStore';
 import {currentQuestion,createSession,appendAnswer} from './learningEngine';
 let database:KaliKitaDB;const values={name:'Uji',avatar:'kiko' as const,soundEnabled:false};
 beforeEach(()=>{database=new KaliKitaDB('learning-'+crypto.randomUUID());});afterEach(async()=>{await database.delete();});
@@ -25,3 +25,13 @@ it('upgrades a genuine v3 database, retains old events and archives incompatible
 });
 
 it('upgrades old long diagnostic atomically without deleting persisted answers',async()=>{const p=await createProfile(1,values,database);let s=await openSession(p.id,1,'diagnostic',undefined,database);delete s.diagnosticStrategy;await database.sessions.put(s);for(let i=0;i<12;i++){s=await saveAnswer(s,currentQuestion(s).accepted_answers[0],1,database);s=await advance(s,database);}const before=await database.answerEvents.toArray();const resumed=await openSession(p.id,1,'diagnostic',undefined,database);expect(resumed.status).toBe('completed');expect(resumed.events).toEqual(s.events);expect(await database.answerEvents.toArray()).toEqual(before);});
+
+it('R4 persists the guide acknowledgement and the exact battle boundary across pause and reload',async()=>{
+ const p=await createProfile(2,values,database);let s=await openSession(p.id,2,'practice','G2-C01',database,true);expect(s.positionRun?.guidePending).toBe(true);await expect(saveAnswer(s,null,1,database)).rejects.toThrow();s=await pause(s,100,database);database.close();await database.open();s=await openSession(p.id,2,'practice','G2-C01',database);expect(s.positionRun?.guidePending).toBe(true);
+ s=await confirmPositionGuide(s,database);expect(s.events).toHaveLength(0);for(let i=0;i<3;i++){s=await saveAnswer(s,currentQuestion(s).accepted_answers[0],10,database);if(i<2)s=await advance(s,database);}const events=s.events;s=await pause(s,0,database);database.close();await database.open();s=await openSession(p.id,2,'practice','G2-C01',database);expect(s.events).toEqual(events);expect(s.positionRun?.guidePending).toBe(false);s=await advance(s,database);expect(s.queue).toHaveLength(4);expect(s.events).toHaveLength(3);expect(await database.dailyStates.count()).toBe(0);
+});
+
+
+it('R4 target minutes do not terminate the position, but the parent daily limit still blocks new answers',async()=>{
+ const p=await createProfile(1,values,database);await database.profiles.update(p.id,{learningPreferences:{targetMinutes:5,continuous:true,restReminder:true,maxMinutes:10}});let s=await openSession(p.id,1,'practice','G1-C01',database);s=await saveAnswer(s,null,5*60000,database);s=await advance(s,database);expect(s.status).toBe('active');s=await saveAnswer(s,null,5*60000,database);s=await advance(s,database);await expect(saveAnswer(s,null,1,database)).rejects.toThrow('Batas waktu belajar hari ini tercapai');expect((await database.sessions.get(s.id))?.events).toHaveLength(2);
+});

@@ -1,0 +1,3709 @@
+{
+  "G1-C02-001": {
+    "question": "Berapa selisih kelompok A dan B?"
+  },
+  "G1-C02-003": {
+    "question": "Berapa selisih kelompok A dan B?"
+  },
+  "G1-C02-004": {
+    "question": "Kelompok mana yang lebih banyak?"
+  },
+  "G1-C02-006": {
+    "question": "Kelompok mana yang lebih banyak?"
+  },
+  "G1-C02-007": {
+    "question": "Berapa selisih kelompok A dan B?"
+  },
+  "G1-C02-009": {
+    "question": "Berapa selisih kelompok A dan B?"
+  },
+  "G1-C02-010": {
+    "question": "Kelompok mana yang lebih banyak?"
+  },
+  "G1-C02-012": {
+    "question": "Kelompok mana yang lebih banyak?"
+  },
+  "G1-C02-013": {
+    "question": "Berapa selisih kelompok A dan B?"
+  },
+  "G1-C02-014": {
+    "question": "Berapa selisih kelompok A dan B?"
+  },
+  "G1-C02-015": {
+    "question": "Berapa selisih kelompok A dan B?"
+  },
+  "G1-C02-016": {
+    "question": "Kelompok mana yang lebih banyak?"
+  },
+  "G1-C02-017": {
+    "question": "Berapa selisih kelompok A dan B?"
+  },
+  "G1-C02-018": {
+    "question": "Kelompok mana yang lebih banyak?"
+  },
+  "G1-C02-019": {
+    "question": "Berapa selisih kelompok A dan B?"
+  },
+  "G1-C02-020": {
+    "question": "Kelompok mana yang lebih banyak?"
+  },
+  "G1-C02-021": {
+    "question": "Berapa selisih kelompok A dan B?"
+  },
+  "G1-C02-022": {
+    "question": "Kelompok mana yang lebih banyak?"
+  },
+  "G1-C02-023": {
+    "question": "Berapa selisih kelompok A dan B?"
+  },
+  "G1-C02-024": {
+    "question": "Kelompok mana yang lebih banyak?"
+  },
+  "G1-C02-025": {
+    "question": "Berapa selisih kelompok A dan B?"
+  },
+  "G1-C02-026": {
+    "question": "Kelompok mana yang lebih banyak?"
+  },
+  "G1-C02-027": {
+    "question": "Kelompok mana yang lebih banyak?"
+  },
+  "G1-C02-028": {
+    "question": "Berapa selisih kelompok A dan B?"
+  },
+  "G1-C02-029": {
+    "question": "Berapa selisih kelompok A dan B?"
+  },
+  "G1-C02-030": {
+    "question": "Kelompok mana yang lebih banyak?"
+  },
+  "G1-C05-003": {
+    "question": "Ada 2 kue, ditambah 2 lagi. Berapa semuanya?"
+  },
+  "G1-C05-006": {
+    "question": "Ada 2 buku, ditambah 3 lagi. Berapa semuanya?"
+  },
+  "G1-C05-009": {
+    "question": "Ada 2 bintang, ditambah 4 lagi. Berapa semuanya?"
+  },
+  "G1-C05-012": {
+    "question": "Ada 2 kelereng, ditambah 5 lagi. Berapa semuanya?"
+  },
+  "G1-C05-014": {
+    "question": "Raka punya 2 apel, beli 6 lagi. Jadi berapa?"
+  },
+  "G1-C05-015": {
+    "question": "Ada 2 balok, ditambah 6 lagi. Berapa semuanya?"
+  },
+  "G1-C05-017": {
+    "question": "Nia punya 2 pensil, beli 7 lagi. Jadi berapa?"
+  },
+  "G1-C05-018": {
+    "question": "Ada 2 stiker, ditambah 7 lagi. Berapa semuanya?"
+  },
+  "G1-C05-020": {
+    "question": "Dita punya 2 kue, beli 8 lagi. Jadi berapa?"
+  },
+  "G1-C05-021": {
+    "question": "Ada 2 permen, ditambah 8 lagi. Berapa semuanya?"
+  },
+  "G1-C05-023": {
+    "question": "Rudi punya 2 bintang, beli 9 lagi. Jadi berapa?"
+  },
+  "G1-C05-024": {
+    "question": "Ada 2 telur, ditambah 9 lagi. Berapa semuanya?"
+  },
+  "G1-C05-026": {
+    "question": "Sari punya 2 balok, beli 10 lagi. Jadi berapa?"
+  },
+  "G1-C05-027": {
+    "question": "Ada 2 apel, ditambah 10 lagi. Berapa semuanya?"
+  },
+  "G1-C05-029": {
+    "question": "Budi punya 2 permen, beli 11 lagi. Jadi berapa?"
+  },
+  "G1-C05-030": {
+    "question": "Ada 2 jeruk, ditambah 11 lagi. Berapa semuanya?"
+  },
+  "G1-C06-014": {
+    "question": "Berapa apel di tiap kelompok?"
+  },
+  "G1-C06-017": {
+    "question": "Berapa pensil di tiap kelompok?"
+  },
+  "G1-C06-020": {
+    "question": "Berapa kue di tiap kelompok?"
+  },
+  "G1-C06-023": {
+    "question": "Berapa bintang di tiap kelompok?"
+  },
+  "G1-C06-026": {
+    "question": "Berapa bintang di tiap kelompok?"
+  },
+  "G1-C06-029": {
+    "question": "Berapa stiker di tiap kelompok?"
+  },
+  "G1-C08-001": {
+    "question": "Hitung semua kue. 2 + 2 = ?"
+  },
+  "G1-C08-003": {
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "4 + 4",
+        "text": "4 + 4"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "3 + 3",
+        "text": "3 + 3"
+      },
+      {
+        "option_id": "opt-3",
+        "value": "3 + 2",
+        "text": "3 + 2"
+      }
+    ],
+    "question": "2 kelompok isi 3. Mana penjumlahan berulangnya?"
+  },
+  "G1-C08-004": {
+    "question": "Hitung semua bintang. 4 + 4 = ?"
+  },
+  "G1-C08-006": {
+    "question": "Hitung semua kelereng. 5 + 5 = ?"
+  },
+  "G1-C08-007": {
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "6 + 6",
+        "text": "6 + 6"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "5 + 5",
+        "text": "5 + 5"
+      },
+      {
+        "option_id": "opt-3",
+        "value": "5 + 2",
+        "text": "5 + 2"
+      }
+    ],
+    "question": "2 kelompok isi 5. Mana penjumlahan berulangnya?"
+  },
+  "G1-C08-009": {
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "7 + 7",
+        "text": "7 + 7"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "6 + 6",
+        "text": "6 + 6"
+      },
+      {
+        "option_id": "opt-3",
+        "value": "6 + 2",
+        "text": "6 + 2"
+      }
+    ],
+    "question": "2 kelompok isi 6. Mana penjumlahan berulangnya?"
+  },
+  "G1-C08-010": {
+    "question": "Hitung semua stiker. 7 + 7 = ?"
+  },
+  "G1-C08-012": {
+    "question": "Hitung semua permen. 8 + 8 = ?"
+  },
+  "G1-C08-013": {
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "8 + 8",
+        "text": "8 + 8"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "8 + 2",
+        "text": "8 + 2"
+      },
+      {
+        "option_id": "opt-3",
+        "value": "9 + 9",
+        "text": "9 + 9"
+      }
+    ],
+    "question": "2 kelompok isi 8. Mana penjumlahan berulangnya?"
+  },
+  "G1-C08-014": {
+    "question": "Hitung semua telur. 9 + 9 = ?"
+  },
+  "G1-C08-015": {
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "9 + 2",
+        "text": "9 + 2"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "9 + 9",
+        "text": "9 + 9"
+      },
+      {
+        "option_id": "opt-3",
+        "value": "10 + 10",
+        "text": "10 + 10"
+      }
+    ],
+    "question": "2 kelompok isi 9. Mana penjumlahan berulangnya?"
+  },
+  "G1-C08-016": {
+    "question": "Hitung semua apel. 10 + 10 = ?"
+  },
+  "G1-C08-017": {
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "10 + 10",
+        "text": "10 + 10"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "11 + 11",
+        "text": "11 + 11"
+      },
+      {
+        "option_id": "opt-3",
+        "value": "10 + 2",
+        "text": "10 + 2"
+      }
+    ],
+    "question": "2 kelompok isi 10. Mana penjumlahan berulangnya?"
+  },
+  "G1-C08-018": {
+    "question": "Hitung semua buku. 2 + 2 + 2 = ?"
+  },
+  "G1-C08-019": {
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "2 + 2 + 2",
+        "text": "2 + 2 + 2"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "2 + 3",
+        "text": "2 + 3"
+      },
+      {
+        "option_id": "opt-3",
+        "value": "2 + 2",
+        "text": "2 + 2"
+      },
+      {
+        "option_id": "opt-4",
+        "value": "3 + 3 + 3",
+        "text": "3 + 3 + 3"
+      }
+    ],
+    "question": "3 kelompok isi 2. Mana penjumlahan berulangnya?"
+  },
+  "G1-C08-020": {
+    "question": "Hitung semua bintang. 3 + 3 + 3 = ?"
+  },
+  "G1-C08-021": {
+    "question": "Hitung semua kelereng. 4 + 4 + 4 = ?"
+  },
+  "G1-C08-022": {
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "4 + 4 + 4",
+        "text": "4 + 4 + 4"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "4 + 4",
+        "text": "4 + 4"
+      },
+      {
+        "option_id": "opt-3",
+        "value": "4 + 3",
+        "text": "4 + 3"
+      },
+      {
+        "option_id": "opt-4",
+        "value": "5 + 5 + 5",
+        "text": "5 + 5 + 5"
+      }
+    ],
+    "question": "3 kelompok isi 4. Mana penjumlahan berulangnya?"
+  },
+  "G1-C08-023": {
+    "question": "Hitung semua balok. 5 + 5 + 5 = ?"
+  },
+  "G1-C08-024": {
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "5 + 3",
+        "text": "5 + 3"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "5 + 5 + 5",
+        "text": "5 + 5 + 5"
+      },
+      {
+        "option_id": "opt-3",
+        "value": "6 + 6 + 6",
+        "text": "6 + 6 + 6"
+      },
+      {
+        "option_id": "opt-4",
+        "value": "5 + 5",
+        "text": "5 + 5"
+      }
+    ],
+    "question": "3 kelompok isi 5. Mana penjumlahan berulangnya?"
+  },
+  "G1-C08-025": {
+    "question": "Hitung semua stiker. 6 + 6 + 6 = ?"
+  },
+  "G1-C08-026": {
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "6 + 3",
+        "text": "6 + 3"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "6 + 6",
+        "text": "6 + 6"
+      },
+      {
+        "option_id": "opt-3",
+        "value": "7 + 7 + 7",
+        "text": "7 + 7 + 7"
+      },
+      {
+        "option_id": "opt-4",
+        "value": "6 + 6 + 6",
+        "text": "6 + 6 + 6"
+      }
+    ],
+    "question": "3 kelompok isi 6. Mana penjumlahan berulangnya?"
+  },
+  "G1-C08-027": {
+    "question": "Hitung semua permen. 7 + 7 + 7 = ?"
+  },
+  "G1-C08-028": {
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "8 + 8 + 8",
+        "text": "8 + 8 + 8"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "7 + 7",
+        "text": "7 + 7"
+      },
+      {
+        "option_id": "opt-3",
+        "value": "7 + 3",
+        "text": "7 + 3"
+      },
+      {
+        "option_id": "opt-4",
+        "value": "7 + 7 + 7",
+        "text": "7 + 7 + 7"
+      }
+    ],
+    "question": "3 kelompok isi 7. Mana penjumlahan berulangnya?"
+  },
+  "G1-C08-029": {
+    "question": "Hitung semua telur. 8 + 8 + 8 = ?"
+  },
+  "G1-C08-030": {
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "8 + 8",
+        "text": "8 + 8"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "9 + 9 + 9",
+        "text": "9 + 9 + 9"
+      },
+      {
+        "option_id": "opt-3",
+        "value": "8 + 8 + 8",
+        "text": "8 + 8 + 8"
+      },
+      {
+        "option_id": "opt-4",
+        "value": "8 + 3",
+        "text": "8 + 3"
+      }
+    ],
+    "question": "3 kelompok isi 8. Mana penjumlahan berulangnya?"
+  },
+  "G1-C09-001": {
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "2 × 3",
+        "text": "2 × 3"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "2 × 2",
+        "text": "2 × 2"
+      }
+    ],
+    "question": "2 kotak isi 2 buku. Pilih perkaliannya!",
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung dulu semua kotak."
+      },
+      {
+        "level": 2,
+        "text": "Berapa buku di satu kotak?"
+      },
+      {
+        "level": 3,
+        "text": "Tulis banyak kotak dulu, lalu kalikan dengan isinya."
+      }
+    ],
+    "explanation": "2 kotak berisi masing-masing 2 buku. Jadi, 2 × 2 = 4."
+  },
+  "G1-C09-003": {
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "2 × 3",
+        "text": "2 × 3"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "2 + 3",
+        "text": "2 + 3"
+      },
+      {
+        "option_id": "opt-3",
+        "value": "2 × 2",
+        "text": "2 × 2"
+      },
+      {
+        "option_id": "opt-4",
+        "value": "2 × 4",
+        "text": "2 × 4"
+      }
+    ],
+    "question": "2 kantong isi 3 kelereng. Pilih perkaliannya!",
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung dulu semua kantong."
+      },
+      {
+        "level": 2,
+        "text": "Berapa kelereng di satu kantong?"
+      },
+      {
+        "level": 3,
+        "text": "Tulis banyak kantong dulu, lalu kalikan dengan isinya."
+      }
+    ],
+    "explanation": "2 kantong berisi masing-masing 3 kelereng. Jadi, 2 × 3 = 6."
+  },
+  "G1-C09-007": {
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "2 × 2",
+        "text": "2 × 2"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "2 × 6",
+        "text": "2 × 6"
+      },
+      {
+        "option_id": "opt-3",
+        "value": "2 + 5",
+        "text": "2 + 5"
+      },
+      {
+        "option_id": "opt-4",
+        "value": "2 × 5",
+        "text": "2 × 5"
+      }
+    ],
+    "question": "2 keranjang isi 5 telur. Pilih perkaliannya!",
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung dulu semua keranjang."
+      },
+      {
+        "level": 2,
+        "text": "Berapa telur di satu keranjang?"
+      },
+      {
+        "level": 3,
+        "text": "Tulis banyak keranjang dulu, lalu kalikan dengan isinya."
+      }
+    ],
+    "explanation": "2 keranjang berisi masing-masing 5 telur. Jadi, 2 × 5 = 10."
+  },
+  "G1-C09-009": {
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "2 + 6",
+        "text": "2 + 6"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "2 × 7",
+        "text": "2 × 7"
+      },
+      {
+        "option_id": "opt-3",
+        "value": "2 × 2",
+        "text": "2 × 2"
+      },
+      {
+        "option_id": "opt-4",
+        "value": "2 × 6",
+        "text": "2 × 6"
+      }
+    ],
+    "question": "2 keranjang isi 6 jeruk. Pilih perkaliannya!",
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung dulu semua keranjang."
+      },
+      {
+        "level": 2,
+        "text": "Berapa jeruk di satu keranjang?"
+      },
+      {
+        "level": 3,
+        "text": "Tulis banyak keranjang dulu, lalu kalikan dengan isinya."
+      }
+    ],
+    "explanation": "2 keranjang berisi masing-masing 6 jeruk. Jadi, 2 × 6 = 12."
+  },
+  "G1-C09-013": {
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "2 × 2",
+        "text": "2 × 2"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "2 × 8",
+        "text": "2 × 8"
+      },
+      {
+        "option_id": "opt-3",
+        "value": "2 × 9",
+        "text": "2 × 9"
+      },
+      {
+        "option_id": "opt-4",
+        "value": "2 + 8",
+        "text": "2 + 8"
+      }
+    ],
+    "question": "2 kotak isi 8 buku. Pilih perkaliannya!",
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung dulu semua kotak."
+      },
+      {
+        "level": 2,
+        "text": "Berapa buku di satu kotak?"
+      },
+      {
+        "level": 3,
+        "text": "Tulis banyak kotak dulu, lalu kalikan dengan isinya."
+      }
+    ],
+    "explanation": "2 kotak berisi masing-masing 8 buku. Jadi, 2 × 8 = 16."
+  },
+  "G1-C09-015": {
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "2 × 2",
+        "text": "2 × 2"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "2 × 10",
+        "text": "2 × 10"
+      },
+      {
+        "option_id": "opt-3",
+        "value": "2 × 9",
+        "text": "2 × 9"
+      },
+      {
+        "option_id": "opt-4",
+        "value": "2 + 9",
+        "text": "2 + 9"
+      }
+    ],
+    "question": "2 kantong isi 9 kelereng. Pilih perkaliannya!",
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung dulu semua kantong."
+      },
+      {
+        "level": 2,
+        "text": "Berapa kelereng di satu kantong?"
+      },
+      {
+        "level": 3,
+        "text": "Tulis banyak kantong dulu, lalu kalikan dengan isinya."
+      }
+    ],
+    "explanation": "2 kantong berisi masing-masing 9 kelereng. Jadi, 2 × 9 = 18."
+  },
+  "G1-C09-017": {
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "2 + 10",
+        "text": "2 + 10"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "2 × 10",
+        "text": "2 × 10"
+      },
+      {
+        "option_id": "opt-3",
+        "value": "2 × 11",
+        "text": "2 × 11"
+      },
+      {
+        "option_id": "opt-4",
+        "value": "2 × 2",
+        "text": "2 × 2"
+      }
+    ],
+    "question": "2 kantong isi 10 stiker. Pilih perkaliannya!",
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung dulu semua kantong."
+      },
+      {
+        "level": 2,
+        "text": "Berapa stiker di satu kantong?"
+      },
+      {
+        "level": 3,
+        "text": "Tulis banyak kantong dulu, lalu kalikan dengan isinya."
+      }
+    ],
+    "explanation": "2 kantong berisi masing-masing 10 stiker. Jadi, 2 × 10 = 20."
+  },
+  "G1-C09-019": {
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "3 × 3",
+        "text": "3 × 3"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "3 × 1",
+        "text": "3 × 1"
+      },
+      {
+        "option_id": "opt-3",
+        "value": "3 + 2",
+        "text": "3 + 2"
+      },
+      {
+        "option_id": "opt-4",
+        "value": "3 × 2",
+        "text": "3 × 2"
+      }
+    ],
+    "question": "3 kantong isi 2 kelereng. Pilih perkaliannya!",
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung dulu semua kantong."
+      },
+      {
+        "level": 2,
+        "text": "Berapa kelereng di satu kantong?"
+      },
+      {
+        "level": 3,
+        "text": "Tulis banyak kantong dulu, lalu kalikan dengan isinya."
+      }
+    ],
+    "explanation": "3 kantong berisi masing-masing 2 kelereng. Jadi, 3 × 2 = 6."
+  },
+  "G1-C09-021": {
+    "question": "3 piring isi 3 permen. Pilih perkaliannya!",
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung dulu semua piring."
+      },
+      {
+        "level": 2,
+        "text": "Berapa permen di satu piring?"
+      },
+      {
+        "level": 3,
+        "text": "Tulis banyak piring dulu, lalu kalikan dengan isinya."
+      }
+    ],
+    "explanation": "3 piring berisi masing-masing 3 permen. Jadi, 3 × 3 = 9.",
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "3 × 3",
+        "text": "3 × 3"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "3 × 4",
+        "text": "3 × 4"
+      }
+    ]
+  },
+  "G1-C09-022": {
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "3 + 4",
+        "text": "3 + 4"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "3 × 5",
+        "text": "3 × 5"
+      },
+      {
+        "option_id": "opt-3",
+        "value": "3 × 3",
+        "text": "3 × 3"
+      },
+      {
+        "option_id": "opt-4",
+        "value": "3 × 4",
+        "text": "3 × 4"
+      }
+    ],
+    "question": "3 keranjang isi 4 jeruk. Pilih perkaliannya!",
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung dulu semua keranjang."
+      },
+      {
+        "level": 2,
+        "text": "Berapa jeruk di satu keranjang?"
+      },
+      {
+        "level": 3,
+        "text": "Tulis banyak keranjang dulu, lalu kalikan dengan isinya."
+      }
+    ],
+    "explanation": "3 keranjang berisi masing-masing 4 jeruk. Jadi, 3 × 4 = 12."
+  },
+  "G1-C09-023": {
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "3 × 5",
+        "text": "3 × 5"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "3 × 3",
+        "text": "3 × 3"
+      },
+      {
+        "option_id": "opt-3",
+        "value": "3 + 5",
+        "text": "3 + 5"
+      },
+      {
+        "option_id": "opt-4",
+        "value": "3 × 6",
+        "text": "3 × 6"
+      }
+    ],
+    "question": "3 piring isi 5 kue. Pilih perkaliannya!",
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung dulu semua piring."
+      },
+      {
+        "level": 2,
+        "text": "Berapa kue di satu piring?"
+      },
+      {
+        "level": 3,
+        "text": "Tulis banyak piring dulu, lalu kalikan dengan isinya."
+      }
+    ],
+    "explanation": "3 piring berisi masing-masing 5 kue. Jadi, 3 × 5 = 15."
+  },
+  "G1-C09-025": {
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "3 × 6",
+        "text": "3 × 6"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "3 × 3",
+        "text": "3 × 3"
+      },
+      {
+        "option_id": "opt-3",
+        "value": "3 + 6",
+        "text": "3 + 6"
+      },
+      {
+        "option_id": "opt-4",
+        "value": "3 × 7",
+        "text": "3 × 7"
+      }
+    ],
+    "question": "3 kantong isi 6 kelereng. Pilih perkaliannya!",
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung dulu semua kantong."
+      },
+      {
+        "level": 2,
+        "text": "Berapa kelereng di satu kantong?"
+      },
+      {
+        "level": 3,
+        "text": "Tulis banyak kantong dulu, lalu kalikan dengan isinya."
+      }
+    ],
+    "explanation": "3 kantong berisi masing-masing 6 kelereng. Jadi, 3 × 6 = 18."
+  },
+  "G1-C09-026": {
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "3 × 8",
+        "text": "3 × 8"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "3 × 7",
+        "text": "3 × 7"
+      },
+      {
+        "option_id": "opt-3",
+        "value": "3 + 7",
+        "text": "3 + 7"
+      },
+      {
+        "option_id": "opt-4",
+        "value": "3 × 3",
+        "text": "3 × 3"
+      }
+    ],
+    "question": "3 piring isi 7 permen. Pilih perkaliannya!",
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung dulu semua piring."
+      },
+      {
+        "level": 2,
+        "text": "Berapa permen di satu piring?"
+      },
+      {
+        "level": 3,
+        "text": "Tulis banyak piring dulu, lalu kalikan dengan isinya."
+      }
+    ],
+    "explanation": "3 piring berisi masing-masing 7 permen. Jadi, 3 × 7 = 21."
+  },
+  "G1-C09-027": {
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "3 × 9",
+        "text": "3 × 9"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "3 + 8",
+        "text": "3 + 8"
+      },
+      {
+        "option_id": "opt-3",
+        "value": "3 × 3",
+        "text": "3 × 3"
+      },
+      {
+        "option_id": "opt-4",
+        "value": "3 × 8",
+        "text": "3 × 8"
+      }
+    ],
+    "question": "3 keranjang isi 8 jeruk. Pilih perkaliannya!",
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung dulu semua keranjang."
+      },
+      {
+        "level": 2,
+        "text": "Berapa jeruk di satu keranjang?"
+      },
+      {
+        "level": 3,
+        "text": "Tulis banyak keranjang dulu, lalu kalikan dengan isinya."
+      }
+    ],
+    "explanation": "3 keranjang berisi masing-masing 8 jeruk. Jadi, 3 × 8 = 24."
+  },
+  "G1-C09-028": {
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "3 + 9",
+        "text": "3 + 9"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "3 × 3",
+        "text": "3 × 3"
+      },
+      {
+        "option_id": "opt-3",
+        "value": "3 × 10",
+        "text": "3 × 10"
+      },
+      {
+        "option_id": "opt-4",
+        "value": "3 × 9",
+        "text": "3 × 9"
+      }
+    ],
+    "question": "3 piring isi 9 kue. Pilih perkaliannya!",
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung dulu semua piring."
+      },
+      {
+        "level": 2,
+        "text": "Berapa kue di satu piring?"
+      },
+      {
+        "level": 3,
+        "text": "Tulis banyak piring dulu, lalu kalikan dengan isinya."
+      }
+    ],
+    "explanation": "3 piring berisi masing-masing 9 kue. Jadi, 3 × 9 = 27."
+  },
+  "G1-C09-029": {
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "3 × 11",
+        "text": "3 × 11"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "3 + 10",
+        "text": "3 + 10"
+      },
+      {
+        "option_id": "opt-3",
+        "value": "3 × 10",
+        "text": "3 × 10"
+      },
+      {
+        "option_id": "opt-4",
+        "value": "3 × 3",
+        "text": "3 × 3"
+      }
+    ],
+    "question": "3 kantong isi 10 kelereng. Pilih perkaliannya!",
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung dulu semua kantong."
+      },
+      {
+        "level": 2,
+        "text": "Berapa kelereng di satu kantong?"
+      },
+      {
+        "level": 3,
+        "text": "Tulis banyak kantong dulu, lalu kalikan dengan isinya."
+      }
+    ],
+    "explanation": "3 kantong berisi masing-masing 10 kelereng. Jadi, 3 × 10 = 30."
+  },
+  "G1-C10-002": {
+    "question": "Rina menata 5 kelompok telur, masing-masing 4. Berapa semuanya?"
+  },
+  "G1-C10-004": {
+    "question": "Tono menata 5 kelompok apel, masing-masing 5. Berapa semuanya?"
+  },
+  "G1-C10-006": {
+    "question": "Dewi menata 5 kelompok jeruk, masing-masing 6. Berapa semuanya?"
+  },
+  "G1-C10-007": {
+    "question": "Raka punya 3 pensil, mendapat 5 lagi. Jadi berapa?"
+  },
+  "G1-C10-008": {
+    "question": "Raka menata 5 kelompok pensil, masing-masing 2. Berapa semuanya?"
+  },
+  "G1-C10-009": {
+    "question": "Nia punya 3 bola, mendapat 6 lagi. Jadi berapa?"
+  },
+  "G1-C10-010": {
+    "question": "Nia menata 5 kelompok bola, masing-masing 3. Berapa semuanya?"
+  },
+  "G1-C10-012": {
+    "question": "Dita menata 5 kelompok kue, masing-masing 4. Berapa semuanya?"
+  },
+  "G1-C10-013": {
+    "question": "Rudi punya 3 buku, mendapat 8 lagi. Jadi berapa?"
+  },
+  "G1-C10-014": {
+    "question": "Rudi menata 5 kelompok buku, masing-masing 5. Berapa semuanya?"
+  },
+  "G1-C10-015": {
+    "question": "Sari punya 3 bintang, mendapat 9 lagi. Jadi berapa?"
+  },
+  "G1-C10-016": {
+    "question": "Sari menata 5 kelompok bintang, masing-masing 6. Berapa semuanya?"
+  },
+  "G1-C10-017": {
+    "question": "Budi punya 3 kelereng, mendapat 10 lagi. Jadi berapa?"
+  },
+  "G1-C10-018": {
+    "question": "Budi menata 5 kelompok kelereng, masing-masing 2. Berapa semuanya?"
+  },
+  "G1-C10-019": {
+    "question": "Ani punya 3 balok, mendapat 11 lagi. Jadi berapa?"
+  },
+  "G1-C10-020": {
+    "question": "Ani menata 5 kelompok balok, masing-masing 3. Berapa semuanya?"
+  },
+  "G1-C10-021": {
+    "question": "Tono punya 4 pensil, mendapat 2 lagi. Jadi berapa?"
+  },
+  "G1-C10-022": {
+    "question": "Tono menata 2 kelompok pensil, masing-masing 4. Berapa semuanya?"
+  },
+  "G1-C10-023": {
+    "question": "Dewi punya 4 bola, mendapat 3 lagi. Jadi berapa?"
+  },
+  "G1-C10-024": {
+    "question": "Dewi menata 2 kelompok bola, masing-masing 5. Berapa semuanya?"
+  },
+  "G1-C10-025": {
+    "question": "Raka punya 4 kue, mendapat 4 lagi. Jadi berapa?"
+  },
+  "G1-C10-026": {
+    "question": "Raka menata 2 kelompok kue, masing-masing 6. Berapa semuanya?"
+  },
+  "G1-C10-027": {
+    "question": "Nia punya 4 buku, mendapat 5 lagi. Jadi berapa?"
+  },
+  "G1-C10-028": {
+    "question": "Nia menata 2 kelompok buku, masing-masing 2. Berapa semuanya?"
+  },
+  "G1-C10-029": {
+    "question": "Dita punya 4 bintang, mendapat 6 lagi. Jadi berapa?"
+  },
+  "G1-C10-030": {
+    "question": "Dita menata 2 kelompok bintang, masing-masing 3. Berapa semuanya?"
+  },
+  "A-Q-G1-C11-011": {
+    "options": [
+      {
+        "option_id": "OPT_A",
+        "text": "5 + 4",
+        "value": "5 + 4"
+      },
+      {
+        "option_id": "OPT_B",
+        "text": "6 × 4",
+        "value": "6 × 4"
+      },
+      {
+        "option_id": "OPT_C",
+        "text": "5 × 4",
+        "value": "5 × 4"
+      },
+      {
+        "option_id": "OPT_D",
+        "text": "5 × 5",
+        "value": "5 × 5"
+      }
+    ],
+    "question": "5 piring isi 4 kue. Pilih perkaliannya!",
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung dulu semua piring."
+      },
+      {
+        "level": 2,
+        "text": "Berapa kue di satu piring?"
+      },
+      {
+        "level": 3,
+        "text": "Tulis banyak piring dulu, lalu kalikan dengan isinya."
+      }
+    ],
+    "explanation": "5 piring berisi masing-masing 4 kue. Jadi, 5 × 4 = 20."
+  },
+  "A-Q-G1-C04-020": {
+    "question": "Nadia punya 2 kelereng, mendapat 3 lagi. Jadi berapa?"
+  },
+  "A-Q-G1-C05-021": {
+    "question": "Benar atau salah? A dan B sama banyak."
+  },
+  "A-Q-G1-C09-025": {
+    "options": [
+      {
+        "option_id": "OPT_A",
+        "text": "5 + 5 + 5",
+        "value": "5 + 5 + 5"
+      },
+      {
+        "option_id": "OPT_B",
+        "text": "2 + 5",
+        "value": "2 + 5"
+      },
+      {
+        "option_id": "OPT_C",
+        "text": "6 + 6",
+        "value": "6 + 6"
+      },
+      {
+        "option_id": "OPT_D",
+        "text": "5 + 5",
+        "value": "5 + 5"
+      }
+    ],
+    "question": "2 kelompok isi 5. Mana penjumlahan berulangnya?"
+  },
+  "A-Q-G1-C10-026": {
+    "options": [
+      {
+        "option_id": "OPT_A",
+        "text": "5 × 5",
+        "value": "5 × 5"
+      },
+      {
+        "option_id": "OPT_B",
+        "text": "5 + 4",
+        "value": "5 + 4"
+      },
+      {
+        "option_id": "OPT_C",
+        "text": "5 × 4",
+        "value": "5 × 4"
+      },
+      {
+        "option_id": "OPT_D",
+        "text": "6 × 4",
+        "value": "6 × 4"
+      }
+    ],
+    "question": "5 kotak isi 4 balok. Pilih perkaliannya!",
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung dulu semua kotak."
+      },
+      {
+        "level": 2,
+        "text": "Berapa balok di satu kotak?"
+      },
+      {
+        "level": 3,
+        "text": "Tulis banyak kotak dulu, lalu kalikan dengan isinya."
+      }
+    ],
+    "explanation": "5 kotak berisi masing-masing 4 balok. Jadi, 5 × 4 = 20."
+  },
+  "A-Q-G1-C11-027": {
+    "options": [
+      {
+        "option_id": "OPT_A",
+        "text": "5 × 2",
+        "value": "5 × 2"
+      },
+      {
+        "option_id": "OPT_B",
+        "text": "4 × 2",
+        "value": "4 × 2"
+      },
+      {
+        "option_id": "OPT_C",
+        "text": "4 × 3",
+        "value": "4 × 3"
+      },
+      {
+        "option_id": "OPT_D",
+        "text": "4 + 2",
+        "value": "4 + 2"
+      }
+    ],
+    "question": "4 keranjang isi 2 jeruk. Pilih perkaliannya!",
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung dulu semua keranjang."
+      },
+      {
+        "level": 2,
+        "text": "Berapa jeruk di satu keranjang?"
+      },
+      {
+        "level": 3,
+        "text": "Tulis banyak keranjang dulu, lalu kalikan dengan isinya."
+      }
+    ],
+    "explanation": "4 keranjang berisi masing-masing 2 jeruk. Jadi, 4 × 2 = 8."
+  },
+  "A-Q-G1-C04-036": {
+    "question": "Bima punya 4 apel, mendapat 8 lagi. Jadi berapa?"
+  },
+  "A-Q-G1-C09-041": {
+    "options": [
+      {
+        "option_id": "OPT_A",
+        "text": "3 + 3 + 3 + 3 + 3 + 3",
+        "value": "3 + 3 + 3 + 3 + 3 + 3"
+      },
+      {
+        "option_id": "OPT_B",
+        "text": "4 + 4 + 4 + 4 + 4",
+        "value": "4 + 4 + 4 + 4 + 4"
+      },
+      {
+        "option_id": "OPT_C",
+        "text": "5 + 3",
+        "value": "5 + 3"
+      },
+      {
+        "option_id": "OPT_D",
+        "text": "3 + 3 + 3 + 3 + 3",
+        "value": "3 + 3 + 3 + 3 + 3"
+      }
+    ],
+    "question": "5 kelompok isi 3. Mana penjumlahan berulangnya?"
+  },
+  "A-Q-G1-C10-042": {
+    "options": [
+      {
+        "option_id": "OPT_A",
+        "text": "4 × 2",
+        "value": "4 × 2"
+      },
+      {
+        "option_id": "OPT_B",
+        "text": "5 × 2",
+        "value": "5 × 2"
+      },
+      {
+        "option_id": "OPT_C",
+        "text": "4 + 2",
+        "value": "4 + 2"
+      },
+      {
+        "option_id": "OPT_D",
+        "text": "4 × 3",
+        "value": "4 × 3"
+      }
+    ],
+    "question": "4 piring isi 2 kue. Pilih perkaliannya!",
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung dulu semua piring."
+      },
+      {
+        "level": 2,
+        "text": "Berapa kue di satu piring?"
+      },
+      {
+        "level": 3,
+        "text": "Tulis banyak piring dulu, lalu kalikan dengan isinya."
+      }
+    ],
+    "explanation": "4 piring berisi masing-masing 2 kue. Jadi, 4 × 2 = 8."
+  },
+  "A-Q-G1-C11-043": {
+    "options": [
+      {
+        "option_id": "OPT_A",
+        "text": "3 + 2",
+        "value": "3 + 2"
+      },
+      {
+        "option_id": "OPT_B",
+        "text": "3 × 3",
+        "value": "3 × 3"
+      },
+      {
+        "option_id": "OPT_C",
+        "text": "3 × 2",
+        "value": "3 × 2"
+      },
+      {
+        "option_id": "OPT_D",
+        "text": "4 × 2",
+        "value": "4 × 2"
+      }
+    ],
+    "question": "3 kantong isi 2 bola. Pilih perkaliannya!",
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung dulu semua kantong."
+      },
+      {
+        "level": 2,
+        "text": "Berapa bola di satu kantong?"
+      },
+      {
+        "level": 3,
+        "text": "Tulis banyak kantong dulu, lalu kalikan dengan isinya."
+      }
+    ],
+    "explanation": "3 kantong berisi masing-masing 2 bola. Jadi, 3 × 2 = 6."
+  },
+  "A-Q-G1-C04-052": {
+    "question": "Rafi punya 3 balok, mendapat 4 lagi. Jadi berapa?"
+  },
+  "A-Q-G1-C05-053": {
+    "question": "Benar atau salah? A dan B sama banyak."
+  },
+  "A-Q-G1-C09-057": {
+    "options": [
+      {
+        "option_id": "OPT_A",
+        "text": "4 + 4",
+        "value": "4 + 4"
+      },
+      {
+        "option_id": "OPT_B",
+        "text": "4 + 4 + 4",
+        "value": "4 + 4 + 4"
+      },
+      {
+        "option_id": "OPT_C",
+        "text": "2 + 4",
+        "value": "2 + 4"
+      },
+      {
+        "option_id": "OPT_D",
+        "text": "5 + 5",
+        "value": "5 + 5"
+      }
+    ],
+    "question": "2 kelompok isi 4. Mana penjumlahan berulangnya?"
+  },
+  "A-Q-G1-C10-058": {
+    "options": [
+      {
+        "option_id": "OPT_A",
+        "text": "3 × 3",
+        "value": "3 × 3"
+      },
+      {
+        "option_id": "OPT_B",
+        "text": "2 × 3",
+        "value": "2 × 3"
+      },
+      {
+        "option_id": "OPT_C",
+        "text": "2 + 3",
+        "value": "2 + 3"
+      },
+      {
+        "option_id": "OPT_D",
+        "text": "2 × 4",
+        "value": "2 × 4"
+      }
+    ],
+    "question": "2 kotak isi 3 pensil. Pilih perkaliannya!",
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung dulu semua kotak."
+      },
+      {
+        "level": 2,
+        "text": "Berapa pensil di satu kotak?"
+      },
+      {
+        "level": 3,
+        "text": "Tulis banyak kotak dulu, lalu kalikan dengan isinya."
+      }
+    ],
+    "explanation": "2 kotak berisi masing-masing 3 pensil. Jadi, 2 × 3 = 6."
+  },
+  "A-Q-G1-C11-059": {
+    "options": [
+      {
+        "option_id": "OPT_A",
+        "text": "3 × 3",
+        "value": "3 × 3"
+      },
+      {
+        "option_id": "OPT_B",
+        "text": "3 × 2",
+        "value": "3 × 2"
+      },
+      {
+        "option_id": "OPT_C",
+        "text": "3 + 2",
+        "value": "3 + 2"
+      },
+      {
+        "option_id": "OPT_D",
+        "text": "4 × 2",
+        "value": "4 × 2"
+      }
+    ],
+    "question": "3 kotak isi 2 pensil. Pilih perkaliannya!",
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung dulu semua kotak."
+      },
+      {
+        "level": 2,
+        "text": "Berapa pensil di satu kotak?"
+      },
+      {
+        "level": 3,
+        "text": "Tulis banyak kotak dulu, lalu kalikan dengan isinya."
+      }
+    ],
+    "explanation": "3 kotak berisi masing-masing 2 pensil. Jadi, 3 × 2 = 6."
+  },
+  "A-Q-G1-C04-068": {
+    "question": "Edo punya 11 buku, mendapat 5 lagi. Jadi berapa?"
+  },
+  "A-Q-G1-C05-069": {
+    "question": "Benar atau salah? A dan B sama banyak."
+  },
+  "A-Q-G1-C09-073": {
+    "options": [
+      {
+        "option_id": "OPT_A",
+        "text": "4 + 4 + 4 + 4 + 4 + 4",
+        "value": "4 + 4 + 4 + 4 + 4 + 4"
+      },
+      {
+        "option_id": "OPT_B",
+        "text": "5 + 5 + 5 + 5 + 5",
+        "value": "5 + 5 + 5 + 5 + 5"
+      },
+      {
+        "option_id": "OPT_C",
+        "text": "4 + 4 + 4 + 4 + 4",
+        "value": "4 + 4 + 4 + 4 + 4"
+      },
+      {
+        "option_id": "OPT_D",
+        "text": "5 + 4",
+        "value": "5 + 4"
+      }
+    ],
+    "question": "5 kelompok isi 4. Mana penjumlahan berulangnya?"
+  },
+  "A-Q-G1-C10-074": {
+    "options": [
+      {
+        "option_id": "OPT_A",
+        "text": "4 × 4",
+        "value": "4 × 4"
+      },
+      {
+        "option_id": "OPT_B",
+        "text": "3 × 4",
+        "value": "3 × 4"
+      },
+      {
+        "option_id": "OPT_C",
+        "text": "3 + 4",
+        "value": "3 + 4"
+      },
+      {
+        "option_id": "OPT_D",
+        "text": "3 × 5",
+        "value": "3 × 5"
+      }
+    ],
+    "question": "3 kantong isi 4 kelereng. Pilih perkaliannya!",
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung dulu semua kantong."
+      },
+      {
+        "level": 2,
+        "text": "Berapa kelereng di satu kantong?"
+      },
+      {
+        "level": 3,
+        "text": "Tulis banyak kantong dulu, lalu kalikan dengan isinya."
+      }
+    ],
+    "explanation": "3 kantong berisi masing-masing 4 kelereng. Jadi, 3 × 4 = 12."
+  },
+  "A-Q-G1-C11-075": {
+    "options": [
+      {
+        "option_id": "OPT_A",
+        "text": "5 + 4",
+        "value": "5 + 4"
+      },
+      {
+        "option_id": "OPT_B",
+        "text": "5 × 5",
+        "value": "5 × 5"
+      },
+      {
+        "option_id": "OPT_C",
+        "text": "5 × 4",
+        "value": "5 × 4"
+      },
+      {
+        "option_id": "OPT_D",
+        "text": "6 × 4",
+        "value": "6 × 4"
+      }
+    ],
+    "question": "5 keranjang isi 4 jeruk. Pilih perkaliannya!",
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung dulu semua keranjang."
+      },
+      {
+        "level": 2,
+        "text": "Berapa jeruk di satu keranjang?"
+      },
+      {
+        "level": 3,
+        "text": "Tulis banyak keranjang dulu, lalu kalikan dengan isinya."
+      }
+    ],
+    "explanation": "5 keranjang berisi masing-masing 4 jeruk. Jadi, 5 × 4 = 20."
+  },
+  "A-Q-G1-C02-082": {
+    "question": "Kelompok mana yang lebih banyak?"
+  },
+  "A-Q-G1-C04-084": {
+    "question": "Dina punya 10 kue, mendapat 7 lagi. Jadi berapa?"
+  },
+  "A-Q-G1-C09-089": {
+    "options": [
+      {
+        "option_id": "OPT_A",
+        "text": "4 + 4 + 4",
+        "value": "4 + 4 + 4"
+      },
+      {
+        "option_id": "OPT_B",
+        "text": "4 + 4",
+        "value": "4 + 4"
+      },
+      {
+        "option_id": "OPT_C",
+        "text": "2 + 4",
+        "value": "2 + 4"
+      },
+      {
+        "option_id": "OPT_D",
+        "text": "5 + 5",
+        "value": "5 + 5"
+      }
+    ],
+    "question": "2 kelompok isi 4. Mana penjumlahan berulangnya?"
+  },
+  "A-Q-G1-C10-090": {
+    "options": [
+      {
+        "option_id": "OPT_A",
+        "text": "4 × 5",
+        "value": "4 × 5"
+      },
+      {
+        "option_id": "OPT_B",
+        "text": "3 + 5",
+        "value": "3 + 5"
+      },
+      {
+        "option_id": "OPT_C",
+        "text": "3 × 6",
+        "value": "3 × 6"
+      },
+      {
+        "option_id": "OPT_D",
+        "text": "3 × 5",
+        "value": "3 × 5"
+      }
+    ],
+    "question": "3 keranjang isi 5 jeruk. Pilih perkaliannya!",
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung dulu semua keranjang."
+      },
+      {
+        "level": 2,
+        "text": "Berapa jeruk di satu keranjang?"
+      },
+      {
+        "level": 3,
+        "text": "Tulis banyak keranjang dulu, lalu kalikan dengan isinya."
+      }
+    ],
+    "explanation": "3 keranjang berisi masing-masing 5 jeruk. Jadi, 3 × 5 = 15."
+  },
+  "A-Q-G1-C11-091": {
+    "options": [
+      {
+        "option_id": "OPT_A",
+        "text": "4 × 5",
+        "value": "4 × 5"
+      },
+      {
+        "option_id": "OPT_B",
+        "text": "3 + 5",
+        "value": "3 + 5"
+      },
+      {
+        "option_id": "OPT_C",
+        "text": "3 × 6",
+        "value": "3 × 6"
+      },
+      {
+        "option_id": "OPT_D",
+        "text": "3 × 5",
+        "value": "3 × 5"
+      }
+    ],
+    "question": "3 kotak isi 5 pensil. Pilih perkaliannya!",
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung dulu semua kotak."
+      },
+      {
+        "level": 2,
+        "text": "Berapa pensil di satu kotak?"
+      },
+      {
+        "level": 3,
+        "text": "Tulis banyak kotak dulu, lalu kalikan dengan isinya."
+      }
+    ],
+    "explanation": "3 kotak berisi masing-masing 5 pensil. Jadi, 3 × 5 = 15."
+  },
+  "A-Q-G1-C04-100": {
+    "question": "Dina punya 8 kelereng, mendapat 9 lagi. Jadi berapa?"
+  },
+  "A-Q-G1-C09-105": {
+    "options": [
+      {
+        "option_id": "OPT_A",
+        "text": "2 + 2 + 2 + 2 + 2 + 2",
+        "value": "2 + 2 + 2 + 2 + 2 + 2"
+      },
+      {
+        "option_id": "OPT_B",
+        "text": "2 + 2 + 2 + 2 + 2",
+        "value": "2 + 2 + 2 + 2 + 2"
+      },
+      {
+        "option_id": "OPT_C",
+        "text": "5 + 2",
+        "value": "5 + 2"
+      },
+      {
+        "option_id": "OPT_D",
+        "text": "3 + 3 + 3 + 3 + 3",
+        "value": "3 + 3 + 3 + 3 + 3"
+      }
+    ],
+    "question": "5 kelompok isi 2. Mana penjumlahan berulangnya?"
+  },
+  "A-Q-G1-C10-106": {
+    "options": [
+      {
+        "option_id": "OPT_A",
+        "text": "4 × 5",
+        "value": "4 × 5"
+      },
+      {
+        "option_id": "OPT_B",
+        "text": "4 + 5",
+        "value": "4 + 5"
+      },
+      {
+        "option_id": "OPT_C",
+        "text": "5 × 5",
+        "value": "5 × 5"
+      },
+      {
+        "option_id": "OPT_D",
+        "text": "4 × 6",
+        "value": "4 × 6"
+      }
+    ],
+    "question": "4 keranjang isi 5 apel. Pilih perkaliannya!",
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung dulu semua keranjang."
+      },
+      {
+        "level": 2,
+        "text": "Berapa apel di satu keranjang?"
+      },
+      {
+        "level": 3,
+        "text": "Tulis banyak keranjang dulu, lalu kalikan dengan isinya."
+      }
+    ],
+    "explanation": "4 keranjang berisi masing-masing 5 apel. Jadi, 4 × 5 = 20."
+  },
+  "A-Q-G1-C11-107": {
+    "options": [
+      {
+        "option_id": "OPT_A",
+        "text": "5 + 2",
+        "value": "5 + 2"
+      },
+      {
+        "option_id": "OPT_B",
+        "text": "5 × 3",
+        "value": "5 × 3"
+      },
+      {
+        "option_id": "OPT_C",
+        "text": "5 × 2",
+        "value": "5 × 2"
+      },
+      {
+        "option_id": "OPT_D",
+        "text": "6 × 2",
+        "value": "6 × 2"
+      }
+    ],
+    "question": "5 kotak isi 2 balok. Pilih perkaliannya!",
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung dulu semua kotak."
+      },
+      {
+        "level": 2,
+        "text": "Berapa balok di satu kotak?"
+      },
+      {
+        "level": 3,
+        "text": "Tulis banyak kotak dulu, lalu kalikan dengan isinya."
+      }
+    ],
+    "explanation": "5 kotak berisi masing-masing 2 balok. Jadi, 5 × 2 = 10."
+  },
+  "A-Q-G1-C02-114": {
+    "question": "Kelompok mana yang lebih banyak?"
+  },
+  "A-Q-G1-C04-116": {
+    "question": "Edo punya 2 jeruk, mendapat 6 lagi. Jadi berapa?"
+  },
+  "A-Q-G1-C05-117": {
+    "question": "Benar atau salah? A dan B sama banyak."
+  },
+  "A-Q-G1-C09-121": {
+    "question": "2 kelompok isi 2. Mana penjumlahan berulangnya?"
+  },
+  "A-Q-G1-C10-122": {
+    "options": [
+      {
+        "option_id": "OPT_A",
+        "text": "4 × 3",
+        "value": "4 × 3"
+      },
+      {
+        "option_id": "OPT_B",
+        "text": "4 + 2",
+        "value": "4 + 2"
+      },
+      {
+        "option_id": "OPT_C",
+        "text": "4 × 2",
+        "value": "4 × 2"
+      },
+      {
+        "option_id": "OPT_D",
+        "text": "5 × 2",
+        "value": "5 × 2"
+      }
+    ],
+    "question": "4 keranjang isi 2 apel. Pilih perkaliannya!",
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung dulu semua keranjang."
+      },
+      {
+        "level": 2,
+        "text": "Berapa apel di satu keranjang?"
+      },
+      {
+        "level": 3,
+        "text": "Tulis banyak keranjang dulu, lalu kalikan dengan isinya."
+      }
+    ],
+    "explanation": "4 keranjang berisi masing-masing 2 apel. Jadi, 4 × 2 = 8."
+  },
+  "A-Q-G1-C11-123": {
+    "options": [
+      {
+        "option_id": "OPT_A",
+        "text": "2 × 6",
+        "value": "2 × 6"
+      },
+      {
+        "option_id": "OPT_B",
+        "text": "2 × 5",
+        "value": "2 × 5"
+      },
+      {
+        "option_id": "OPT_C",
+        "text": "2 + 5",
+        "value": "2 + 5"
+      },
+      {
+        "option_id": "OPT_D",
+        "text": "3 × 5",
+        "value": "3 × 5"
+      }
+    ],
+    "question": "2 piring isi 5 kue. Pilih perkaliannya!",
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung dulu semua piring."
+      },
+      {
+        "level": 2,
+        "text": "Berapa kue di satu piring?"
+      },
+      {
+        "level": 3,
+        "text": "Tulis banyak piring dulu, lalu kalikan dengan isinya."
+      }
+    ],
+    "explanation": "2 piring berisi masing-masing 5 kue. Jadi, 2 × 5 = 10."
+  },
+  "A-Q-G1-C02-130": {
+    "question": "Kelompok mana yang lebih banyak?"
+  },
+  "A-Q-G1-C04-132": {
+    "question": "Bagas punya 3 kue, mendapat 6 lagi. Jadi berapa?"
+  },
+  "A-Q-G1-C05-133": {
+    "question": "Benar atau salah? A dan B sama banyak."
+  },
+  "A-Q-G1-C09-137": {
+    "options": [
+      {
+        "option_id": "OPT_A",
+        "text": "4 + 2",
+        "value": "4 + 2"
+      },
+      {
+        "option_id": "OPT_B",
+        "text": "2 + 2 + 2 + 2",
+        "value": "2 + 2 + 2 + 2"
+      },
+      {
+        "option_id": "OPT_C",
+        "text": "2 + 2 + 2 + 2 + 2",
+        "value": "2 + 2 + 2 + 2 + 2"
+      },
+      {
+        "option_id": "OPT_D",
+        "text": "3 + 3 + 3 + 3",
+        "value": "3 + 3 + 3 + 3"
+      }
+    ],
+    "question": "4 kelompok isi 2. Mana penjumlahan berulangnya?"
+  },
+  "A-Q-G1-C10-138": {
+    "options": [
+      {
+        "option_id": "OPT_A",
+        "text": "2 × 5",
+        "value": "2 × 5"
+      },
+      {
+        "option_id": "OPT_B",
+        "text": "3 × 4",
+        "value": "3 × 4"
+      },
+      {
+        "option_id": "OPT_C",
+        "text": "2 + 4",
+        "value": "2 + 4"
+      },
+      {
+        "option_id": "OPT_D",
+        "text": "2 × 4",
+        "value": "2 × 4"
+      }
+    ],
+    "question": "2 kotak isi 4 pensil. Pilih perkaliannya!",
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung dulu semua kotak."
+      },
+      {
+        "level": 2,
+        "text": "Berapa pensil di satu kotak?"
+      },
+      {
+        "level": 3,
+        "text": "Tulis banyak kotak dulu, lalu kalikan dengan isinya."
+      }
+    ],
+    "explanation": "2 kotak berisi masing-masing 4 pensil. Jadi, 2 × 4 = 8."
+  },
+  "A-Q-G1-C02-146": {
+    "question": "Kelompok mana yang lebih banyak?"
+  },
+  "A-Q-G1-C04-148": {
+    "question": "Dina punya 11 pensil, mendapat 8 lagi. Jadi berapa?"
+  },
+  "A-Q-G1-C09-153": {
+    "options": [
+      {
+        "option_id": "OPT_A",
+        "text": "2 + 4",
+        "value": "2 + 4"
+      },
+      {
+        "option_id": "OPT_B",
+        "text": "4 + 4 + 4",
+        "value": "4 + 4 + 4"
+      },
+      {
+        "option_id": "OPT_C",
+        "text": "4 + 4",
+        "value": "4 + 4"
+      },
+      {
+        "option_id": "OPT_D",
+        "text": "5 + 5",
+        "value": "5 + 5"
+      }
+    ],
+    "question": "2 kelompok isi 4. Mana penjumlahan berulangnya?"
+  },
+  "A-Q-G1-C10-154": {
+    "options": [
+      {
+        "option_id": "OPT_A",
+        "text": "4 + 3",
+        "value": "4 + 3"
+      },
+      {
+        "option_id": "OPT_B",
+        "text": "4 × 4",
+        "value": "4 × 4"
+      },
+      {
+        "option_id": "OPT_C",
+        "text": "5 × 3",
+        "value": "5 × 3"
+      },
+      {
+        "option_id": "OPT_D",
+        "text": "4 × 3",
+        "value": "4 × 3"
+      }
+    ],
+    "question": "4 kotak isi 3 buku. Pilih perkaliannya!",
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung dulu semua kotak."
+      },
+      {
+        "level": 2,
+        "text": "Berapa buku di satu kotak?"
+      },
+      {
+        "level": 3,
+        "text": "Tulis banyak kotak dulu, lalu kalikan dengan isinya."
+      }
+    ],
+    "explanation": "4 kotak berisi masing-masing 3 buku. Jadi, 4 × 3 = 12."
+  },
+  "A-Q-G1-C11-155": {
+    "options": [
+      {
+        "option_id": "OPT_A",
+        "text": "2 × 3",
+        "value": "2 × 3"
+      },
+      {
+        "option_id": "OPT_B",
+        "text": "2 + 3",
+        "value": "2 + 3"
+      },
+      {
+        "option_id": "OPT_C",
+        "text": "3 × 3",
+        "value": "3 × 3"
+      },
+      {
+        "option_id": "OPT_D",
+        "text": "2 × 4",
+        "value": "2 × 4"
+      }
+    ],
+    "question": "2 kantong isi 3 kelereng. Pilih perkaliannya!",
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung dulu semua kantong."
+      },
+      {
+        "level": 2,
+        "text": "Berapa kelereng di satu kantong?"
+      },
+      {
+        "level": 3,
+        "text": "Tulis banyak kantong dulu, lalu kalikan dengan isinya."
+      }
+    ],
+    "explanation": "2 kantong berisi masing-masing 3 kelereng. Jadi, 2 × 3 = 6."
+  },
+  "A-Q-G1-C04-164": {
+    "question": "Bima punya 5 buku, mendapat 3 lagi. Jadi berapa?"
+  },
+  "A-Q-G1-C05-165": {
+    "question": "Benar atau salah? A dan B sama banyak."
+  },
+  "A-Q-G1-C09-169": {
+    "options": [
+      {
+        "option_id": "OPT_A",
+        "text": "5 + 5 + 5 + 5",
+        "value": "5 + 5 + 5 + 5"
+      },
+      {
+        "option_id": "OPT_B",
+        "text": "4 + 5",
+        "value": "4 + 5"
+      },
+      {
+        "option_id": "OPT_C",
+        "text": "5 + 5 + 5 + 5 + 5",
+        "value": "5 + 5 + 5 + 5 + 5"
+      },
+      {
+        "option_id": "OPT_D",
+        "text": "6 + 6 + 6 + 6",
+        "value": "6 + 6 + 6 + 6"
+      }
+    ],
+    "question": "4 kelompok isi 5. Mana penjumlahan berulangnya?"
+  },
+  "A-Q-G1-C10-170": {
+    "options": [
+      {
+        "option_id": "OPT_A",
+        "text": "6 × 2",
+        "value": "6 × 2"
+      },
+      {
+        "option_id": "OPT_B",
+        "text": "5 × 2",
+        "value": "5 × 2"
+      },
+      {
+        "option_id": "OPT_C",
+        "text": "5 + 2",
+        "value": "5 + 2"
+      },
+      {
+        "option_id": "OPT_D",
+        "text": "5 × 3",
+        "value": "5 × 3"
+      }
+    ],
+    "question": "5 keranjang isi 2 jeruk. Pilih perkaliannya!",
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung dulu semua keranjang."
+      },
+      {
+        "level": 2,
+        "text": "Berapa jeruk di satu keranjang?"
+      },
+      {
+        "level": 3,
+        "text": "Tulis banyak keranjang dulu, lalu kalikan dengan isinya."
+      }
+    ],
+    "explanation": "5 keranjang berisi masing-masing 2 jeruk. Jadi, 5 × 2 = 10."
+  },
+  "A-Q-G1-C11-171": {
+    "options": [
+      {
+        "option_id": "OPT_A",
+        "text": "5 × 5",
+        "value": "5 × 5"
+      },
+      {
+        "option_id": "OPT_B",
+        "text": "4 × 6",
+        "value": "4 × 6"
+      },
+      {
+        "option_id": "OPT_C",
+        "text": "4 × 5",
+        "value": "4 × 5"
+      },
+      {
+        "option_id": "OPT_D",
+        "text": "4 + 5",
+        "value": "4 + 5"
+      }
+    ],
+    "question": "4 piring isi 5 kue. Pilih perkaliannya!",
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung dulu semua piring."
+      },
+      {
+        "level": 2,
+        "text": "Berapa kue di satu piring?"
+      },
+      {
+        "level": 3,
+        "text": "Tulis banyak piring dulu, lalu kalikan dengan isinya."
+      }
+    ],
+    "explanation": "4 piring berisi masing-masing 5 kue. Jadi, 4 × 5 = 20."
+  },
+  "A-Q-G1-C02-178": {
+    "question": "Kelompok mana yang lebih banyak?"
+  },
+  "A-Q-G1-C04-180": {
+    "question": "Edo punya 7 pensil, mendapat 7 lagi. Jadi berapa?"
+  },
+  "A-Q-G1-C09-185": {
+    "options": [
+      {
+        "option_id": "OPT_A",
+        "text": "2 + 4",
+        "value": "2 + 4"
+      },
+      {
+        "option_id": "OPT_B",
+        "text": "4 + 4",
+        "value": "4 + 4"
+      },
+      {
+        "option_id": "OPT_C",
+        "text": "4 + 4 + 4",
+        "value": "4 + 4 + 4"
+      },
+      {
+        "option_id": "OPT_D",
+        "text": "5 + 5",
+        "value": "5 + 5"
+      }
+    ],
+    "question": "2 kelompok isi 4. Mana penjumlahan berulangnya?"
+  },
+  "A-Q-G1-C10-186": {
+    "options": [
+      {
+        "option_id": "OPT_A",
+        "text": "4 + 5",
+        "value": "4 + 5"
+      },
+      {
+        "option_id": "OPT_B",
+        "text": "4 × 6",
+        "value": "4 × 6"
+      },
+      {
+        "option_id": "OPT_C",
+        "text": "5 × 5",
+        "value": "5 × 5"
+      },
+      {
+        "option_id": "OPT_D",
+        "text": "4 × 5",
+        "value": "4 × 5"
+      }
+    ],
+    "question": "4 kotak isi 5 pensil. Pilih perkaliannya!",
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung dulu semua kotak."
+      },
+      {
+        "level": 2,
+        "text": "Berapa pensil di satu kotak?"
+      },
+      {
+        "level": 3,
+        "text": "Tulis banyak kotak dulu, lalu kalikan dengan isinya."
+      }
+    ],
+    "explanation": "4 kotak berisi masing-masing 5 pensil. Jadi, 4 × 5 = 20."
+  },
+  "A-Q-G1-C11-187": {
+    "options": [
+      {
+        "option_id": "OPT_A",
+        "text": "5 × 5",
+        "value": "5 × 5"
+      },
+      {
+        "option_id": "OPT_B",
+        "text": "5 + 4",
+        "value": "5 + 4"
+      },
+      {
+        "option_id": "OPT_C",
+        "text": "6 × 4",
+        "value": "6 × 4"
+      },
+      {
+        "option_id": "OPT_D",
+        "text": "5 × 4",
+        "value": "5 × 4"
+      }
+    ],
+    "question": "5 kotak isi 4 buku. Pilih perkaliannya!",
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung dulu semua kotak."
+      },
+      {
+        "level": 2,
+        "text": "Berapa buku di satu kotak?"
+      },
+      {
+        "level": 3,
+        "text": "Tulis banyak kotak dulu, lalu kalikan dengan isinya."
+      }
+    ],
+    "explanation": "5 kotak berisi masing-masing 4 buku. Jadi, 5 × 4 = 20."
+  },
+  "A-Q-G1-C04-196": {
+    "question": "Edo punya 6 kelereng, mendapat 3 lagi. Jadi berapa?"
+  },
+  "A-Q-G1-C05-197": {
+    "question": "Benar atau salah? A dan B sama banyak."
+  },
+  "A-Q-G1-C09-201": {
+    "options": [
+      {
+        "option_id": "OPT_A",
+        "text": "5 + 5 + 5 + 5 + 5",
+        "value": "5 + 5 + 5 + 5 + 5"
+      },
+      {
+        "option_id": "OPT_B",
+        "text": "4 + 4 + 4 + 4 + 4",
+        "value": "4 + 4 + 4 + 4 + 4"
+      },
+      {
+        "option_id": "OPT_C",
+        "text": "5 + 4",
+        "value": "5 + 4"
+      },
+      {
+        "option_id": "OPT_D",
+        "text": "4 + 4 + 4 + 4 + 4 + 4",
+        "value": "4 + 4 + 4 + 4 + 4 + 4"
+      }
+    ],
+    "question": "5 kelompok isi 4. Mana penjumlahan berulangnya?"
+  },
+  "A-Q-G1-C10-202": {
+    "options": [
+      {
+        "option_id": "OPT_A",
+        "text": "2 + 4",
+        "value": "2 + 4"
+      },
+      {
+        "option_id": "OPT_B",
+        "text": "3 × 4",
+        "value": "3 × 4"
+      },
+      {
+        "option_id": "OPT_C",
+        "text": "2 × 5",
+        "value": "2 × 5"
+      },
+      {
+        "option_id": "OPT_D",
+        "text": "2 × 4",
+        "value": "2 × 4"
+      }
+    ],
+    "question": "2 keranjang isi 4 apel. Pilih perkaliannya!",
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung dulu semua keranjang."
+      },
+      {
+        "level": 2,
+        "text": "Berapa apel di satu keranjang?"
+      },
+      {
+        "level": 3,
+        "text": "Tulis banyak keranjang dulu, lalu kalikan dengan isinya."
+      }
+    ],
+    "explanation": "2 keranjang berisi masing-masing 4 apel. Jadi, 2 × 4 = 8."
+  },
+  "A-Q-G1-C02-210": {
+    "question": "Kelompok mana yang lebih banyak?"
+  },
+  "A-Q-G1-C04-212": {
+    "question": "Dina punya 7 jeruk, mendapat 2 lagi. Jadi berapa?"
+  },
+  "A-Q-G1-C05-213": {
+    "question": "Benar atau salah? A dan B sama banyak."
+  },
+  "A-Q-G1-C09-217": {
+    "options": [
+      {
+        "option_id": "OPT_A",
+        "text": "2 + 2 + 2",
+        "value": "2 + 2 + 2"
+      },
+      {
+        "option_id": "OPT_B",
+        "text": "2 + 2 + 2 + 2",
+        "value": "2 + 2 + 2 + 2"
+      },
+      {
+        "option_id": "OPT_C",
+        "text": "3 + 3 + 3",
+        "value": "3 + 3 + 3"
+      },
+      {
+        "option_id": "OPT_D",
+        "text": "3 + 2",
+        "value": "3 + 2"
+      }
+    ],
+    "question": "3 kelompok isi 2. Mana penjumlahan berulangnya?"
+  },
+  "A-Q-G1-C11-219": {
+    "options": [
+      {
+        "option_id": "OPT_A",
+        "text": "3 × 4",
+        "value": "3 × 4"
+      },
+      {
+        "option_id": "OPT_B",
+        "text": "2 + 4",
+        "value": "2 + 4"
+      },
+      {
+        "option_id": "OPT_C",
+        "text": "2 × 4",
+        "value": "2 × 4"
+      },
+      {
+        "option_id": "OPT_D",
+        "text": "2 × 5",
+        "value": "2 × 5"
+      }
+    ],
+    "question": "2 kantong isi 4 kelereng. Pilih perkaliannya!",
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung dulu semua kantong."
+      },
+      {
+        "level": 2,
+        "text": "Berapa kelereng di satu kantong?"
+      },
+      {
+        "level": 3,
+        "text": "Tulis banyak kantong dulu, lalu kalikan dengan isinya."
+      }
+    ],
+    "explanation": "2 kantong berisi masing-masing 4 kelereng. Jadi, 2 × 4 = 8."
+  },
+  "A-Q-G1-C04-228": {
+    "question": "Lala punya 4 bintang, mendapat 7 lagi. Jadi berapa?"
+  },
+  "A-Q-G1-C09-233": {
+    "options": [
+      {
+        "option_id": "OPT_A",
+        "text": "3 + 3",
+        "value": "3 + 3"
+      },
+      {
+        "option_id": "OPT_B",
+        "text": "3 + 3 + 3",
+        "value": "3 + 3 + 3"
+      },
+      {
+        "option_id": "OPT_C",
+        "text": "2 + 3",
+        "value": "2 + 3"
+      },
+      {
+        "option_id": "OPT_D",
+        "text": "4 + 4",
+        "value": "4 + 4"
+      }
+    ],
+    "question": "2 kelompok isi 3. Mana penjumlahan berulangnya?"
+  },
+  "A-Q-G1-C10-234": {
+    "options": [
+      {
+        "option_id": "OPT_A",
+        "text": "3 × 4",
+        "value": "3 × 4"
+      },
+      {
+        "option_id": "OPT_B",
+        "text": "2 + 4",
+        "value": "2 + 4"
+      },
+      {
+        "option_id": "OPT_C",
+        "text": "2 × 5",
+        "value": "2 × 5"
+      },
+      {
+        "option_id": "OPT_D",
+        "text": "2 × 4",
+        "value": "2 × 4"
+      }
+    ],
+    "question": "2 keranjang isi 4 jeruk. Pilih perkaliannya!",
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung dulu semua keranjang."
+      },
+      {
+        "level": 2,
+        "text": "Berapa jeruk di satu keranjang?"
+      },
+      {
+        "level": 3,
+        "text": "Tulis banyak keranjang dulu, lalu kalikan dengan isinya."
+      }
+    ],
+    "explanation": "2 keranjang berisi masing-masing 4 jeruk. Jadi, 2 × 4 = 8."
+  },
+  "A-Q-G1-C04-244": {
+    "question": "Bima punya 10 kelereng, mendapat 6 lagi. Jadi berapa?"
+  },
+  "A-Q-G1-C09-249": {
+    "options": [
+      {
+        "option_id": "OPT_A",
+        "text": "2 + 2 + 2 + 2 + 2 + 2",
+        "value": "2 + 2 + 2 + 2 + 2 + 2"
+      },
+      {
+        "option_id": "OPT_B",
+        "text": "3 + 3 + 3 + 3 + 3",
+        "value": "3 + 3 + 3 + 3 + 3"
+      },
+      {
+        "option_id": "OPT_C",
+        "text": "2 + 2 + 2 + 2 + 2",
+        "value": "2 + 2 + 2 + 2 + 2"
+      },
+      {
+        "option_id": "OPT_D",
+        "text": "5 + 2",
+        "value": "5 + 2"
+      }
+    ],
+    "question": "5 kelompok isi 2. Mana penjumlahan berulangnya?"
+  },
+  "A-Q-G1-C10-250": {
+    "options": [
+      {
+        "option_id": "OPT_A",
+        "text": "3 × 5",
+        "value": "3 × 5"
+      },
+      {
+        "option_id": "OPT_B",
+        "text": "4 × 4",
+        "value": "4 × 4"
+      },
+      {
+        "option_id": "OPT_C",
+        "text": "3 × 4",
+        "value": "3 × 4"
+      },
+      {
+        "option_id": "OPT_D",
+        "text": "3 + 4",
+        "value": "3 + 4"
+      }
+    ],
+    "question": "3 kantong isi 4 bola. Pilih perkaliannya!",
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung dulu semua kantong."
+      },
+      {
+        "level": 2,
+        "text": "Berapa bola di satu kantong?"
+      },
+      {
+        "level": 3,
+        "text": "Tulis banyak kantong dulu, lalu kalikan dengan isinya."
+      }
+    ],
+    "explanation": "3 kantong berisi masing-masing 4 bola. Jadi, 3 × 4 = 12."
+  },
+  "A-Q-G1-C11-251": {
+    "options": [
+      {
+        "option_id": "OPT_A",
+        "text": "5 × 4",
+        "value": "5 × 4"
+      },
+      {
+        "option_id": "OPT_B",
+        "text": "5 + 3",
+        "value": "5 + 3"
+      },
+      {
+        "option_id": "OPT_C",
+        "text": "5 × 3",
+        "value": "5 × 3"
+      },
+      {
+        "option_id": "OPT_D",
+        "text": "6 × 3",
+        "value": "6 × 3"
+      }
+    ],
+    "question": "5 kotak isi 3 buku. Pilih perkaliannya!",
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung dulu semua kotak."
+      },
+      {
+        "level": 2,
+        "text": "Berapa buku di satu kotak?"
+      },
+      {
+        "level": 3,
+        "text": "Tulis banyak kotak dulu, lalu kalikan dengan isinya."
+      }
+    ],
+    "explanation": "5 kotak berisi masing-masing 3 buku. Jadi, 5 × 3 = 15."
+  },
+  "A-Q-G1-C04-260": {
+    "question": "Arka punya 3 jeruk, mendapat 2 lagi. Jadi berapa?"
+  },
+  "A-Q-G1-C09-265": {
+    "options": [
+      {
+        "option_id": "OPT_A",
+        "text": "5 + 5 + 5 + 5",
+        "value": "5 + 5 + 5 + 5"
+      },
+      {
+        "option_id": "OPT_B",
+        "text": "6 + 6 + 6 + 6",
+        "value": "6 + 6 + 6 + 6"
+      },
+      {
+        "option_id": "OPT_C",
+        "text": "5 + 5 + 5 + 5 + 5",
+        "value": "5 + 5 + 5 + 5 + 5"
+      },
+      {
+        "option_id": "OPT_D",
+        "text": "4 + 5",
+        "value": "4 + 5"
+      }
+    ],
+    "question": "4 kelompok isi 5. Mana penjumlahan berulangnya?"
+  },
+  "A-Q-G1-C10-266": {
+    "options": [
+      {
+        "option_id": "OPT_A",
+        "text": "5 + 4",
+        "value": "5 + 4"
+      },
+      {
+        "option_id": "OPT_B",
+        "text": "5 × 5",
+        "value": "5 × 5"
+      },
+      {
+        "option_id": "OPT_C",
+        "text": "5 × 4",
+        "value": "5 × 4"
+      },
+      {
+        "option_id": "OPT_D",
+        "text": "6 × 4",
+        "value": "6 × 4"
+      }
+    ],
+    "question": "5 kantong isi 4 bola. Pilih perkaliannya!",
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung dulu semua kantong."
+      },
+      {
+        "level": 2,
+        "text": "Berapa bola di satu kantong?"
+      },
+      {
+        "level": 3,
+        "text": "Tulis banyak kantong dulu, lalu kalikan dengan isinya."
+      }
+    ],
+    "explanation": "5 kantong berisi masing-masing 4 bola. Jadi, 5 × 4 = 20."
+  },
+  "A-Q-G1-C11-267": {
+    "options": [
+      {
+        "option_id": "OPT_A",
+        "text": "3 × 4",
+        "value": "3 × 4"
+      },
+      {
+        "option_id": "OPT_B",
+        "text": "2 + 4",
+        "value": "2 + 4"
+      },
+      {
+        "option_id": "OPT_C",
+        "text": "2 × 5",
+        "value": "2 × 5"
+      },
+      {
+        "option_id": "OPT_D",
+        "text": "2 × 4",
+        "value": "2 × 4"
+      }
+    ],
+    "question": "2 kartu isi 4 bintang. Pilih perkaliannya!",
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung dulu semua kartu."
+      },
+      {
+        "level": 2,
+        "text": "Berapa bintang di satu kartu?"
+      },
+      {
+        "level": 3,
+        "text": "Tulis banyak kartu dulu, lalu kalikan dengan isinya."
+      }
+    ],
+    "explanation": "2 kartu berisi masing-masing 4 bintang. Jadi, 2 × 4 = 8."
+  },
+  "A-Q-G1-C02-274": {
+    "question": "Kelompok mana yang lebih banyak?"
+  },
+  "A-Q-G1-C04-276": {
+    "question": "Arka punya 4 bintang, mendapat 2 lagi. Jadi berapa?"
+  },
+  "A-Q-G1-C05-277": {
+    "question": "Benar atau salah? A dan B sama banyak."
+  },
+  "A-Q-G1-C09-281": {
+    "options": [
+      {
+        "option_id": "OPT_A",
+        "text": "4 + 3",
+        "value": "4 + 3"
+      },
+      {
+        "option_id": "OPT_B",
+        "text": "3 + 3 + 3 + 3 + 3",
+        "value": "3 + 3 + 3 + 3 + 3"
+      },
+      {
+        "option_id": "OPT_C",
+        "text": "4 + 4 + 4 + 4",
+        "value": "4 + 4 + 4 + 4"
+      },
+      {
+        "option_id": "OPT_D",
+        "text": "3 + 3 + 3 + 3",
+        "value": "3 + 3 + 3 + 3"
+      }
+    ],
+    "question": "4 kelompok isi 3. Mana penjumlahan berulangnya?"
+  },
+  "A-Q-G1-C10-282": {
+    "options": [
+      {
+        "option_id": "OPT_A",
+        "text": "5 + 2",
+        "value": "5 + 2"
+      },
+      {
+        "option_id": "OPT_B",
+        "text": "5 × 3",
+        "value": "5 × 3"
+      },
+      {
+        "option_id": "OPT_C",
+        "text": "6 × 2",
+        "value": "6 × 2"
+      },
+      {
+        "option_id": "OPT_D",
+        "text": "5 × 2",
+        "value": "5 × 2"
+      }
+    ],
+    "question": "5 kartu isi 2 bintang. Pilih perkaliannya!",
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung dulu semua kartu."
+      },
+      {
+        "level": 2,
+        "text": "Berapa bintang di satu kartu?"
+      },
+      {
+        "level": 3,
+        "text": "Tulis banyak kartu dulu, lalu kalikan dengan isinya."
+      }
+    ],
+    "explanation": "5 kartu berisi masing-masing 2 bintang. Jadi, 5 × 2 = 10."
+  },
+  "A-Q-G1-C02-290": {
+    "question": "Kelompok mana yang lebih banyak?"
+  },
+  "A-Q-G1-C04-292": {
+    "question": "Edo punya 2 bola, mendapat 4 lagi. Jadi berapa?"
+  },
+  "A-Q-G1-C09-297": {
+    "options": [
+      {
+        "option_id": "OPT_A",
+        "text": "5 + 5 + 5 + 5 + 5",
+        "value": "5 + 5 + 5 + 5 + 5"
+      },
+      {
+        "option_id": "OPT_B",
+        "text": "5 + 4",
+        "value": "5 + 4"
+      },
+      {
+        "option_id": "OPT_C",
+        "text": "4 + 4 + 4 + 4 + 4",
+        "value": "4 + 4 + 4 + 4 + 4"
+      },
+      {
+        "option_id": "OPT_D",
+        "text": "4 + 4 + 4 + 4 + 4 + 4",
+        "value": "4 + 4 + 4 + 4 + 4 + 4"
+      }
+    ],
+    "question": "5 kelompok isi 4. Mana penjumlahan berulangnya?"
+  },
+  "A-Q-G1-C10-298": {
+    "options": [
+      {
+        "option_id": "OPT_A",
+        "text": "3 + 2",
+        "value": "3 + 2"
+      },
+      {
+        "option_id": "OPT_B",
+        "text": "3 × 3",
+        "value": "3 × 3"
+      },
+      {
+        "option_id": "OPT_C",
+        "text": "3 × 2",
+        "value": "3 × 2"
+      },
+      {
+        "option_id": "OPT_D",
+        "text": "4 × 2",
+        "value": "4 × 2"
+      }
+    ],
+    "question": "3 kotak isi 2 balok. Pilih perkaliannya!",
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung dulu semua kotak."
+      },
+      {
+        "level": 2,
+        "text": "Berapa balok di satu kotak?"
+      },
+      {
+        "level": 3,
+        "text": "Tulis banyak kotak dulu, lalu kalikan dengan isinya."
+      }
+    ],
+    "explanation": "3 kotak berisi masing-masing 2 balok. Jadi, 3 × 2 = 6."
+  },
+  "A-Q-G1-C11-299": {
+    "options": [
+      {
+        "option_id": "OPT_A",
+        "text": "5 × 2",
+        "value": "5 × 2"
+      },
+      {
+        "option_id": "OPT_B",
+        "text": "4 × 2",
+        "value": "4 × 2"
+      },
+      {
+        "option_id": "OPT_C",
+        "text": "4 × 3",
+        "value": "4 × 3"
+      },
+      {
+        "option_id": "OPT_D",
+        "text": "4 + 2",
+        "value": "4 + 2"
+      }
+    ],
+    "question": "4 kotak isi 2 buku. Pilih perkaliannya!",
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung dulu semua kotak."
+      },
+      {
+        "level": 2,
+        "text": "Berapa buku di satu kotak?"
+      },
+      {
+        "level": 3,
+        "text": "Tulis banyak kotak dulu, lalu kalikan dengan isinya."
+      }
+    ],
+    "explanation": "4 kotak berisi masing-masing 2 buku. Jadi, 4 × 2 = 8."
+  },
+  "A-Q-G1-C02-018": {
+    "question": "Kelompok mana yang lebih sedikit?"
+  },
+  "A-Q-G1-C02-034": {
+    "question": "Kelompok mana yang lebih sedikit?"
+  },
+  "A-Q-G1-C02-050": {
+    "question": "Kelompok mana yang lebih sedikit?"
+  },
+  "A-Q-G1-C02-066": {
+    "question": "Kelompok mana yang lebih sedikit?"
+  },
+  "A-Q-G1-C02-098": {
+    "question": "Kelompok mana yang lebih sedikit?"
+  },
+  "A-Q-G1-C02-162": {
+    "question": "Kelompok mana yang lebih sedikit?"
+  },
+  "A-Q-G1-C02-194": {
+    "question": "Kelompok mana yang lebih sedikit?"
+  },
+  "A-Q-G1-C02-226": {
+    "question": "Kelompok mana yang lebih sedikit?"
+  },
+  "A-Q-G1-C02-242": {
+    "question": "Kelompok mana yang lebih sedikit?"
+  },
+  "A-Q-G1-C02-258": {
+    "question": "Kelompok mana yang lebih sedikit?"
+  },
+  "G1-C03-M111-UR3": {
+    "hints": [
+      {
+        "level": 1,
+        "text": "Ke kanan, angkanya berkurang satu."
+      },
+      {
+        "level": 2,
+        "text": "Perhatikan angka 19."
+      },
+      {
+        "level": 3,
+        "text": "Kurangi 19 dengan satu."
+      }
+    ]
+  },
+  "G1-C03-M111-UR4": {
+    "hints": [
+      {
+        "level": 1,
+        "text": "Ke kanan, angkanya berkurang satu."
+      },
+      {
+        "level": 2,
+        "text": "Perhatikan angka 13."
+      },
+      {
+        "level": 3,
+        "text": "Kurangi 13 dengan satu."
+      }
+    ]
+  },
+  "G1-C03-M111-UR5": {
+    "hints": [
+      {
+        "level": 1,
+        "text": "Ke kanan, angkanya berkurang satu."
+      },
+      {
+        "level": 2,
+        "text": "Perhatikan angka 12."
+      },
+      {
+        "level": 3,
+        "text": "Tambahkan satu pada 12 untuk bergerak ke kiri."
+      }
+    ]
+  },
+  "DG1-002": {
+    "question": "Kelompok mana yang lebih banyak?"
+  },
+  "DG1-005": {
+    "question": "Ani punya 2 kue, beli 2 lagi. Jadi berapa?"
+  },
+  "DG1-006": {
+    "question": "Berapa kue di tiap kelompok?"
+  },
+  "DG1-008": {
+    "question": "Hitung semua buku. 3 + 3 = ?"
+  },
+  "DG1-010": {
+    "question": "Rina punya 3 telur, mendapat 2 lagi. Jadi berapa?"
+  },
+  "DG1-012": {
+    "question": "Berapa selisih kelompok A dan B?"
+  },
+  "DG1-015": {
+    "question": "Rina punya 2 bintang, beli 3 lagi. Jadi berapa?"
+  },
+  "DG1-016": {
+    "question": "Berapa bintang di tiap kelompok?"
+  },
+  "DG1-018": {
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "4 + 2",
+        "text": "4 + 2"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "4 + 4",
+        "text": "4 + 4"
+      },
+      {
+        "option_id": "opt-3",
+        "value": "5 + 5",
+        "text": "5 + 5"
+      }
+    ],
+    "question": "2 kelompok isi 4. Mana penjumlahan berulangnya?"
+  },
+  "DG1-019": {
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "2 × 4",
+        "text": "2 × 4"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "2 + 4",
+        "text": "2 + 4"
+      },
+      {
+        "option_id": "opt-3",
+        "value": "2 × 2",
+        "text": "2 × 2"
+      },
+      {
+        "option_id": "opt-4",
+        "value": "2 × 5",
+        "text": "2 × 5"
+      }
+    ],
+    "question": "2 kantong isi 4 stiker. Pilih perkaliannya!",
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung dulu semua kantong."
+      },
+      {
+        "level": 2,
+        "text": "Berapa stiker di satu kantong?"
+      },
+      {
+        "level": 3,
+        "text": "Tulis banyak kantong dulu, lalu kalikan dengan isinya."
+      }
+    ],
+    "explanation": "2 kantong berisi masing-masing 4 stiker. Jadi, 2 × 4 = 8."
+  },
+  "DG1-020": {
+    "question": "Dewi punya 3 jeruk, mendapat 4 lagi. Jadi berapa?"
+  },
+  "DG1-022": {
+    "question": "Kelompok mana yang lebih banyak?"
+  },
+  "DG1-025": {
+    "question": "Tono punya 2 balok, beli 4 lagi. Jadi berapa?"
+  },
+  "DG1-026": {
+    "question": "Berapa balok di tiap kelompok?"
+  },
+  "DG1-028": {
+    "question": "Hitung semua balok. 6 + 6 = ?"
+  },
+  "DG1-030": {
+    "question": "Tono punya 3 apel, mendapat 3 lagi. Jadi berapa?"
+  },
+  "DG1-032": {
+    "question": "Berapa selisih kelompok A dan B?"
+  },
+  "DG1-035": {
+    "question": "Dewi punya 2 permen, beli 5 lagi. Jadi berapa?"
+  },
+  "DG1-036": {
+    "question": "Berapa permen di tiap kelompok?"
+  },
+  "DG1-038": {
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "8 + 8",
+        "text": "8 + 8"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "7 + 7",
+        "text": "7 + 7"
+      },
+      {
+        "option_id": "opt-3",
+        "value": "7 + 2",
+        "text": "7 + 2"
+      }
+    ],
+    "question": "2 kelompok isi 7. Mana penjumlahan berulangnya?"
+  },
+  "DG1-039": {
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "2 × 8",
+        "text": "2 × 8"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "2 + 7",
+        "text": "2 + 7"
+      },
+      {
+        "option_id": "opt-3",
+        "value": "2 × 2",
+        "text": "2 × 2"
+      },
+      {
+        "option_id": "opt-4",
+        "value": "2 × 7",
+        "text": "2 × 7"
+      }
+    ],
+    "question": "2 kantong isi 7 bola. Pilih perkaliannya!",
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung dulu semua kantong."
+      },
+      {
+        "level": 2,
+        "text": "Berapa bola di satu kantong?"
+      },
+      {
+        "level": 3,
+        "text": "Tulis banyak kantong dulu, lalu kalikan dengan isinya."
+      }
+    ],
+    "explanation": "2 kantong berisi masing-masing 7 bola. Jadi, 2 × 7 = 14."
+  },
+  "DG1-040": {
+    "question": "Dita punya 3 kue, mendapat 7 lagi. Jadi berapa?"
+  },
+  "DG1-M111-G1-C02": {
+    "question": "Kelompok mana yang lebih banyak?"
+  },
+  "DG1-M111-G1-C06": {
+    "question": "Benar atau salah? A dan B sama banyak."
+  },
+  "DG1-M111-G1-C08": {
+    "options": [
+      {
+        "option_id": "OPT_A",
+        "text": "5 + 5 + 5 + 5 + 5",
+        "value": "5 + 5 + 5 + 5 + 5"
+      },
+      {
+        "option_id": "OPT_B",
+        "text": "4 + 4 + 4 + 4 + 4",
+        "value": "4 + 4 + 4 + 4 + 4"
+      },
+      {
+        "option_id": "OPT_C",
+        "text": "5 + 4",
+        "value": "5 + 4"
+      },
+      {
+        "option_id": "OPT_D",
+        "text": "4 + 4 + 4 + 4 + 4 + 4",
+        "value": "4 + 4 + 4 + 4 + 4 + 4"
+      }
+    ],
+    "question": "5 kelompok isi 4. Mana penjumlahan berulangnya?"
+  },
+  "DG1-M111-G1-C09": {
+    "options": [
+      {
+        "option_id": "OPT_A",
+        "text": "4 × 4",
+        "value": "4 × 4"
+      },
+      {
+        "option_id": "OPT_B",
+        "text": "5 × 3",
+        "value": "5 × 3"
+      },
+      {
+        "option_id": "OPT_C",
+        "text": "4 × 3",
+        "value": "4 × 3"
+      },
+      {
+        "option_id": "OPT_D",
+        "text": "4 + 3",
+        "value": "4 + 3"
+      }
+    ],
+    "question": "4 keranjang isi 3 jeruk. Pilih perkaliannya!",
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung dulu semua keranjang."
+      },
+      {
+        "level": 2,
+        "text": "Berapa jeruk di satu keranjang?"
+      },
+      {
+        "level": 3,
+        "text": "Tulis banyak keranjang dulu, lalu kalikan dengan isinya."
+      }
+    ],
+    "explanation": "4 keranjang berisi masing-masing 3 jeruk. Jadi, 4 × 3 = 12."
+  },
+  "DG1-M111-G1-C10": {
+    "question": "Nadia punya 8 bola, mendapat 9 lagi. Jadi berapa?"
+  },
+  "G5-C13-002": {
+    "visual": {
+      "type": "coordinate_grid",
+      "columns": 8,
+      "rows": 8,
+      "start": "B3"
+    },
+    "question": "Dari B3, bergerak satu petak ke kiri. Tiba di petak mana?"
+  },
+  "G5-C13-003": {
+    "visual": {
+      "type": "coordinate_grid",
+      "columns": 8,
+      "rows": 8,
+      "start": "B4"
+    },
+    "question": "Dari B4, bergerak satu petak ke kanan. Tiba di petak mana?"
+  },
+  "G5-C13-005": {
+    "visual": {
+      "type": "coordinate_grid",
+      "columns": 8,
+      "rows": 8,
+      "start": "C2"
+    },
+    "question": "Dari C2, bergerak satu petak ke kanan. Tiba di petak mana?"
+  },
+  "G5-C13-007": {
+    "visual": {
+      "type": "coordinate_grid",
+      "columns": 8,
+      "rows": 8,
+      "start": "C4"
+    },
+    "question": "Dari C4, bergerak satu petak ke kanan. Tiba di petak mana?"
+  },
+  "G5-C13-008": {
+    "visual": {
+      "type": "coordinate_grid",
+      "columns": 8,
+      "rows": 8,
+      "start": "C5"
+    },
+    "question": "Dari C5, bergerak satu petak ke kiri. Tiba di petak mana?"
+  },
+  "G5-C13-010": {
+    "visual": {
+      "type": "coordinate_grid",
+      "columns": 8,
+      "rows": 8,
+      "start": "D3"
+    },
+    "question": "Dari D3, bergerak satu petak ke kiri. Tiba di petak mana?"
+  },
+  "G5-C13-011": {
+    "visual": {
+      "type": "coordinate_grid",
+      "columns": 8,
+      "rows": 8,
+      "start": "D4"
+    },
+    "question": "Dari D4, bergerak satu petak ke kanan. Tiba di petak mana?"
+  },
+  "G5-C13-013": {
+    "visual": {
+      "type": "coordinate_grid",
+      "columns": 8,
+      "rows": 8,
+      "start": "E2"
+    },
+    "question": "Dari E2, bergerak satu petak ke kanan. Tiba di petak mana?"
+  },
+  "G5-C13-014": {
+    "visual": {
+      "type": "coordinate_grid",
+      "columns": 8,
+      "rows": 8,
+      "start": "E3"
+    },
+    "question": "Dari E3, bergerak satu petak ke kiri. Tiba di petak mana?"
+  },
+  "G5-C13-016": {
+    "visual": {
+      "type": "coordinate_grid",
+      "columns": 8,
+      "rows": 8,
+      "start": "E5"
+    },
+    "question": "Dari E5, bergerak satu petak ke kiri. Tiba di petak mana?"
+  },
+  "G5-C13-018": {
+    "visual": {
+      "type": "coordinate_grid",
+      "columns": 8,
+      "rows": 8,
+      "start": "F3"
+    },
+    "question": "Dari F3, bergerak satu petak ke kiri. Tiba di petak mana?"
+  },
+  "G5-C13-019": {
+    "visual": {
+      "type": "coordinate_grid",
+      "columns": 8,
+      "rows": 8,
+      "start": "F4"
+    },
+    "question": "Dari F4, bergerak satu petak ke kanan. Tiba di petak mana?"
+  },
+  "DG5-13-01": {
+    "visual": {
+      "type": "coordinate_grid",
+      "columns": 8,
+      "rows": 8,
+      "start": "B2"
+    },
+    "question": "Dari B2, bergerak satu petak ke kanan. Tiba di petak mana?"
+  },
+  "DG5-13-02": {
+    "visual": {
+      "type": "coordinate_grid",
+      "columns": 8,
+      "rows": 8,
+      "start": "B5"
+    },
+    "question": "Dari B5, bergerak satu petak ke kiri. Tiba di petak mana?"
+  },
+  "DG5-13-03": {
+    "visual": {
+      "type": "coordinate_grid",
+      "columns": 8,
+      "rows": 8,
+      "start": "C3"
+    },
+    "question": "Dari C3, bergerak satu petak ke kiri. Tiba di petak mana?"
+  },
+  "DG5-13-04": {
+    "visual": {
+      "type": "coordinate_grid",
+      "columns": 8,
+      "rows": 8,
+      "start": "D2"
+    },
+    "question": "Dari D2, bergerak satu petak ke kanan. Tiba di petak mana?"
+  },
+  "DG5-13-05": {
+    "visual": {
+      "type": "coordinate_grid",
+      "columns": 8,
+      "rows": 8,
+      "start": "D5"
+    },
+    "question": "Dari D5, bergerak satu petak ke kiri. Tiba di petak mana?"
+  },
+  "DG5-13-06": {
+    "visual": {
+      "type": "coordinate_grid",
+      "columns": 8,
+      "rows": 8,
+      "start": "E4"
+    },
+    "question": "Dari E4, bergerak satu petak ke kanan. Tiba di petak mana?"
+  },
+  "DG5-13-07": {
+    "visual": {
+      "type": "coordinate_grid",
+      "columns": 8,
+      "rows": 8,
+      "start": "F2"
+    },
+    "question": "Dari F2, bergerak satu petak ke kanan. Tiba di petak mana?"
+  },
+  "DG5-13-08": {
+    "visual": {
+      "type": "coordinate_grid",
+      "columns": 8,
+      "rows": 8,
+      "start": "F5"
+    },
+    "question": "Dari F5, bergerak satu petak ke kiri. Tiba di petak mana?"
+  },
+  "AP-G5-C13-P06": {
+    "visual": {
+      "type": "coordinate_grid",
+      "columns": 8,
+      "rows": 8,
+      "start": "C3"
+    },
+    "question": "Dari C3, bergerak dua petak ke kanan lalu satu ke bawah. Tiba di petak mana?"
+  },
+  "AP-G5-C13-P07": {
+    "visual": {
+      "type": "coordinate_grid",
+      "columns": 8,
+      "rows": 8,
+      "start": "F5"
+    },
+    "question": "Dari F5, bergerak dua petak ke kiri dan tiga petak ke atas. Tiba di petak mana?"
+  },
+  "G1-C09-004": {
+    "question": "2 kantong isi 3 kelereng. Berapa semuanya?",
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung dulu semua kantong."
+      },
+      {
+        "level": 2,
+        "text": "Berapa kelereng di satu kantong?"
+      },
+      {
+        "level": 3,
+        "text": "Jumlahkan isi tiap kantong satu per satu."
+      }
+    ],
+    "explanation": "2 kantong berisi masing-masing 3 kelereng. Jadi, 2 × 3 = 6."
+  },
+  "G1-C09-006": {
+    "question": "2 kantong isi 4 stiker. Berapa semuanya?",
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung dulu semua kantong."
+      },
+      {
+        "level": 2,
+        "text": "Berapa stiker di satu kantong?"
+      },
+      {
+        "level": 3,
+        "text": "Jumlahkan isi tiap kantong satu per satu."
+      }
+    ],
+    "explanation": "2 kantong berisi masing-masing 4 stiker. Jadi, 2 × 4 = 8."
+  },
+  "G1-C09-010": {
+    "question": "2 keranjang isi 6 jeruk. Berapa semuanya?",
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung dulu semua keranjang."
+      },
+      {
+        "level": 2,
+        "text": "Berapa jeruk di satu keranjang?"
+      },
+      {
+        "level": 3,
+        "text": "Jumlahkan isi tiap keranjang satu per satu."
+      }
+    ],
+    "explanation": "2 keranjang berisi masing-masing 6 jeruk. Jadi, 2 × 6 = 12."
+  },
+  "G1-C09-012": {
+    "question": "2 kantong isi 7 bola. Berapa semuanya?",
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung dulu semua kantong."
+      },
+      {
+        "level": 2,
+        "text": "Berapa bola di satu kantong?"
+      },
+      {
+        "level": 3,
+        "text": "Jumlahkan isi tiap kantong satu per satu."
+      }
+    ],
+    "explanation": "2 kantong berisi masing-masing 7 bola. Jadi, 2 × 7 = 14."
+  },
+  "G1-C09-014": {
+    "question": "2 kotak isi 8 buku. Berapa semuanya?",
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung dulu semua kotak."
+      },
+      {
+        "level": 2,
+        "text": "Berapa buku di satu kotak?"
+      },
+      {
+        "level": 3,
+        "text": "Jumlahkan isi tiap kotak satu per satu."
+      }
+    ],
+    "explanation": "2 kotak berisi masing-masing 8 buku. Jadi, 2 × 8 = 16."
+  },
+  "G1-C09-016": {
+    "question": "2 kantong isi 9 kelereng. Berapa semuanya?",
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung dulu semua kantong."
+      },
+      {
+        "level": 2,
+        "text": "Berapa kelereng di satu kantong?"
+      },
+      {
+        "level": 3,
+        "text": "Jumlahkan isi tiap kantong satu per satu."
+      }
+    ],
+    "explanation": "2 kantong berisi masing-masing 9 kelereng. Jadi, 2 × 9 = 18."
+  },
+  "G1-C09-018": {
+    "question": "2 kantong isi 10 stiker. Berapa semuanya?",
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung dulu semua kantong."
+      },
+      {
+        "level": 2,
+        "text": "Berapa stiker di satu kantong?"
+      },
+      {
+        "level": 3,
+        "text": "Jumlahkan isi tiap kantong satu per satu."
+      }
+    ],
+    "explanation": "2 kantong berisi masing-masing 10 stiker. Jadi, 2 × 10 = 20."
+  },
+  "G1-C09-020": {
+    "question": "3 kantong isi 2 kelereng. Berapa semuanya?",
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung dulu semua kantong."
+      },
+      {
+        "level": 2,
+        "text": "Berapa kelereng di satu kantong?"
+      },
+      {
+        "level": 3,
+        "text": "Jumlahkan isi tiap kantong satu per satu."
+      }
+    ],
+    "explanation": "3 kantong berisi masing-masing 2 kelereng. Jadi, 3 × 2 = 6."
+  },
+  "G1-C09-024": {
+    "question": "3 piring isi 5 kue. Berapa semuanya?",
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung dulu semua piring."
+      },
+      {
+        "level": 2,
+        "text": "Berapa kue di satu piring?"
+      },
+      {
+        "level": 3,
+        "text": "Jumlahkan isi tiap piring satu per satu."
+      }
+    ],
+    "explanation": "3 piring berisi masing-masing 5 kue. Jadi, 3 × 5 = 15."
+  },
+  "G1-C09-030": {
+    "question": "3 kantong isi 10 kelereng. Berapa semuanya?",
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung dulu semua kantong."
+      },
+      {
+        "level": 2,
+        "text": "Berapa kelereng di satu kantong?"
+      },
+      {
+        "level": 3,
+        "text": "Jumlahkan isi tiap kantong satu per satu."
+      }
+    ],
+    "explanation": "3 kantong berisi masing-masing 10 kelereng. Jadi, 3 × 10 = 30."
+  },
+  "DG1-009": {
+    "question": "2 kotak isi 2 buku. Berapa semuanya?",
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung dulu semua kotak."
+      },
+      {
+        "level": 2,
+        "text": "Berapa buku di satu kotak?"
+      },
+      {
+        "level": 3,
+        "text": "Jumlahkan isi tiap kotak satu per satu."
+      }
+    ],
+    "explanation": "2 kotak berisi masing-masing 2 buku. Jadi, 2 × 2 = 4."
+  },
+  "DG1-029": {
+    "question": "2 keranjang isi 5 telur. Berapa semuanya?",
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung dulu semua keranjang."
+      },
+      {
+        "level": 2,
+        "text": "Berapa telur di satu keranjang?"
+      },
+      {
+        "level": 3,
+        "text": "Jumlahkan isi tiap keranjang satu per satu."
+      }
+    ],
+    "explanation": "2 keranjang berisi masing-masing 5 telur. Jadi, 2 × 5 = 10."
+  }
+}

@@ -36,3 +36,10 @@ it('round-trips approved grade 2 and 5 daily sessions including concept review',
  let p=await launchDaily(profile.id,grade,cat,a);p=await confirmLesson(p,cat,a);while(p.sessions.at(-1)!.status==='active'){const s=p.sessions.at(-1)!,q=getQuestion(s.queue[s.cursor].questionId);p=await answerDaily(p,cat,q.accepted_answers[0],1,a);p=await nextDaily(p,cat,a);}
  expect(p.events.some(e=>e.purpose==='concept_review')).toBe(true);const data=await snapshot(profile.id,a);await restoreBackup(data,b);expect(await readDaily(profile.id,grade,b)).toEqual(p);}
 });
+
+it('R4 restores a repeated question occurrence with its exact cursor, feedback, and XP',async()=>{
+ const p=await createProfile(5,pref,a);let s=await openSession(p.id,5,'practice','G5-C02',a);
+ for(let i=0;i<20;i++){s=await saveAnswer(s,currentQuestion(s).accepted_answers[0],10,a);if(new Set(s.queue).size<s.queue.length)break;s=await advance(s,a);}
+ expect(new Set(s.queue).size).toBeLessThan(s.queue.length);const count=s.events.length;const xp=(await readGame(p.id,a)).xp;
+ await restoreBackup(await snapshot(p.id,a),b);let resumed=await openSession(p.id,5,'practice','G5-C02',b);expect(resumed.events).toEqual(s.events);expect((await readGame(p.id,b)).xp).toBe(xp);await expect(saveAnswer(resumed,null,1,b)).rejects.toThrow();resumed=await advance(resumed,b);expect(resumed.events).toHaveLength(count);
+});

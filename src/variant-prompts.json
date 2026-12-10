@@ -1,0 +1,12 @@
+{
+  "TPL-02": ["{g} kelompok isi {m}. Berapa semuanya?", "Tiap kelompok berisi {m} benda. Berapa isi {g} kelompok?", "Ada {g} kelompok, masing-masing {m} benda. Hitung jumlahnya."],
+  "TPL-03": ["? × {b} = {prod}", "Berapa dikali {b} agar hasilnya {prod}?", "Lengkapi perkalian ini. ? × {b} = {prod}"],
+  "TPL-04": ["{n} × {b} = ?", "Berapa hasil {n} × {b}?", "Hitung {n} × {b} dengan gambar."],
+  "TPL-05": ["{a} × {b} = {prod}. Berapa {prod} ÷ {a}?", "Jika {a} × {b} = {prod}, berapa {prod} ÷ {a}?", "{a} × {b} = {prod}. Lengkapi {prod} ÷ {a} = ?"],
+  "TPL-06": ["Loncat {step}. {sequence}. Angka apa yang hilang?", "Lengkapi pola loncat {step}. {sequence}", "Lompat {step} tiap langkah. Lengkapi {sequence}"],
+  "TPL-09": ["{g} kelompok berisi masing-masing {m} benda. Berapa jumlahnya?", "Berapa total benda dalam {g} kelompok berisi {m} benda per kelompok?", "Hitung jumlah benda. Ada {g} kelompok, masing-masing berisi {m}."],
+  "TPL-11": ["{a} × {b} × {c} = ?", "Berapa hasil {a} × {b} × {c}?", "Kalikan ketiga bilangan ini. {a} × {b} × {c} = ?"],
+  "TPL-12": ["Berapa kelipatan ke-{k} dari {n}?", "Kelipatan ke-{k} dari {n} = ?", "Mulai dari {n}. Berapa kelipatan {n} yang ke-{k}?"],
+  "TPL-13": ["{a} + {b} = ?", "Berapa jumlah {a} dan {b}?", "Tambahkan {b} pada {a}. Berapa hasilnya?"],
+  "TPL-14": ["{a} kantong masing-masing berisi {b} benda. Tambah {extra} lagi. Berapa semuanya?", "Ada {a} kantong isi {b} benda dan {extra} benda lepas. Berapa totalnya?", "Tiap kantong berisi {b} benda. Berapa isi {a} kantong ditambah {extra} benda?"]
+}
