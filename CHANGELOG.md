@@ -1,3 +1,10 @@
+## 0.10.7-alpha — CP10.7 R1 (candidate)
+
+- Unified dark Numeria shell and character creation using local Hero artwork.
+- Compact welcome/created/dashboard surfaces, dark training controls and ivory mathematical visuals.
+- Remove VS and raise battle ground line adaptively, preserve battle/XP state.
+- Added offline presentation regression; local full gate and physical acceptance pending.
+
 ## 0.10.6-alpha (CP10.6 R1, development candidate)
 
 - Scoped immersive layouts, browser Back guard, pause/resume and active item clock.

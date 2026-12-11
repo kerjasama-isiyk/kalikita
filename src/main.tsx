@@ -20,3 +20,5 @@ import './mobile-game.css';
 import './rpg-r2.css';
 
 import './compact-r4.css';
+
+import './numeria-theme.css';

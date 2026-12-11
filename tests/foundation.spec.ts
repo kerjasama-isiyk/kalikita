@@ -60,9 +60,9 @@ test('final release uses local resources and retains profiles offline',async({pa
  const outside:string[]=[];page.on('request',r=>{const u=new URL(r.url());if(['http:','https:'].includes(u.protocol)&&u.origin!=='http://localhost:4173')outside.push(r.url());});
  await two(page);await page.waitForFunction(()=>!!navigator.serviceWorker.controller);await context.setOffline(true);await page.reload();
  await expect(card(page,'Adik Uji')).toBeVisible();await expect(card(page,'Kakak Uji')).toBeVisible();await family(page).click();
- await expect(page.getByText('v0.10.6-alpha · CP10.6 R4',{exact:true})).toBeHidden();
+ await expect(page.getByText('v0.10.7-alpha · CP10.7 R1',{exact:true})).toBeHidden();
  await page.getByText('Detail teknis',{exact:true}).click();
- await expect(page.getByText('v0.10.6-alpha · CP10.6 R4',{exact:true})).toBeVisible();
+ await expect(page.getByText('v0.10.7-alpha · CP10.7 R1',{exact:true})).toBeVisible();
  await expect(page.locator('#family-info')).toContainText('4.600 soal tersedia · 50 topik.');
  await expect(page.locator('#family-info')).toContainText('Ketuntasan formal tersedia untuk kelas 1, 2, 4, 5.');
  await page.waitForFunction(()=>Array.from(document.images).every(i=>i.complete&&i.naturalWidth>0));expect(outside).toEqual([]);await context.setOffline(false);
@@ -431,4 +431,20 @@ test('CP10.6 R4 hotfix distinct group trays and compact battle footer fit device
  await page.waitForFunction(()=>!!navigator.serviceWorker.controller);await context.setOffline(true);await page.reload();await card(page,'Kelompok Uji').click();await page.getByRole('button',{name:'Lanjutkan latihan',exact:true}).click();await expect(page.getByRole('heading',{name:'Berapa kelompok kue pada gambar?'})).toBeVisible();const groups=page.locator('.visual-groups');await expect(groups).toHaveAttribute('data-group-layout','trays');await expect(groups.getByRole('group')).toHaveCount(2);for(const group of await groups.getByRole('group').all())await expect(group.locator('.visual-object')).toHaveCount(2);
  for(const [width,height] of [[320,640],[390,844],[768,1024],[844,390],[1440,900]]){await page.setViewportSize({width,height});const boxes=await groups.getByRole('group').evaluateAll(es=>es.map(e=>({x:e.getBoundingClientRect().x,y:e.getBoundingClientRect().y,right:e.getBoundingClientRect().right,border:getComputedStyle(e).borderTopWidth,bg:getComputedStyle(e).backgroundColor})));expect(boxes[1].x-boxes[0].right).toBeGreaterThanOrEqual(6);expect(boxes[0].y).toBeCloseTo(boxes[1].y,0);expect(boxes.every(b=>b.border==='2px'&&b.bg==='rgb(238, 232, 251)')).toBeTruthy();const stage=await page.locator('.rpg-stage').boundingBox(),footer=await page.locator('.battle-copy').boundingBox();expect(footer!.height).toBeLessThanOrEqual(72);expect(Math.abs(footer!.y-stage!.y-stage!.height)).toBeLessThanOrEqual(2);expect(stage!.y).toBeLessThan(100);await expect(page.locator('.real-answers')).toBeInViewport({ratio:1});await expect(page.getByRole('button',{name:'Lewati soal'})).toBeInViewport({ratio:1});}
  await page.setViewportSize({width:390,height:844});const token=groups.locator('.visual-object').first();await token.click();await expect(token).toHaveAttribute('aria-pressed','true');await page.locator('.real-answers').getByRole('button',{name:'2',exact:true}).click();await expect(page.locator('.arena-feedback')).toHaveAttribute('data-kind','correct');await leaveGame(page);await context.setOffline(false);
+});
+
+
+test('CP10.7 R1 dark onboarding, local Hero preview and immersive battle',async({page,context})=>{
+ await page.setViewportSize({width:390,height:844});await page.goto('./');
+ const shell=page.locator('.shell');await expect(shell).toHaveAttribute('data-rpg','numeria');
+ await expect(page.locator('.header').getByRole('button',{name:'Parent Center · Orang tua'})).toBeVisible();await expect(page.locator('.parent-entry')).toHaveCount(0);
+ await page.waitForFunction(()=>!!navigator.serviceWorker.controller);await context.setOffline(true);
+ await page.getByRole('button',{name:'Buat profil pertamamu'}).click();await page.getByLabel('Nama panggilan anak').fill('Numeria Uji');await page.getByRole('button',{name:'Lanjut',exact:true}).click();await page.getByLabel('Kelas saat ini').selectOption('4');await page.getByRole('button',{name:'Lanjut',exact:true}).click();
+ const preview=page.locator('.r5-hero-preview');await expect(preview).toHaveAttribute('data-hero','seraph');await page.getByRole('button',{name:'Liora',exact:true}).click();await expect(preview).toHaveAttribute('data-hero','liora');await expect(preview.locator('img')).toHaveAttribute('src',/hero-liora-idle\.webp$/);
+ for(const [width,height] of [[320,640],[390,844],[768,1024],[1440,900]]){await page.setViewportSize({width,height});expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1)).toBeTruthy();await expect(page.getByRole('button',{name:'Simpan profil'})).toBeVisible();}
+ await page.setViewportSize({width:390,height:844});await page.getByRole('button',{name:'Simpan profil'}).click();await expect(page.locator('.r5-created-art img')).toHaveAttribute('src',/hero-liora-celebrate\.webp$/);
+ await page.getByRole('button',{name:'Mulai belajar',exact:true}).click();await expect(page.getByRole('heading',{name:'Halo, Numeria Uji!'})).toBeVisible();await page.locator('#start-learning').click();
+ await expect(page.locator('.game-shell')).toBeVisible();await expect(page.locator('.rpg-vs')).toHaveCount(0);await expect(page.locator('.rpg-fighters')).toBeVisible();
+ for(const [width,height] of [[320,640],[390,844],[768,1024],[1440,900]]){await page.setViewportSize({width,height});expect(await page.locator('.rpg-fighters').evaluate(el=>{const r=el.getBoundingClientRect();return [...el.querySelectorAll('.rpg-hero,.rpg-monster')].every(x=>{const b=x.getBoundingClientRect();return b.width>0&&b.height>0&&b.top>=r.top-1&&b.bottom<=r.bottom+1;});})).toBeTruthy();}
+ await page.waitForFunction(()=>Array.from(document.images).every(i=>i.complete&&i.naturalWidth>0));await context.setOffline(false);
 });
