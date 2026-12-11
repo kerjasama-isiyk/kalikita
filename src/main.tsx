@@ -14,3 +14,9 @@ import './rpg.css';
 import './family-rpg.css';
 
 import './immersive.css';
+
+import './mobile-game.css';
+
+import './rpg-r2.css';
+
+import './compact-r4.css';

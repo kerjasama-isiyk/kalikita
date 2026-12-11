@@ -5,7 +5,7 @@ import type {Grade} from './grades';
 /** Derive adventure history from durable R4 position sessions. No mastery, reward or DB mutations. */
 export function adventureJourney(academic:Journey,sessions:readonly Session[],profileId:string,grade:Grade){
  const cap=positionSize(grade)*4;
- const runs=sessions.filter(s=>s.profileId===profileId&&s.grade===grade&&s.mode==='practice'&&s.competencyIds.length===1&&validPositionRun(s.positionRun,grade)&&!s.positionRun.guidePending);
+ const runs=sessions.filter(s=>s.profileId===profileId&&s.grade===grade&&s.mode==='practice'&&s.practiceLane!=='free'&&s.competencyIds.length===1&&validPositionRun(s.positionRun,grade)&&!s.positionRun.guidePending);
  const positions=academic.positions.map(p=>{
   const own=runs.filter(s=>s.competencyIds[0]===p.id);
   const complete=own.some(s=>s.status==='completed'&&s.events.length===positionCap(s.positionRun!));

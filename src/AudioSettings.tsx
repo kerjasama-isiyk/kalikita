@@ -1,10 +1,12 @@
+import {useBackHandler} from './gameNavigation';
 import {createContext,useCallback,useContext,useEffect,useRef,useState,type ReactNode} from 'react';
 import {audioDefaults,readAudio,writeAudio,normalizeAudio,readMusic,writeMusic,normalizeMusic,musicKey,audioKey,type AudioPreferences} from './audioPreferences';
 const url=`${import.meta.env.BASE_URL}audio/sunlit-adventure.mp3`;
-const AudioSettingsContext=createContext({settings:{...audioDefaults},update:(_v:Partial<AudioPreferences>)=>{},setNarrating:(_v:boolean)=>{},setFeedback:(_v:boolean)=>{},status:'',unlock:()=>{}});
+const AudioSettingsContext=createContext({settings:{...audioDefaults},update:(_v:Partial<AudioPreferences>)=>{},setNarrating:(_v:boolean)=>{},setFeedback:(_v:boolean)=>{},status:'',unlock:()=>{},setGameplayPaused:(_v:boolean)=>{}});
 export const useAudioSettings=()=>useContext(AudioSettingsContext);
 export function AudioProvider({scope,children}:{scope:string;children:ReactNode}){
- const [saved,setSaved]=useState<Record<string,AudioPreferences>>({}),[music,setMusic]=useState(readMusic),[ready,setReady]=useState(false),[visible,setVisible]=useState(!document.hidden),[owned,setOwned]=useState(false),[narrating,setNarrating]=useState(false),[feedback,setFeedback]=useState(false),[status,setStatus]=useState('Ketuk layar untuk memulai musik');
+ const [saved,setSaved]=useState<Record<string,AudioPreferences>>({}),[music,setMusic]=useState(readMusic),[ready,setReady]=useState(false),[pageVisible,setVisible]=useState(!document.hidden),[gameplayPaused,setGameplayPaused]=useState(false),[owned,setOwned]=useState(false),[narrating,setNarrating]=useState(false),[feedback,setFeedback]=useState(false),[status,setStatus]=useState('Ketuk layar untuk memulai musik');
+ const visible=pageVisible&&!gameplayPaused;
  const settings={...(saved[scope]??readAudio(scope)),...music};
  const loudness=useRef(0);loudness.current=settings.volume/100*(narrating ? .15 : feedback ? .55 : 1);
  const ctx=useRef<AudioContext|null>(null),buffer=useRef<AudioBuffer|null>(null),gain=useRef<GainNode|null>(null),source=useRef<AudioBufferSourceNode|null>(null),offset=useRef(0),started=useRef(0),releaseLock=useRef<(()=>void)|null>(null);
@@ -28,9 +30,10 @@ export function AudioProvider({scope,children}:{scope:string;children:ReactNode}
  },[music.music,visible,ready,owned,stop]);
  useEffect(()=>{const c=ctx.current,g=gain.current;if(c&&g)g.gain.setTargetAtTime(loudness.current,c.currentTime,.08);},[music.volume,narrating,feedback]);
  useEffect(()=>()=>{stop();releaseLock.current?.();const c=ctx.current;ctx.current=null;gain.current?.disconnect();gain.current=null;buffer.current=null;if(c){c.onstatechange=null;void c.close().catch(()=>{});}},[stop]);
- return <AudioSettingsContext.Provider value={{settings,update,setNarrating,setFeedback,status,unlock}}>{children}</AudioSettingsContext.Provider>;
+ return <AudioSettingsContext.Provider value={{settings,update,setNarrating,setFeedback,status,unlock,setGameplayPaused}}>{children}</AudioSettingsContext.Provider>;
 }
 export function AudioControls({scopeName}:{scopeName:string}){
  const {settings,update,status,unlock}=useAudioSettings();const [open,setOpen]=useState(false);
+ useBackHandler(110,()=>{if(!open)return false;setOpen(false);return true;});
  return <div className="audio-settings"><button className="audio-toggle" type="button" aria-expanded={open} aria-controls="audio-panel" aria-label="Pengaturan audio" onClick={()=>{setOpen(v=>!v);if(settings.music)unlock();}}><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true"><path d="M9 18V5l12-2v13M9 18c0 2-6 3-6 0s6-4 6 0ZM21 16c0 2-6 3-6 0s6-4 6 0Z"/></svg><span>Audio</span></button>{open&&<section id="audio-panel" className="audio-panel" aria-label="Pengaturan audio"><div className="audio-panel-head"><div><h2>Pengaturan audio</h2><small>Musik seluruh aplikasi · efek dan narasi: {scopeName}</small></div><button type="button" className="text-action" onClick={()=>setOpen(false)}>Tutup audio</button></div><label><input type="checkbox" checked={settings.music} onChange={e=>update({music:e.target.checked})}/> Musik latar</label><label htmlFor="bgm-volume">Volume musik · {settings.volume}%</label><input id="bgm-volume" type="range" min="0" max="100" step="5" value={settings.volume} onChange={e=>update({volume:Number(e.target.value)})}/><label><input type="checkbox" checked={settings.effects} onChange={e=>update({effects:e.target.checked})}/> Efek suara</label><label htmlFor="sfx-volume">Volume efek suara · {settings.effectsVolume}%</label><input id="sfx-volume" type="range" min="0" max="100" step="5" disabled={!settings.effects} value={settings.effectsVolume} onChange={e=>update({effectsVolume:Number(e.target.value)})}/><label><input type="checkbox" checked={settings.narration} onChange={e=>update({narration:e.target.checked})}/> Narasi soal</label><small role="status">{status} · Sunlit Adventure</small><small>Musik dan volume berlaku untuk semua profil di perangkat ini. Efek dan narasi mengikuti profil.</small></section>}</div>;
 }

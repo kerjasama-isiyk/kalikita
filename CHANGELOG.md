@@ -1,3 +1,10 @@
+## 0.10.6-alpha (CP10.6 R1, development candidate)
+
+- Scoped immersive layouts, browser Back guard, pause/resume and active item clock.
+- Shared numeric pad, assistance dialogs and compact mission/feedback/completion UI.
+- Preserves existing learning banks, reward formulas and academic engines.
+- Full browser, physical-device and release acceptance pending; see docs/CP10.6.md.
+
 ## 0.10.4-alpha — CP10.2–CP10.4 Immersive World
 
 - Regional NPC scenes with seven vetted AS24 assets, story context and named encounters.
@@ -212,3 +219,17 @@ Registry-driven grade readiness, shared Learning Center, real map/world routes f
 - Adventure completion derives from completed four-battle position sessions, not academic evidence; next eligible main position becomes recommended. Separate map/dashboard/world progress from academic mastery, preserving free topic exploration.
 - Family information is a native modal, closed explicitly, via Escape/backdrop or navigation. PIN-protected operations stay protected.
 - No schema, content, scoring or dependency changes. Prior R4 completed rounds and partial runs are read from existing history.
+
+## 0.10.6-alpha CP10.6 R2 (candidate)
+- Compact Numeria gateway, child dashboard and position cards; responsive group visuals and tablet/desktop battle layout.
+- Separate newly created free practice from position sessions; retain legacy session history, distinct academic scheduling, and safe stale-revision recovery.
+- Expanded local icon controls, new regression cases. Local build and physical acceptance pending.
+
+## CP10.6 R4 — candidate (not released)
+- Compact battle HUD, adaptive comparison objects and phone portrait space allocation.
+- Compact family header and shared RPG modal skin, compact battle results and preserved pause/save semantics.
+- R3 content, XP and academic data unchanged; full local and physical-device acceptance pending.
+
+### CP10.6 R4 Hotfix 01 — Group Clarity & Arena Proportions
+- Distinguish visual group trays and preserve explicit rows. Compact battle footer and align landscape panels. Add offline group regression.
+- Candidate; local automated gate and manual acceptance pending.

@@ -1,6 +1,6 @@
 {
   "name": "kalikita",
-  "version": "0.10.5-alpha",
+  "version": "0.10.6-alpha",
   "private": true,
   "type": "module",
   "engines": {
@@ -32,6 +32,6 @@
     "vite": "^7.0.0",
     "vitest": "5.1.2"
   },
-  "kalikitaCheckpoint": "CP10.5",
-  "kalikitaCandidate": "R5"
+  "kalikitaCheckpoint": "CP10.6",
+  "kalikitaCandidate": "R4"
 }

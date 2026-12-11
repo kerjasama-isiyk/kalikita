@@ -16,3 +16,5 @@ describe('R5 adventure projection',()=>{
  it('retains prior completion on replay and counts each pos once after JSON backup round trip',()=>{const s=play(2,12);const j=projection(2,JSON.parse(JSON.stringify([s,{...s,id:'replay'},play(2,3)])));expect(j.completed).toBe(1);expect(j.positions[0].percent).toBe(100);});
  it('preserves prior academic mastery without inventing battle history and unlocks prerequisites',()=>{const j=projection(2,[],{'G2-C01':'2026-12-09'});expect(j.positions[0]).toMatchObject({academicDone:true,academicPercent:100,adventureDone:false,percent:0});expect(j.positions[1].status).toBe('available');expect(j.completed).toBe(0);});
 });
+
+it('R2 new free practice does not unlock adventure; historical runs retain their credit',()=>{const s=play(1,12);expect(projection(1,[{...s,practiceLane:'free'}]).completed).toBe(0);expect(projection(1,[{...s,practiceLane:'position'}]).completed).toBe(1);expect(projection(1,[s]).completed).toBe(1);});

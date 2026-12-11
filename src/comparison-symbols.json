@@ -1,0 +1,3382 @@
+{
+  "A-Q-G1-C02-082": {
+    "expected": {
+      "question": "Kelompok mana yang lebih banyak?",
+      "options": [
+        {
+          "option_id": "OPT_A",
+          "text": "Kelompok A",
+          "value": "Kelompok A"
+        },
+        {
+          "option_id": "OPT_B",
+          "text": "Kelompok B",
+          "value": "Kelompok B"
+        },
+        {
+          "option_id": "OPT_C",
+          "text": "Sama banyak",
+          "value": "Sama banyak"
+        }
+      ],
+      "accepted_answers": [
+        "Kelompok A"
+      ],
+      "visual": {
+        "type": "two_groups",
+        "object": "jeruk",
+        "group_a": 10,
+        "group_b": 7
+      }
+    },
+    "question": "Pilih tanda yang tepat: jumlah Kelompok A ? jumlah Kelompok B.",
+    "options": [
+      {
+        "option_id": "OPT_A",
+        "text": ">",
+        "value": "Kelompok A"
+      },
+      {
+        "option_id": "OPT_B",
+        "text": "<",
+        "value": "Kelompok B"
+      },
+      {
+        "option_id": "OPT_C",
+        "text": "=",
+        "value": "Sama banyak"
+      }
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung benda di setiap kelompok, lalu bandingkan jumlahnya."
+      },
+      {
+        "level": 2,
+        "text": "Bandingkan nilai kiri dengan nilai kanan."
+      },
+      {
+        "level": 3,
+        "text": "Gunakan > jika kiri lebih besar, < jika kiri lebih kecil, atau = jika kedua nilai sama."
+      }
+    ],
+    "explanation": "Kelompok A berisi 10 benda dan Kelompok B berisi 7 benda. jumlah Kelompok A > jumlah Kelompok B. Nilai di kiri lebih besar.",
+    "symbol": ">"
+  },
+  "A-Q-G1-C02-114": {
+    "expected": {
+      "question": "Kelompok mana yang lebih banyak?",
+      "options": [
+        {
+          "option_id": "OPT_A",
+          "text": "Kelompok A",
+          "value": "Kelompok A"
+        },
+        {
+          "option_id": "OPT_B",
+          "text": "Kelompok B",
+          "value": "Kelompok B"
+        },
+        {
+          "option_id": "OPT_C",
+          "text": "Sama banyak",
+          "value": "Sama banyak"
+        }
+      ],
+      "accepted_answers": [
+        "Kelompok B"
+      ],
+      "visual": {
+        "type": "two_groups",
+        "object": "bola",
+        "group_a": 4,
+        "group_b": 11
+      }
+    },
+    "question": "Pilih tanda yang tepat: jumlah Kelompok A ? jumlah Kelompok B.",
+    "options": [
+      {
+        "option_id": "OPT_A",
+        "text": ">",
+        "value": "Kelompok A"
+      },
+      {
+        "option_id": "OPT_B",
+        "text": "<",
+        "value": "Kelompok B"
+      },
+      {
+        "option_id": "OPT_C",
+        "text": "=",
+        "value": "Sama banyak"
+      }
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung benda di setiap kelompok, lalu bandingkan jumlahnya."
+      },
+      {
+        "level": 2,
+        "text": "Bandingkan nilai kiri dengan nilai kanan."
+      },
+      {
+        "level": 3,
+        "text": "Gunakan > jika kiri lebih besar, < jika kiri lebih kecil, atau = jika kedua nilai sama."
+      }
+    ],
+    "explanation": "Kelompok A berisi 4 benda dan Kelompok B berisi 11 benda. jumlah Kelompok A < jumlah Kelompok B. Nilai di kiri lebih kecil.",
+    "symbol": "<"
+  },
+  "A-Q-G1-C02-130": {
+    "expected": {
+      "question": "Kelompok mana yang lebih banyak?",
+      "options": [
+        {
+          "option_id": "OPT_A",
+          "text": "Kelompok A",
+          "value": "Kelompok A"
+        },
+        {
+          "option_id": "OPT_B",
+          "text": "Kelompok B",
+          "value": "Kelompok B"
+        },
+        {
+          "option_id": "OPT_C",
+          "text": "Sama banyak",
+          "value": "Sama banyak"
+        }
+      ],
+      "accepted_answers": [
+        "Kelompok B"
+      ],
+      "visual": {
+        "type": "two_groups",
+        "object": "balok",
+        "group_a": 3,
+        "group_b": 11
+      }
+    },
+    "question": "Pilih tanda yang tepat: jumlah Kelompok A ? jumlah Kelompok B.",
+    "options": [
+      {
+        "option_id": "OPT_A",
+        "text": ">",
+        "value": "Kelompok A"
+      },
+      {
+        "option_id": "OPT_B",
+        "text": "<",
+        "value": "Kelompok B"
+      },
+      {
+        "option_id": "OPT_C",
+        "text": "=",
+        "value": "Sama banyak"
+      }
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung benda di setiap kelompok, lalu bandingkan jumlahnya."
+      },
+      {
+        "level": 2,
+        "text": "Bandingkan nilai kiri dengan nilai kanan."
+      },
+      {
+        "level": 3,
+        "text": "Gunakan > jika kiri lebih besar, < jika kiri lebih kecil, atau = jika kedua nilai sama."
+      }
+    ],
+    "explanation": "Kelompok A berisi 3 benda dan Kelompok B berisi 11 benda. jumlah Kelompok A < jumlah Kelompok B. Nilai di kiri lebih kecil.",
+    "symbol": "<"
+  },
+  "A-Q-G1-C02-146": {
+    "expected": {
+      "question": "Kelompok mana yang lebih banyak?",
+      "options": [
+        {
+          "option_id": "OPT_A",
+          "text": "Kelompok A",
+          "value": "Kelompok A"
+        },
+        {
+          "option_id": "OPT_B",
+          "text": "Kelompok B",
+          "value": "Kelompok B"
+        },
+        {
+          "option_id": "OPT_C",
+          "text": "Sama banyak",
+          "value": "Sama banyak"
+        }
+      ],
+      "accepted_answers": [
+        "Kelompok A"
+      ],
+      "visual": {
+        "type": "two_groups",
+        "object": "kelereng",
+        "group_a": 10,
+        "group_b": 8
+      }
+    },
+    "question": "Pilih tanda yang tepat: jumlah Kelompok A ? jumlah Kelompok B.",
+    "options": [
+      {
+        "option_id": "OPT_A",
+        "text": ">",
+        "value": "Kelompok A"
+      },
+      {
+        "option_id": "OPT_B",
+        "text": "<",
+        "value": "Kelompok B"
+      },
+      {
+        "option_id": "OPT_C",
+        "text": "=",
+        "value": "Sama banyak"
+      }
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung benda di setiap kelompok, lalu bandingkan jumlahnya."
+      },
+      {
+        "level": 2,
+        "text": "Bandingkan nilai kiri dengan nilai kanan."
+      },
+      {
+        "level": 3,
+        "text": "Gunakan > jika kiri lebih besar, < jika kiri lebih kecil, atau = jika kedua nilai sama."
+      }
+    ],
+    "explanation": "Kelompok A berisi 10 benda dan Kelompok B berisi 8 benda. jumlah Kelompok A > jumlah Kelompok B. Nilai di kiri lebih besar.",
+    "symbol": ">"
+  },
+  "A-Q-G1-C02-178": {
+    "expected": {
+      "question": "Kelompok mana yang lebih banyak?",
+      "options": [
+        {
+          "option_id": "OPT_A",
+          "text": "Kelompok A",
+          "value": "Kelompok A"
+        },
+        {
+          "option_id": "OPT_B",
+          "text": "Kelompok B",
+          "value": "Kelompok B"
+        },
+        {
+          "option_id": "OPT_C",
+          "text": "Sama banyak",
+          "value": "Sama banyak"
+        }
+      ],
+      "accepted_answers": [
+        "Kelompok A"
+      ],
+      "visual": {
+        "type": "two_groups",
+        "object": "balok",
+        "group_a": 9,
+        "group_b": 7
+      }
+    },
+    "question": "Pilih tanda yang tepat: jumlah Kelompok A ? jumlah Kelompok B.",
+    "options": [
+      {
+        "option_id": "OPT_A",
+        "text": ">",
+        "value": "Kelompok A"
+      },
+      {
+        "option_id": "OPT_B",
+        "text": "<",
+        "value": "Kelompok B"
+      },
+      {
+        "option_id": "OPT_C",
+        "text": "=",
+        "value": "Sama banyak"
+      }
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung benda di setiap kelompok, lalu bandingkan jumlahnya."
+      },
+      {
+        "level": 2,
+        "text": "Bandingkan nilai kiri dengan nilai kanan."
+      },
+      {
+        "level": 3,
+        "text": "Gunakan > jika kiri lebih besar, < jika kiri lebih kecil, atau = jika kedua nilai sama."
+      }
+    ],
+    "explanation": "Kelompok A berisi 9 benda dan Kelompok B berisi 7 benda. jumlah Kelompok A > jumlah Kelompok B. Nilai di kiri lebih besar.",
+    "symbol": ">"
+  },
+  "A-Q-G1-C02-210": {
+    "expected": {
+      "question": "Kelompok mana yang lebih banyak?",
+      "options": [
+        {
+          "option_id": "OPT_A",
+          "text": "Kelompok A",
+          "value": "Kelompok A"
+        },
+        {
+          "option_id": "OPT_B",
+          "text": "Kelompok B",
+          "value": "Kelompok B"
+        },
+        {
+          "option_id": "OPT_C",
+          "text": "Sama banyak",
+          "value": "Sama banyak"
+        }
+      ],
+      "accepted_answers": [
+        "Kelompok A"
+      ],
+      "visual": {
+        "type": "two_groups",
+        "object": "pensil",
+        "group_a": 9,
+        "group_b": 7
+      }
+    },
+    "question": "Pilih tanda yang tepat: jumlah Kelompok A ? jumlah Kelompok B.",
+    "options": [
+      {
+        "option_id": "OPT_A",
+        "text": ">",
+        "value": "Kelompok A"
+      },
+      {
+        "option_id": "OPT_B",
+        "text": "<",
+        "value": "Kelompok B"
+      },
+      {
+        "option_id": "OPT_C",
+        "text": "=",
+        "value": "Sama banyak"
+      }
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung benda di setiap kelompok, lalu bandingkan jumlahnya."
+      },
+      {
+        "level": 2,
+        "text": "Bandingkan nilai kiri dengan nilai kanan."
+      },
+      {
+        "level": 3,
+        "text": "Gunakan > jika kiri lebih besar, < jika kiri lebih kecil, atau = jika kedua nilai sama."
+      }
+    ],
+    "explanation": "Kelompok A berisi 9 benda dan Kelompok B berisi 7 benda. jumlah Kelompok A > jumlah Kelompok B. Nilai di kiri lebih besar.",
+    "symbol": ">"
+  },
+  "A-Q-G1-C02-274": {
+    "expected": {
+      "question": "Kelompok mana yang lebih banyak?",
+      "options": [
+        {
+          "option_id": "OPT_A",
+          "text": "Kelompok A",
+          "value": "Kelompok A"
+        },
+        {
+          "option_id": "OPT_B",
+          "text": "Kelompok B",
+          "value": "Kelompok B"
+        },
+        {
+          "option_id": "OPT_C",
+          "text": "Sama banyak",
+          "value": "Sama banyak"
+        }
+      ],
+      "accepted_answers": [
+        "Kelompok B"
+      ],
+      "visual": {
+        "type": "two_groups",
+        "object": "balok",
+        "group_a": 3,
+        "group_b": 5
+      }
+    },
+    "question": "Pilih tanda yang tepat: jumlah Kelompok A ? jumlah Kelompok B.",
+    "options": [
+      {
+        "option_id": "OPT_A",
+        "text": ">",
+        "value": "Kelompok A"
+      },
+      {
+        "option_id": "OPT_B",
+        "text": "<",
+        "value": "Kelompok B"
+      },
+      {
+        "option_id": "OPT_C",
+        "text": "=",
+        "value": "Sama banyak"
+      }
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung benda di setiap kelompok, lalu bandingkan jumlahnya."
+      },
+      {
+        "level": 2,
+        "text": "Bandingkan nilai kiri dengan nilai kanan."
+      },
+      {
+        "level": 3,
+        "text": "Gunakan > jika kiri lebih besar, < jika kiri lebih kecil, atau = jika kedua nilai sama."
+      }
+    ],
+    "explanation": "Kelompok A berisi 3 benda dan Kelompok B berisi 5 benda. jumlah Kelompok A < jumlah Kelompok B. Nilai di kiri lebih kecil.",
+    "symbol": "<"
+  },
+  "A-Q-G1-C02-290": {
+    "expected": {
+      "question": "Kelompok mana yang lebih banyak?",
+      "options": [
+        {
+          "option_id": "OPT_A",
+          "text": "Kelompok A",
+          "value": "Kelompok A"
+        },
+        {
+          "option_id": "OPT_B",
+          "text": "Kelompok B",
+          "value": "Kelompok B"
+        },
+        {
+          "option_id": "OPT_C",
+          "text": "Sama banyak",
+          "value": "Sama banyak"
+        }
+      ],
+      "accepted_answers": [
+        "Kelompok B"
+      ],
+      "visual": {
+        "type": "two_groups",
+        "object": "kue",
+        "group_a": 10,
+        "group_b": 14
+      }
+    },
+    "question": "Pilih tanda yang tepat: jumlah Kelompok A ? jumlah Kelompok B.",
+    "options": [
+      {
+        "option_id": "OPT_A",
+        "text": ">",
+        "value": "Kelompok A"
+      },
+      {
+        "option_id": "OPT_B",
+        "text": "<",
+        "value": "Kelompok B"
+      },
+      {
+        "option_id": "OPT_C",
+        "text": "=",
+        "value": "Sama banyak"
+      }
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung benda di setiap kelompok, lalu bandingkan jumlahnya."
+      },
+      {
+        "level": 2,
+        "text": "Bandingkan nilai kiri dengan nilai kanan."
+      },
+      {
+        "level": 3,
+        "text": "Gunakan > jika kiri lebih besar, < jika kiri lebih kecil, atau = jika kedua nilai sama."
+      }
+    ],
+    "explanation": "Kelompok A berisi 10 benda dan Kelompok B berisi 14 benda. jumlah Kelompok A < jumlah Kelompok B. Nilai di kiri lebih kecil.",
+    "symbol": "<"
+  },
+  "A-Q-G1-C02-018": {
+    "expected": {
+      "question": "Kelompok mana yang lebih sedikit?",
+      "options": [
+        {
+          "option_id": "OPT_A",
+          "text": "Kelompok A",
+          "value": "Kelompok A"
+        },
+        {
+          "option_id": "OPT_B",
+          "text": "Kelompok B",
+          "value": "Kelompok B"
+        },
+        {
+          "option_id": "OPT_C",
+          "text": "Sama banyak",
+          "value": "Sama banyak"
+        }
+      ],
+      "accepted_answers": [
+        "Kelompok B"
+      ],
+      "visual": {
+        "type": "two_groups",
+        "object": "bola",
+        "group_a": 11,
+        "group_b": 7
+      }
+    },
+    "question": "Pilih tanda yang tepat: jumlah Kelompok A ? jumlah Kelompok B.",
+    "options": [
+      {
+        "option_id": "OPT_A",
+        "text": "<",
+        "value": "Kelompok A"
+      },
+      {
+        "option_id": "OPT_B",
+        "text": ">",
+        "value": "Kelompok B"
+      },
+      {
+        "option_id": "OPT_C",
+        "text": "=",
+        "value": "Sama banyak"
+      }
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung benda di setiap kelompok, lalu bandingkan jumlahnya."
+      },
+      {
+        "level": 2,
+        "text": "Bandingkan nilai kiri dengan nilai kanan."
+      },
+      {
+        "level": 3,
+        "text": "Gunakan > jika kiri lebih besar, < jika kiri lebih kecil, atau = jika kedua nilai sama."
+      }
+    ],
+    "explanation": "Kelompok A berisi 11 benda dan Kelompok B berisi 7 benda. jumlah Kelompok A > jumlah Kelompok B. Nilai di kiri lebih besar.",
+    "symbol": ">"
+  },
+  "A-Q-G1-C02-034": {
+    "expected": {
+      "question": "Kelompok mana yang lebih sedikit?",
+      "options": [
+        {
+          "option_id": "OPT_A",
+          "text": "Kelompok A",
+          "value": "Kelompok A"
+        },
+        {
+          "option_id": "OPT_B",
+          "text": "Kelompok B",
+          "value": "Kelompok B"
+        },
+        {
+          "option_id": "OPT_C",
+          "text": "Sama banyak",
+          "value": "Sama banyak"
+        }
+      ],
+      "accepted_answers": [
+        "Kelompok B"
+      ],
+      "visual": {
+        "type": "two_groups",
+        "object": "bintang",
+        "group_a": 14,
+        "group_b": 9
+      }
+    },
+    "question": "Pilih tanda yang tepat: jumlah Kelompok A ? jumlah Kelompok B.",
+    "options": [
+      {
+        "option_id": "OPT_A",
+        "text": "<",
+        "value": "Kelompok A"
+      },
+      {
+        "option_id": "OPT_B",
+        "text": ">",
+        "value": "Kelompok B"
+      },
+      {
+        "option_id": "OPT_C",
+        "text": "=",
+        "value": "Sama banyak"
+      }
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung benda di setiap kelompok, lalu bandingkan jumlahnya."
+      },
+      {
+        "level": 2,
+        "text": "Bandingkan nilai kiri dengan nilai kanan."
+      },
+      {
+        "level": 3,
+        "text": "Gunakan > jika kiri lebih besar, < jika kiri lebih kecil, atau = jika kedua nilai sama."
+      }
+    ],
+    "explanation": "Kelompok A berisi 14 benda dan Kelompok B berisi 9 benda. jumlah Kelompok A > jumlah Kelompok B. Nilai di kiri lebih besar.",
+    "symbol": ">"
+  },
+  "A-Q-G1-C02-050": {
+    "expected": {
+      "question": "Kelompok mana yang lebih sedikit?",
+      "options": [
+        {
+          "option_id": "OPT_A",
+          "text": "Kelompok A",
+          "value": "Kelompok A"
+        },
+        {
+          "option_id": "OPT_B",
+          "text": "Kelompok B",
+          "value": "Kelompok B"
+        },
+        {
+          "option_id": "OPT_C",
+          "text": "Sama banyak",
+          "value": "Sama banyak"
+        }
+      ],
+      "accepted_answers": [
+        "Kelompok A"
+      ],
+      "visual": {
+        "type": "two_groups",
+        "object": "pensil",
+        "group_a": 4,
+        "group_b": 14
+      }
+    },
+    "question": "Pilih tanda yang tepat: jumlah Kelompok A ? jumlah Kelompok B.",
+    "options": [
+      {
+        "option_id": "OPT_A",
+        "text": "<",
+        "value": "Kelompok A"
+      },
+      {
+        "option_id": "OPT_B",
+        "text": ">",
+        "value": "Kelompok B"
+      },
+      {
+        "option_id": "OPT_C",
+        "text": "=",
+        "value": "Sama banyak"
+      }
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung benda di setiap kelompok, lalu bandingkan jumlahnya."
+      },
+      {
+        "level": 2,
+        "text": "Bandingkan nilai kiri dengan nilai kanan."
+      },
+      {
+        "level": 3,
+        "text": "Gunakan > jika kiri lebih besar, < jika kiri lebih kecil, atau = jika kedua nilai sama."
+      }
+    ],
+    "explanation": "Kelompok A berisi 4 benda dan Kelompok B berisi 14 benda. jumlah Kelompok A < jumlah Kelompok B. Nilai di kiri lebih kecil.",
+    "symbol": "<"
+  },
+  "A-Q-G1-C02-066": {
+    "expected": {
+      "question": "Kelompok mana yang lebih sedikit?",
+      "options": [
+        {
+          "option_id": "OPT_A",
+          "text": "Kelompok A",
+          "value": "Kelompok A"
+        },
+        {
+          "option_id": "OPT_B",
+          "text": "Kelompok B",
+          "value": "Kelompok B"
+        },
+        {
+          "option_id": "OPT_C",
+          "text": "Sama banyak",
+          "value": "Sama banyak"
+        }
+      ],
+      "accepted_answers": [
+        "Kelompok B"
+      ],
+      "visual": {
+        "type": "two_groups",
+        "object": "bintang",
+        "group_a": 11,
+        "group_b": 6
+      }
+    },
+    "question": "Pilih tanda yang tepat: jumlah Kelompok A ? jumlah Kelompok B.",
+    "options": [
+      {
+        "option_id": "OPT_A",
+        "text": "<",
+        "value": "Kelompok A"
+      },
+      {
+        "option_id": "OPT_B",
+        "text": ">",
+        "value": "Kelompok B"
+      },
+      {
+        "option_id": "OPT_C",
+        "text": "=",
+        "value": "Sama banyak"
+      }
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung benda di setiap kelompok, lalu bandingkan jumlahnya."
+      },
+      {
+        "level": 2,
+        "text": "Bandingkan nilai kiri dengan nilai kanan."
+      },
+      {
+        "level": 3,
+        "text": "Gunakan > jika kiri lebih besar, < jika kiri lebih kecil, atau = jika kedua nilai sama."
+      }
+    ],
+    "explanation": "Kelompok A berisi 11 benda dan Kelompok B berisi 6 benda. jumlah Kelompok A > jumlah Kelompok B. Nilai di kiri lebih besar.",
+    "symbol": ">"
+  },
+  "A-Q-G1-C02-098": {
+    "expected": {
+      "question": "Kelompok mana yang lebih sedikit?",
+      "options": [
+        {
+          "option_id": "OPT_A",
+          "text": "Kelompok A",
+          "value": "Kelompok A"
+        },
+        {
+          "option_id": "OPT_B",
+          "text": "Kelompok B",
+          "value": "Kelompok B"
+        },
+        {
+          "option_id": "OPT_C",
+          "text": "Sama banyak",
+          "value": "Sama banyak"
+        }
+      ],
+      "accepted_answers": [
+        "Kelompok B"
+      ],
+      "visual": {
+        "type": "two_groups",
+        "object": "kelereng",
+        "group_a": 13,
+        "group_b": 5
+      }
+    },
+    "question": "Pilih tanda yang tepat: jumlah Kelompok A ? jumlah Kelompok B.",
+    "options": [
+      {
+        "option_id": "OPT_A",
+        "text": "<",
+        "value": "Kelompok A"
+      },
+      {
+        "option_id": "OPT_B",
+        "text": ">",
+        "value": "Kelompok B"
+      },
+      {
+        "option_id": "OPT_C",
+        "text": "=",
+        "value": "Sama banyak"
+      }
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung benda di setiap kelompok, lalu bandingkan jumlahnya."
+      },
+      {
+        "level": 2,
+        "text": "Bandingkan nilai kiri dengan nilai kanan."
+      },
+      {
+        "level": 3,
+        "text": "Gunakan > jika kiri lebih besar, < jika kiri lebih kecil, atau = jika kedua nilai sama."
+      }
+    ],
+    "explanation": "Kelompok A berisi 13 benda dan Kelompok B berisi 5 benda. jumlah Kelompok A > jumlah Kelompok B. Nilai di kiri lebih besar.",
+    "symbol": ">"
+  },
+  "A-Q-G1-C02-162": {
+    "expected": {
+      "question": "Kelompok mana yang lebih sedikit?",
+      "options": [
+        {
+          "option_id": "OPT_A",
+          "text": "Kelompok A",
+          "value": "Kelompok A"
+        },
+        {
+          "option_id": "OPT_B",
+          "text": "Kelompok B",
+          "value": "Kelompok B"
+        },
+        {
+          "option_id": "OPT_C",
+          "text": "Sama banyak",
+          "value": "Sama banyak"
+        }
+      ],
+      "accepted_answers": [
+        "Kelompok B"
+      ],
+      "visual": {
+        "type": "two_groups",
+        "object": "apel",
+        "group_a": 8,
+        "group_b": 5
+      }
+    },
+    "question": "Pilih tanda yang tepat: jumlah Kelompok A ? jumlah Kelompok B.",
+    "options": [
+      {
+        "option_id": "OPT_A",
+        "text": "<",
+        "value": "Kelompok A"
+      },
+      {
+        "option_id": "OPT_B",
+        "text": ">",
+        "value": "Kelompok B"
+      },
+      {
+        "option_id": "OPT_C",
+        "text": "=",
+        "value": "Sama banyak"
+      }
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung benda di setiap kelompok, lalu bandingkan jumlahnya."
+      },
+      {
+        "level": 2,
+        "text": "Bandingkan nilai kiri dengan nilai kanan."
+      },
+      {
+        "level": 3,
+        "text": "Gunakan > jika kiri lebih besar, < jika kiri lebih kecil, atau = jika kedua nilai sama."
+      }
+    ],
+    "explanation": "Kelompok A berisi 8 benda dan Kelompok B berisi 5 benda. jumlah Kelompok A > jumlah Kelompok B. Nilai di kiri lebih besar.",
+    "symbol": ">"
+  },
+  "A-Q-G1-C02-194": {
+    "expected": {
+      "question": "Kelompok mana yang lebih sedikit?",
+      "options": [
+        {
+          "option_id": "OPT_A",
+          "text": "Kelompok A",
+          "value": "Kelompok A"
+        },
+        {
+          "option_id": "OPT_B",
+          "text": "Kelompok B",
+          "value": "Kelompok B"
+        },
+        {
+          "option_id": "OPT_C",
+          "text": "Sama banyak",
+          "value": "Sama banyak"
+        }
+      ],
+      "accepted_answers": [
+        "Kelompok B"
+      ],
+      "visual": {
+        "type": "two_groups",
+        "object": "balok",
+        "group_a": 13,
+        "group_b": 9
+      }
+    },
+    "question": "Pilih tanda yang tepat: jumlah Kelompok A ? jumlah Kelompok B.",
+    "options": [
+      {
+        "option_id": "OPT_A",
+        "text": "<",
+        "value": "Kelompok A"
+      },
+      {
+        "option_id": "OPT_B",
+        "text": ">",
+        "value": "Kelompok B"
+      },
+      {
+        "option_id": "OPT_C",
+        "text": "=",
+        "value": "Sama banyak"
+      }
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung benda di setiap kelompok, lalu bandingkan jumlahnya."
+      },
+      {
+        "level": 2,
+        "text": "Bandingkan nilai kiri dengan nilai kanan."
+      },
+      {
+        "level": 3,
+        "text": "Gunakan > jika kiri lebih besar, < jika kiri lebih kecil, atau = jika kedua nilai sama."
+      }
+    ],
+    "explanation": "Kelompok A berisi 13 benda dan Kelompok B berisi 9 benda. jumlah Kelompok A > jumlah Kelompok B. Nilai di kiri lebih besar.",
+    "symbol": ">"
+  },
+  "A-Q-G1-C02-226": {
+    "expected": {
+      "question": "Kelompok mana yang lebih sedikit?",
+      "options": [
+        {
+          "option_id": "OPT_A",
+          "text": "Kelompok A",
+          "value": "Kelompok A"
+        },
+        {
+          "option_id": "OPT_B",
+          "text": "Kelompok B",
+          "value": "Kelompok B"
+        },
+        {
+          "option_id": "OPT_C",
+          "text": "Sama banyak",
+          "value": "Sama banyak"
+        }
+      ],
+      "accepted_answers": [
+        "Kelompok A"
+      ],
+      "visual": {
+        "type": "two_groups",
+        "object": "jeruk",
+        "group_a": 11,
+        "group_b": 13
+      }
+    },
+    "question": "Pilih tanda yang tepat: jumlah Kelompok A ? jumlah Kelompok B.",
+    "options": [
+      {
+        "option_id": "OPT_A",
+        "text": "<",
+        "value": "Kelompok A"
+      },
+      {
+        "option_id": "OPT_B",
+        "text": ">",
+        "value": "Kelompok B"
+      },
+      {
+        "option_id": "OPT_C",
+        "text": "=",
+        "value": "Sama banyak"
+      }
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung benda di setiap kelompok, lalu bandingkan jumlahnya."
+      },
+      {
+        "level": 2,
+        "text": "Bandingkan nilai kiri dengan nilai kanan."
+      },
+      {
+        "level": 3,
+        "text": "Gunakan > jika kiri lebih besar, < jika kiri lebih kecil, atau = jika kedua nilai sama."
+      }
+    ],
+    "explanation": "Kelompok A berisi 11 benda dan Kelompok B berisi 13 benda. jumlah Kelompok A < jumlah Kelompok B. Nilai di kiri lebih kecil.",
+    "symbol": "<"
+  },
+  "A-Q-G1-C02-242": {
+    "expected": {
+      "question": "Kelompok mana yang lebih sedikit?",
+      "options": [
+        {
+          "option_id": "OPT_A",
+          "text": "Kelompok A",
+          "value": "Kelompok A"
+        },
+        {
+          "option_id": "OPT_B",
+          "text": "Kelompok B",
+          "value": "Kelompok B"
+        },
+        {
+          "option_id": "OPT_C",
+          "text": "Sama banyak",
+          "value": "Sama banyak"
+        }
+      ],
+      "accepted_answers": [
+        "Kelompok A"
+      ],
+      "visual": {
+        "type": "two_groups",
+        "object": "jeruk",
+        "group_a": 5,
+        "group_b": 12
+      }
+    },
+    "question": "Pilih tanda yang tepat: jumlah Kelompok A ? jumlah Kelompok B.",
+    "options": [
+      {
+        "option_id": "OPT_A",
+        "text": "<",
+        "value": "Kelompok A"
+      },
+      {
+        "option_id": "OPT_B",
+        "text": ">",
+        "value": "Kelompok B"
+      },
+      {
+        "option_id": "OPT_C",
+        "text": "=",
+        "value": "Sama banyak"
+      }
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung benda di setiap kelompok, lalu bandingkan jumlahnya."
+      },
+      {
+        "level": 2,
+        "text": "Bandingkan nilai kiri dengan nilai kanan."
+      },
+      {
+        "level": 3,
+        "text": "Gunakan > jika kiri lebih besar, < jika kiri lebih kecil, atau = jika kedua nilai sama."
+      }
+    ],
+    "explanation": "Kelompok A berisi 5 benda dan Kelompok B berisi 12 benda. jumlah Kelompok A < jumlah Kelompok B. Nilai di kiri lebih kecil.",
+    "symbol": "<"
+  },
+  "A-Q-G1-C02-258": {
+    "expected": {
+      "question": "Kelompok mana yang lebih sedikit?",
+      "options": [
+        {
+          "option_id": "OPT_A",
+          "text": "Kelompok A",
+          "value": "Kelompok A"
+        },
+        {
+          "option_id": "OPT_B",
+          "text": "Kelompok B",
+          "value": "Kelompok B"
+        },
+        {
+          "option_id": "OPT_C",
+          "text": "Sama banyak",
+          "value": "Sama banyak"
+        }
+      ],
+      "accepted_answers": [
+        "Kelompok A"
+      ],
+      "visual": {
+        "type": "two_groups",
+        "object": "kelereng",
+        "group_a": 4,
+        "group_b": 13
+      }
+    },
+    "question": "Pilih tanda yang tepat: jumlah Kelompok A ? jumlah Kelompok B.",
+    "options": [
+      {
+        "option_id": "OPT_A",
+        "text": "<",
+        "value": "Kelompok A"
+      },
+      {
+        "option_id": "OPT_B",
+        "text": ">",
+        "value": "Kelompok B"
+      },
+      {
+        "option_id": "OPT_C",
+        "text": "=",
+        "value": "Sama banyak"
+      }
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung benda di setiap kelompok, lalu bandingkan jumlahnya."
+      },
+      {
+        "level": 2,
+        "text": "Bandingkan nilai kiri dengan nilai kanan."
+      },
+      {
+        "level": 3,
+        "text": "Gunakan > jika kiri lebih besar, < jika kiri lebih kecil, atau = jika kedua nilai sama."
+      }
+    ],
+    "explanation": "Kelompok A berisi 4 benda dan Kelompok B berisi 13 benda. jumlah Kelompok A < jumlah Kelompok B. Nilai di kiri lebih kecil.",
+    "symbol": "<"
+  },
+  "G2-C02-002": {
+    "expected": {
+      "question": "Mana yang lebih kecil: 15 atau 12?",
+      "options": [
+        {
+          "option_id": "opt-1",
+          "value": 15,
+          "text": "15"
+        },
+        {
+          "option_id": "opt-2",
+          "value": 12,
+          "text": "12"
+        }
+      ],
+      "accepted_answers": [
+        12
+      ],
+      "visual": null
+    },
+    "question": "Pilih tanda yang tepat: 15 ? 12.",
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": 15,
+        "text": "<"
+      },
+      {
+        "option_id": "opt-2",
+        "value": 12,
+        "text": ">"
+      },
+      {
+        "option_id": "kk-symbol-eq",
+        "value": "__kk_compare_eq",
+        "text": "="
+      }
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Bandingkan nilai kedua bilangan."
+      },
+      {
+        "level": 2,
+        "text": "Bandingkan nilai kiri dengan nilai kanan."
+      },
+      {
+        "level": 3,
+        "text": "Gunakan > jika kiri lebih besar, < jika kiri lebih kecil, atau = jika kedua nilai sama."
+      }
+    ],
+    "explanation": "15 > 12. Nilai di kiri lebih besar.",
+    "symbol": ">"
+  },
+  "G2-C02-005": {
+    "expected": {
+      "question": "Mana yang lebih besar: 24 atau 26?",
+      "options": [
+        {
+          "option_id": "opt-1",
+          "value": 26,
+          "text": "26"
+        },
+        {
+          "option_id": "opt-2",
+          "value": 24,
+          "text": "24"
+        }
+      ],
+      "accepted_answers": [
+        26
+      ],
+      "visual": null
+    },
+    "question": "Pilih tanda yang tepat: 24 ? 26.",
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": 26,
+        "text": "<"
+      },
+      {
+        "option_id": "opt-2",
+        "value": 24,
+        "text": ">"
+      },
+      {
+        "option_id": "kk-symbol-eq",
+        "value": "__kk_compare_eq",
+        "text": "="
+      }
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Bandingkan nilai kedua bilangan."
+      },
+      {
+        "level": 2,
+        "text": "Bandingkan nilai kiri dengan nilai kanan."
+      },
+      {
+        "level": 3,
+        "text": "Gunakan > jika kiri lebih besar, < jika kiri lebih kecil, atau = jika kedua nilai sama."
+      }
+    ],
+    "explanation": "24 < 26. Nilai di kiri lebih kecil.",
+    "symbol": "<"
+  },
+  "G2-C02-010": {
+    "expected": {
+      "question": "Mana yang lebih kecil: 39 atau 36?",
+      "options": [
+        {
+          "option_id": "opt-1",
+          "value": 36,
+          "text": "36"
+        },
+        {
+          "option_id": "opt-2",
+          "value": 39,
+          "text": "39"
+        }
+      ],
+      "accepted_answers": [
+        36
+      ],
+      "visual": null
+    },
+    "question": "Pilih tanda yang tepat: 39 ? 36.",
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": 36,
+        "text": ">"
+      },
+      {
+        "option_id": "opt-2",
+        "value": 39,
+        "text": "<"
+      },
+      {
+        "option_id": "kk-symbol-eq",
+        "value": "__kk_compare_eq",
+        "text": "="
+      }
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Bandingkan nilai kedua bilangan."
+      },
+      {
+        "level": 2,
+        "text": "Bandingkan nilai kiri dengan nilai kanan."
+      },
+      {
+        "level": 3,
+        "text": "Gunakan > jika kiri lebih besar, < jika kiri lebih kecil, atau = jika kedua nilai sama."
+      }
+    ],
+    "explanation": "39 > 36. Nilai di kiri lebih besar.",
+    "symbol": ">"
+  },
+  "G2-C02-013": {
+    "expected": {
+      "question": "Mana yang lebih besar: 48 atau 50?",
+      "options": [
+        {
+          "option_id": "opt-1",
+          "value": 50,
+          "text": "50"
+        },
+        {
+          "option_id": "opt-2",
+          "value": 48,
+          "text": "48"
+        }
+      ],
+      "accepted_answers": [
+        50
+      ],
+      "visual": null
+    },
+    "question": "Pilih tanda yang tepat: 48 ? 50.",
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": 50,
+        "text": "<"
+      },
+      {
+        "option_id": "opt-2",
+        "value": 48,
+        "text": ">"
+      },
+      {
+        "option_id": "kk-symbol-eq",
+        "value": "__kk_compare_eq",
+        "text": "="
+      }
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Bandingkan nilai kedua bilangan."
+      },
+      {
+        "level": 2,
+        "text": "Bandingkan nilai kiri dengan nilai kanan."
+      },
+      {
+        "level": 3,
+        "text": "Gunakan > jika kiri lebih besar, < jika kiri lebih kecil, atau = jika kedua nilai sama."
+      }
+    ],
+    "explanation": "48 < 50. Nilai di kiri lebih kecil.",
+    "symbol": "<"
+  },
+  "G2-C02-014": {
+    "expected": {
+      "question": "Mana yang lebih kecil: 51 atau 48?",
+      "options": [
+        {
+          "option_id": "opt-1",
+          "value": 48,
+          "text": "48"
+        },
+        {
+          "option_id": "opt-2",
+          "value": 51,
+          "text": "51"
+        }
+      ],
+      "accepted_answers": [
+        48
+      ],
+      "visual": null
+    },
+    "question": "Pilih tanda yang tepat: 51 ? 48.",
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": 48,
+        "text": ">"
+      },
+      {
+        "option_id": "opt-2",
+        "value": 51,
+        "text": "<"
+      },
+      {
+        "option_id": "kk-symbol-eq",
+        "value": "__kk_compare_eq",
+        "text": "="
+      }
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Bandingkan nilai kedua bilangan."
+      },
+      {
+        "level": 2,
+        "text": "Bandingkan nilai kiri dengan nilai kanan."
+      },
+      {
+        "level": 3,
+        "text": "Gunakan > jika kiri lebih besar, < jika kiri lebih kecil, atau = jika kedua nilai sama."
+      }
+    ],
+    "explanation": "51 > 48. Nilai di kiri lebih besar.",
+    "symbol": ">"
+  },
+  "G2-C02-018": {
+    "expected": {
+      "question": "Mana yang lebih kecil: 63 atau 60?",
+      "options": [
+        {
+          "option_id": "opt-1",
+          "value": 60,
+          "text": "60"
+        },
+        {
+          "option_id": "opt-2",
+          "value": 63,
+          "text": "63"
+        }
+      ],
+      "accepted_answers": [
+        60
+      ],
+      "visual": null
+    },
+    "question": "Pilih tanda yang tepat: 63 ? 60.",
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": 60,
+        "text": ">"
+      },
+      {
+        "option_id": "opt-2",
+        "value": 63,
+        "text": "<"
+      },
+      {
+        "option_id": "kk-symbol-eq",
+        "value": "__kk_compare_eq",
+        "text": "="
+      }
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Bandingkan nilai kedua bilangan."
+      },
+      {
+        "level": 2,
+        "text": "Bandingkan nilai kiri dengan nilai kanan."
+      },
+      {
+        "level": 3,
+        "text": "Gunakan > jika kiri lebih besar, < jika kiri lebih kecil, atau = jika kedua nilai sama."
+      }
+    ],
+    "explanation": "63 > 60. Nilai di kiri lebih besar.",
+    "symbol": ">"
+  },
+  "G2-C08-002": {
+    "expected": {
+      "question": "Berat benda A sama dengan 6 balok. Berat benda B sama dengan 9 balok. Semua balok sama berat. Mana yang lebih berat?",
+      "options": [
+        {
+          "option_id": "opt-1",
+          "value": "A",
+          "text": "A"
+        },
+        {
+          "option_id": "opt-2",
+          "value": "B",
+          "text": "B"
+        }
+      ],
+      "accepted_answers": [
+        "B"
+      ],
+      "visual": null
+    },
+    "question": "Berat benda A sama dengan 6 balok. Berat benda B sama dengan 9 balok. Semua balok sama berat. Pilih tanda yang tepat untuk nilai A ? B.",
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "A",
+        "text": ">"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "B",
+        "text": "<"
+      },
+      {
+        "option_id": "kk-symbol-eq",
+        "value": "__kk_compare_eq",
+        "text": "="
+      }
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Perhatikan satuan yang sama, lalu bandingkan nilai A dan B."
+      },
+      {
+        "level": 2,
+        "text": "Bandingkan nilai kiri dengan nilai kanan."
+      },
+      {
+        "level": 3,
+        "text": "Gunakan > jika kiri lebih besar, < jika kiri lebih kecil, atau = jika kedua nilai sama."
+      }
+    ],
+    "explanation": "Nilai A adalah 6, sedangkan nilai B adalah 9. A < B. Nilai di kiri lebih kecil.",
+    "symbol": "<"
+  },
+  "G2-C08-003": {
+    "expected": {
+      "question": "Kegiatan A berlangsung 7 menit. Kegiatan B berlangsung 11 menit. Mana yang lebih lama?",
+      "options": [
+        {
+          "option_id": "opt-1",
+          "value": "A",
+          "text": "A"
+        },
+        {
+          "option_id": "opt-2",
+          "value": "B",
+          "text": "B"
+        }
+      ],
+      "accepted_answers": [
+        "B"
+      ],
+      "visual": null
+    },
+    "question": "Kegiatan A berlangsung 7 menit. Kegiatan B berlangsung 11 menit. Pilih tanda yang tepat untuk nilai A ? B.",
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "A",
+        "text": ">"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "B",
+        "text": "<"
+      },
+      {
+        "option_id": "kk-symbol-eq",
+        "value": "__kk_compare_eq",
+        "text": "="
+      }
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Perhatikan satuan yang sama, lalu bandingkan nilai A dan B."
+      },
+      {
+        "level": 2,
+        "text": "Bandingkan nilai kiri dengan nilai kanan."
+      },
+      {
+        "level": 3,
+        "text": "Gunakan > jika kiri lebih besar, < jika kiri lebih kecil, atau = jika kedua nilai sama."
+      }
+    ],
+    "explanation": "Nilai A adalah 7, sedangkan nilai B adalah 11. A < B. Nilai di kiri lebih kecil.",
+    "symbol": "<"
+  },
+  "G2-C08-005": {
+    "expected": {
+      "question": "Pita A panjangnya 6 satuan. Pita B panjangnya 8 satuan. Satuannya sama. Mana yang lebih panjang?",
+      "options": [
+        {
+          "option_id": "opt-1",
+          "value": "B",
+          "text": "B"
+        },
+        {
+          "option_id": "opt-2",
+          "value": "A",
+          "text": "A"
+        }
+      ],
+      "accepted_answers": [
+        "B"
+      ],
+      "visual": null
+    },
+    "question": "Pita A panjangnya 6 satuan. Pita B panjangnya 8 satuan. Satuannya sama. Pilih tanda yang tepat untuk nilai A ? B.",
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "B",
+        "text": "<"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "A",
+        "text": ">"
+      },
+      {
+        "option_id": "kk-symbol-eq",
+        "value": "__kk_compare_eq",
+        "text": "="
+      }
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Perhatikan satuan yang sama, lalu bandingkan nilai A dan B."
+      },
+      {
+        "level": 2,
+        "text": "Bandingkan nilai kiri dengan nilai kanan."
+      },
+      {
+        "level": 3,
+        "text": "Gunakan > jika kiri lebih besar, < jika kiri lebih kecil, atau = jika kedua nilai sama."
+      }
+    ],
+    "explanation": "Nilai A adalah 6, sedangkan nilai B adalah 8. A < B. Nilai di kiri lebih kecil.",
+    "symbol": "<"
+  },
+  "G2-C08-007": {
+    "expected": {
+      "question": "Kegiatan A berlangsung 8 menit. Kegiatan B berlangsung 12 menit. Mana yang lebih lama?",
+      "options": [
+        {
+          "option_id": "opt-1",
+          "value": "A",
+          "text": "A"
+        },
+        {
+          "option_id": "opt-2",
+          "value": "B",
+          "text": "B"
+        }
+      ],
+      "accepted_answers": [
+        "B"
+      ],
+      "visual": null
+    },
+    "question": "Kegiatan A berlangsung 8 menit. Kegiatan B berlangsung 12 menit. Pilih tanda yang tepat untuk nilai A ? B.",
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "A",
+        "text": ">"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "B",
+        "text": "<"
+      },
+      {
+        "option_id": "kk-symbol-eq",
+        "value": "__kk_compare_eq",
+        "text": "="
+      }
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Perhatikan satuan yang sama, lalu bandingkan nilai A dan B."
+      },
+      {
+        "level": 2,
+        "text": "Bandingkan nilai kiri dengan nilai kanan."
+      },
+      {
+        "level": 3,
+        "text": "Gunakan > jika kiri lebih besar, < jika kiri lebih kecil, atau = jika kedua nilai sama."
+      }
+    ],
+    "explanation": "Nilai A adalah 8, sedangkan nilai B adalah 12. A < B. Nilai di kiri lebih kecil.",
+    "symbol": "<"
+  },
+  "G2-C08-008": {
+    "expected": {
+      "question": "Pita A panjangnya 9 satuan. Pita B panjangnya 14 satuan. Satuannya sama. Mana yang lebih pendek?",
+      "options": [
+        {
+          "option_id": "opt-1",
+          "value": "B",
+          "text": "B"
+        },
+        {
+          "option_id": "opt-2",
+          "value": "A",
+          "text": "A"
+        }
+      ],
+      "accepted_answers": [
+        "A"
+      ],
+      "visual": null
+    },
+    "question": "Pita A panjangnya 9 satuan. Pita B panjangnya 14 satuan. Satuannya sama. Pilih tanda yang tepat untuk nilai A ? B.",
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "B",
+        "text": ">"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "A",
+        "text": "<"
+      },
+      {
+        "option_id": "kk-symbol-eq",
+        "value": "__kk_compare_eq",
+        "text": "="
+      }
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Perhatikan satuan yang sama, lalu bandingkan nilai A dan B."
+      },
+      {
+        "level": 2,
+        "text": "Bandingkan nilai kiri dengan nilai kanan."
+      },
+      {
+        "level": 3,
+        "text": "Gunakan > jika kiri lebih besar, < jika kiri lebih kecil, atau = jika kedua nilai sama."
+      }
+    ],
+    "explanation": "Nilai A adalah 9, sedangkan nilai B adalah 14. A < B. Nilai di kiri lebih kecil.",
+    "symbol": "<"
+  },
+  "G2-C08-010": {
+    "expected": {
+      "question": "Berat benda A sama dengan 8 balok. Berat benda B sama dengan 11 balok. Semua balok sama berat. Mana yang lebih berat?",
+      "options": [
+        {
+          "option_id": "opt-1",
+          "value": "A",
+          "text": "A"
+        },
+        {
+          "option_id": "opt-2",
+          "value": "B",
+          "text": "B"
+        }
+      ],
+      "accepted_answers": [
+        "B"
+      ],
+      "visual": null
+    },
+    "question": "Berat benda A sama dengan 8 balok. Berat benda B sama dengan 11 balok. Semua balok sama berat. Pilih tanda yang tepat untuk nilai A ? B.",
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "A",
+        "text": ">"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "B",
+        "text": "<"
+      },
+      {
+        "option_id": "kk-symbol-eq",
+        "value": "__kk_compare_eq",
+        "text": "="
+      }
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Perhatikan satuan yang sama, lalu bandingkan nilai A dan B."
+      },
+      {
+        "level": 2,
+        "text": "Bandingkan nilai kiri dengan nilai kanan."
+      },
+      {
+        "level": 3,
+        "text": "Gunakan > jika kiri lebih besar, < jika kiri lebih kecil, atau = jika kedua nilai sama."
+      }
+    ],
+    "explanation": "Nilai A adalah 8, sedangkan nilai B adalah 11. A < B. Nilai di kiri lebih kecil.",
+    "symbol": "<"
+  },
+  "G2-C08-011": {
+    "expected": {
+      "question": "Kegiatan A berlangsung 9 menit. Kegiatan B berlangsung 13 menit. Mana yang lebih lama?",
+      "options": [
+        {
+          "option_id": "opt-1",
+          "value": "A",
+          "text": "A"
+        },
+        {
+          "option_id": "opt-2",
+          "value": "B",
+          "text": "B"
+        }
+      ],
+      "accepted_answers": [
+        "B"
+      ],
+      "visual": null
+    },
+    "question": "Kegiatan A berlangsung 9 menit. Kegiatan B berlangsung 13 menit. Pilih tanda yang tepat untuk nilai A ? B.",
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "A",
+        "text": ">"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "B",
+        "text": "<"
+      },
+      {
+        "option_id": "kk-symbol-eq",
+        "value": "__kk_compare_eq",
+        "text": "="
+      }
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Perhatikan satuan yang sama, lalu bandingkan nilai A dan B."
+      },
+      {
+        "level": 2,
+        "text": "Bandingkan nilai kiri dengan nilai kanan."
+      },
+      {
+        "level": 3,
+        "text": "Gunakan > jika kiri lebih besar, < jika kiri lebih kecil, atau = jika kedua nilai sama."
+      }
+    ],
+    "explanation": "Nilai A adalah 9, sedangkan nilai B adalah 13. A < B. Nilai di kiri lebih kecil.",
+    "symbol": "<"
+  },
+  "G2-C08-013": {
+    "expected": {
+      "question": "Pita A panjangnya 8 satuan. Pita B panjangnya 10 satuan. Satuannya sama. Mana yang lebih panjang?",
+      "options": [
+        {
+          "option_id": "opt-1",
+          "value": "B",
+          "text": "B"
+        },
+        {
+          "option_id": "opt-2",
+          "value": "A",
+          "text": "A"
+        }
+      ],
+      "accepted_answers": [
+        "B"
+      ],
+      "visual": null
+    },
+    "question": "Pita A panjangnya 8 satuan. Pita B panjangnya 10 satuan. Satuannya sama. Pilih tanda yang tepat untuk nilai A ? B.",
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "B",
+        "text": "<"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "A",
+        "text": ">"
+      },
+      {
+        "option_id": "kk-symbol-eq",
+        "value": "__kk_compare_eq",
+        "text": "="
+      }
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Perhatikan satuan yang sama, lalu bandingkan nilai A dan B."
+      },
+      {
+        "level": 2,
+        "text": "Bandingkan nilai kiri dengan nilai kanan."
+      },
+      {
+        "level": 3,
+        "text": "Gunakan > jika kiri lebih besar, < jika kiri lebih kecil, atau = jika kedua nilai sama."
+      }
+    ],
+    "explanation": "Nilai A adalah 8, sedangkan nilai B adalah 10. A < B. Nilai di kiri lebih kecil.",
+    "symbol": "<"
+  },
+  "G2-C08-014": {
+    "expected": {
+      "question": "Berat benda A sama dengan 9 balok. Berat benda B sama dengan 12 balok. Semua balok sama berat. Mana yang lebih berat?",
+      "options": [
+        {
+          "option_id": "opt-1",
+          "value": "B",
+          "text": "B"
+        },
+        {
+          "option_id": "opt-2",
+          "value": "A",
+          "text": "A"
+        }
+      ],
+      "accepted_answers": [
+        "B"
+      ],
+      "visual": null
+    },
+    "question": "Berat benda A sama dengan 9 balok. Berat benda B sama dengan 12 balok. Semua balok sama berat. Pilih tanda yang tepat untuk nilai A ? B.",
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "B",
+        "text": "<"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "A",
+        "text": ">"
+      },
+      {
+        "option_id": "kk-symbol-eq",
+        "value": "__kk_compare_eq",
+        "text": "="
+      }
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Perhatikan satuan yang sama, lalu bandingkan nilai A dan B."
+      },
+      {
+        "level": 2,
+        "text": "Bandingkan nilai kiri dengan nilai kanan."
+      },
+      {
+        "level": 3,
+        "text": "Gunakan > jika kiri lebih besar, < jika kiri lebih kecil, atau = jika kedua nilai sama."
+      }
+    ],
+    "explanation": "Nilai A adalah 9, sedangkan nilai B adalah 12. A < B. Nilai di kiri lebih kecil.",
+    "symbol": "<"
+  },
+  "G2-C08-016": {
+    "expected": {
+      "question": "Pita A panjangnya 11 satuan. Pita B panjangnya 16 satuan. Satuannya sama. Mana yang lebih pendek?",
+      "options": [
+        {
+          "option_id": "opt-1",
+          "value": "B",
+          "text": "B"
+        },
+        {
+          "option_id": "opt-2",
+          "value": "A",
+          "text": "A"
+        }
+      ],
+      "accepted_answers": [
+        "A"
+      ],
+      "visual": null
+    },
+    "question": "Pita A panjangnya 11 satuan. Pita B panjangnya 16 satuan. Satuannya sama. Pilih tanda yang tepat untuk nilai A ? B.",
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "B",
+        "text": ">"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "A",
+        "text": "<"
+      },
+      {
+        "option_id": "kk-symbol-eq",
+        "value": "__kk_compare_eq",
+        "text": "="
+      }
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Perhatikan satuan yang sama, lalu bandingkan nilai A dan B."
+      },
+      {
+        "level": 2,
+        "text": "Bandingkan nilai kiri dengan nilai kanan."
+      },
+      {
+        "level": 3,
+        "text": "Gunakan > jika kiri lebih besar, < jika kiri lebih kecil, atau = jika kedua nilai sama."
+      }
+    ],
+    "explanation": "Nilai A adalah 11, sedangkan nilai B adalah 16. A < B. Nilai di kiri lebih kecil.",
+    "symbol": "<"
+  },
+  "G2-C08-018": {
+    "expected": {
+      "question": "Berat benda A sama dengan 10 balok. Berat benda B sama dengan 13 balok. Semua balok sama berat. Mana yang lebih berat?",
+      "options": [
+        {
+          "option_id": "opt-1",
+          "value": "A",
+          "text": "A"
+        },
+        {
+          "option_id": "opt-2",
+          "value": "B",
+          "text": "B"
+        }
+      ],
+      "accepted_answers": [
+        "B"
+      ],
+      "visual": null
+    },
+    "question": "Berat benda A sama dengan 10 balok. Berat benda B sama dengan 13 balok. Semua balok sama berat. Pilih tanda yang tepat untuk nilai A ? B.",
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "A",
+        "text": ">"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "B",
+        "text": "<"
+      },
+      {
+        "option_id": "kk-symbol-eq",
+        "value": "__kk_compare_eq",
+        "text": "="
+      }
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Perhatikan satuan yang sama, lalu bandingkan nilai A dan B."
+      },
+      {
+        "level": 2,
+        "text": "Bandingkan nilai kiri dengan nilai kanan."
+      },
+      {
+        "level": 3,
+        "text": "Gunakan > jika kiri lebih besar, < jika kiri lebih kecil, atau = jika kedua nilai sama."
+      }
+    ],
+    "explanation": "Nilai A adalah 10, sedangkan nilai B adalah 13. A < B. Nilai di kiri lebih kecil.",
+    "symbol": "<"
+  },
+  "G2-C08-019": {
+    "expected": {
+      "question": "Kegiatan A berlangsung 11 menit. Kegiatan B berlangsung 15 menit. Mana yang lebih lama?",
+      "options": [
+        {
+          "option_id": "opt-1",
+          "value": "B",
+          "text": "B"
+        },
+        {
+          "option_id": "opt-2",
+          "value": "A",
+          "text": "A"
+        }
+      ],
+      "accepted_answers": [
+        "B"
+      ],
+      "visual": null
+    },
+    "question": "Kegiatan A berlangsung 11 menit. Kegiatan B berlangsung 15 menit. Pilih tanda yang tepat untuk nilai A ? B.",
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "B",
+        "text": "<"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "A",
+        "text": ">"
+      },
+      {
+        "option_id": "kk-symbol-eq",
+        "value": "__kk_compare_eq",
+        "text": "="
+      }
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Perhatikan satuan yang sama, lalu bandingkan nilai A dan B."
+      },
+      {
+        "level": 2,
+        "text": "Bandingkan nilai kiri dengan nilai kanan."
+      },
+      {
+        "level": 3,
+        "text": "Gunakan > jika kiri lebih besar, < jika kiri lebih kecil, atau = jika kedua nilai sama."
+      }
+    ],
+    "explanation": "Nilai A adalah 11, sedangkan nilai B adalah 15. A < B. Nilai di kiri lebih kecil.",
+    "symbol": "<"
+  },
+  "G5-C06-002": {
+    "expected": {
+      "question": "Pecahan mana yang lebih besar: 1/2 atau 2/5?",
+      "options": [
+        {
+          "option_id": "opt-1",
+          "value": "1/2",
+          "text": "1/2"
+        },
+        {
+          "option_id": "opt-2",
+          "value": "2/5",
+          "text": "2/5"
+        }
+      ],
+      "accepted_answers": [
+        "1/2"
+      ],
+      "visual": null
+    },
+    "question": "Pilih tanda yang tepat: 1/2 ? 2/5.",
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "1/2",
+        "text": ">"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "2/5",
+        "text": "<"
+      },
+      {
+        "option_id": "kk-symbol-eq",
+        "value": "__kk_compare_eq",
+        "text": "="
+      }
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Samakan bentuk atau penyebut agar kedua nilai dapat dibandingkan."
+      },
+      {
+        "level": 2,
+        "text": "Bandingkan nilai kiri dengan nilai kanan."
+      },
+      {
+        "level": 3,
+        "text": "Gunakan > jika kiri lebih besar, < jika kiri lebih kecil, atau = jika kedua nilai sama."
+      }
+    ],
+    "explanation": "1/2 > 2/5. Nilai di kiri lebih besar.",
+    "symbol": ">"
+  },
+  "G5-C06-003": {
+    "expected": {
+      "question": "Pecahan mana yang lebih besar: 3/5 atau 1/4?",
+      "options": [
+        {
+          "option_id": "opt-1",
+          "value": "1/4",
+          "text": "1/4"
+        },
+        {
+          "option_id": "opt-2",
+          "value": "3/5",
+          "text": "3/5"
+        }
+      ],
+      "accepted_answers": [
+        "3/5"
+      ],
+      "visual": null
+    },
+    "question": "Pilih tanda yang tepat: 3/5 ? 1/4.",
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "1/4",
+        "text": "<"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "3/5",
+        "text": ">"
+      },
+      {
+        "option_id": "kk-symbol-eq",
+        "value": "__kk_compare_eq",
+        "text": "="
+      }
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Samakan bentuk atau penyebut agar kedua nilai dapat dibandingkan."
+      },
+      {
+        "level": 2,
+        "text": "Bandingkan nilai kiri dengan nilai kanan."
+      },
+      {
+        "level": 3,
+        "text": "Gunakan > jika kiri lebih besar, < jika kiri lebih kecil, atau = jika kedua nilai sama."
+      }
+    ],
+    "explanation": "3/5 > 1/4. Nilai di kiri lebih besar.",
+    "symbol": ">"
+  },
+  "G5-C06-005": {
+    "expected": {
+      "question": "Pecahan mana yang lebih besar: 1/4 atau 1/5?",
+      "options": [
+        {
+          "option_id": "opt-1",
+          "value": "1/5",
+          "text": "1/5"
+        },
+        {
+          "option_id": "opt-2",
+          "value": "1/4",
+          "text": "1/4"
+        }
+      ],
+      "accepted_answers": [
+        "1/4"
+      ],
+      "visual": null
+    },
+    "question": "Pilih tanda yang tepat: 1/4 ? 1/5.",
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "1/5",
+        "text": "<"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "1/4",
+        "text": ">"
+      },
+      {
+        "option_id": "kk-symbol-eq",
+        "value": "__kk_compare_eq",
+        "text": "="
+      }
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Samakan bentuk atau penyebut agar kedua nilai dapat dibandingkan."
+      },
+      {
+        "level": 2,
+        "text": "Bandingkan nilai kiri dengan nilai kanan."
+      },
+      {
+        "level": 3,
+        "text": "Gunakan > jika kiri lebih besar, < jika kiri lebih kecil, atau = jika kedua nilai sama."
+      }
+    ],
+    "explanation": "1/4 > 1/5. Nilai di kiri lebih besar.",
+    "symbol": ">"
+  },
+  "G5-C06-007": {
+    "expected": {
+      "question": "Pecahan mana yang lebih besar: 1/2 atau 1/5?",
+      "options": [
+        {
+          "option_id": "opt-1",
+          "value": "1/5",
+          "text": "1/5"
+        },
+        {
+          "option_id": "opt-2",
+          "value": "1/2",
+          "text": "1/2"
+        }
+      ],
+      "accepted_answers": [
+        "1/2"
+      ],
+      "visual": null
+    },
+    "question": "Pilih tanda yang tepat: 1/2 ? 1/5.",
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "1/5",
+        "text": "<"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "1/2",
+        "text": ">"
+      },
+      {
+        "option_id": "kk-symbol-eq",
+        "value": "__kk_compare_eq",
+        "text": "="
+      }
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Samakan bentuk atau penyebut agar kedua nilai dapat dibandingkan."
+      },
+      {
+        "level": 2,
+        "text": "Bandingkan nilai kiri dengan nilai kanan."
+      },
+      {
+        "level": 3,
+        "text": "Gunakan > jika kiri lebih besar, < jika kiri lebih kecil, atau = jika kedua nilai sama."
+      }
+    ],
+    "explanation": "1/2 > 1/5. Nilai di kiri lebih besar.",
+    "symbol": ">"
+  },
+  "G5-C06-008": {
+    "expected": {
+      "question": "Pecahan mana yang lebih besar: 1 4/7 atau 1/3?",
+      "options": [
+        {
+          "option_id": "opt-1",
+          "value": "11/7",
+          "text": "1 4/7"
+        },
+        {
+          "option_id": "opt-2",
+          "value": "1/3",
+          "text": "1/3"
+        }
+      ],
+      "accepted_answers": [
+        "11/7"
+      ],
+      "visual": null
+    },
+    "question": "Pilih tanda yang tepat: 1 4/7 ? 1/3.",
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "11/7",
+        "text": ">"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "1/3",
+        "text": "<"
+      },
+      {
+        "option_id": "kk-symbol-eq",
+        "value": "__kk_compare_eq",
+        "text": "="
+      }
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Samakan bentuk atau penyebut agar kedua nilai dapat dibandingkan."
+      },
+      {
+        "level": 2,
+        "text": "Bandingkan nilai kiri dengan nilai kanan."
+      },
+      {
+        "level": 3,
+        "text": "Gunakan > jika kiri lebih besar, < jika kiri lebih kecil, atau = jika kedua nilai sama."
+      }
+    ],
+    "explanation": "1 4/7 > 1/3. Nilai di kiri lebih besar.",
+    "symbol": ">"
+  },
+  "G5-C06-010": {
+    "expected": {
+      "question": "Pecahan mana yang lebih besar: 1/3 atau 2/7?",
+      "options": [
+        {
+          "option_id": "opt-1",
+          "value": "1/3",
+          "text": "1/3"
+        },
+        {
+          "option_id": "opt-2",
+          "value": "2/7",
+          "text": "2/7"
+        }
+      ],
+      "accepted_answers": [
+        "1/3"
+      ],
+      "visual": null
+    },
+    "question": "Pilih tanda yang tepat: 1/3 ? 2/7.",
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "1/3",
+        "text": ">"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "2/7",
+        "text": "<"
+      },
+      {
+        "option_id": "kk-symbol-eq",
+        "value": "__kk_compare_eq",
+        "text": "="
+      }
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Samakan bentuk atau penyebut agar kedua nilai dapat dibandingkan."
+      },
+      {
+        "level": 2,
+        "text": "Bandingkan nilai kiri dengan nilai kanan."
+      },
+      {
+        "level": 3,
+        "text": "Gunakan > jika kiri lebih besar, < jika kiri lebih kecil, atau = jika kedua nilai sama."
+      }
+    ],
+    "explanation": "1/3 > 2/7. Nilai di kiri lebih besar.",
+    "symbol": ">"
+  },
+  "G5-C06-011": {
+    "expected": {
+      "question": "Pecahan mana yang lebih besar: 3/7 atau 1/6?",
+      "options": [
+        {
+          "option_id": "opt-1",
+          "value": "1/6",
+          "text": "1/6"
+        },
+        {
+          "option_id": "opt-2",
+          "value": "3/7",
+          "text": "3/7"
+        }
+      ],
+      "accepted_answers": [
+        "3/7"
+      ],
+      "visual": null
+    },
+    "question": "Pilih tanda yang tepat: 3/7 ? 1/6.",
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "1/6",
+        "text": "<"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "3/7",
+        "text": ">"
+      },
+      {
+        "option_id": "kk-symbol-eq",
+        "value": "__kk_compare_eq",
+        "text": "="
+      }
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Samakan bentuk atau penyebut agar kedua nilai dapat dibandingkan."
+      },
+      {
+        "level": 2,
+        "text": "Bandingkan nilai kiri dengan nilai kanan."
+      },
+      {
+        "level": 3,
+        "text": "Gunakan > jika kiri lebih besar, < jika kiri lebih kecil, atau = jika kedua nilai sama."
+      }
+    ],
+    "explanation": "3/7 > 1/6. Nilai di kiri lebih besar.",
+    "symbol": ">"
+  },
+  "G5-C06-013": {
+    "expected": {
+      "question": "Pecahan mana yang lebih besar: 1/6 atau 1/7?",
+      "options": [
+        {
+          "option_id": "opt-1",
+          "value": "1/6",
+          "text": "1/6"
+        },
+        {
+          "option_id": "opt-2",
+          "value": "1/7",
+          "text": "1/7"
+        }
+      ],
+      "accepted_answers": [
+        "1/6"
+      ],
+      "visual": null
+    },
+    "question": "Pilih tanda yang tepat: 1/6 ? 1/7.",
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "1/6",
+        "text": ">"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "1/7",
+        "text": "<"
+      },
+      {
+        "option_id": "kk-symbol-eq",
+        "value": "__kk_compare_eq",
+        "text": "="
+      }
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Samakan bentuk atau penyebut agar kedua nilai dapat dibandingkan."
+      },
+      {
+        "level": 2,
+        "text": "Bandingkan nilai kiri dengan nilai kanan."
+      },
+      {
+        "level": 3,
+        "text": "Gunakan > jika kiri lebih besar, < jika kiri lebih kecil, atau = jika kedua nilai sama."
+      }
+    ],
+    "explanation": "1/6 > 1/7. Nilai di kiri lebih besar.",
+    "symbol": ">"
+  },
+  "G5-C06-014": {
+    "expected": {
+      "question": "Pecahan mana yang lebih besar: 2/7 atau 1/4?",
+      "options": [
+        {
+          "option_id": "opt-1",
+          "value": "1/4",
+          "text": "1/4"
+        },
+        {
+          "option_id": "opt-2",
+          "value": "2/7",
+          "text": "2/7"
+        }
+      ],
+      "accepted_answers": [
+        "2/7"
+      ],
+      "visual": null
+    },
+    "question": "Pilih tanda yang tepat: 2/7 ? 1/4.",
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "1/4",
+        "text": "<"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "2/7",
+        "text": ">"
+      },
+      {
+        "option_id": "kk-symbol-eq",
+        "value": "__kk_compare_eq",
+        "text": "="
+      }
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Samakan bentuk atau penyebut agar kedua nilai dapat dibandingkan."
+      },
+      {
+        "level": 2,
+        "text": "Bandingkan nilai kiri dengan nilai kanan."
+      },
+      {
+        "level": 3,
+        "text": "Gunakan > jika kiri lebih besar, < jika kiri lebih kecil, atau = jika kedua nilai sama."
+      }
+    ],
+    "explanation": "2/7 > 1/4. Nilai di kiri lebih besar.",
+    "symbol": ">"
+  },
+  "G5-C06-016": {
+    "expected": {
+      "question": "Pecahan mana yang lebih besar: 1 4/9 atau 1/4?",
+      "options": [
+        {
+          "option_id": "opt-1",
+          "value": "1/4",
+          "text": "1/4"
+        },
+        {
+          "option_id": "opt-2",
+          "value": "13/9",
+          "text": "1 4/9"
+        }
+      ],
+      "accepted_answers": [
+        "13/9"
+      ],
+      "visual": null
+    },
+    "question": "Pilih tanda yang tepat: 1 4/9 ? 1/4.",
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "1/4",
+        "text": "<"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "13/9",
+        "text": ">"
+      },
+      {
+        "option_id": "kk-symbol-eq",
+        "value": "__kk_compare_eq",
+        "text": "="
+      }
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Samakan bentuk atau penyebut agar kedua nilai dapat dibandingkan."
+      },
+      {
+        "level": 2,
+        "text": "Bandingkan nilai kiri dengan nilai kanan."
+      },
+      {
+        "level": 3,
+        "text": "Gunakan > jika kiri lebih besar, < jika kiri lebih kecil, atau = jika kedua nilai sama."
+      }
+    ],
+    "explanation": "1 4/9 > 1/4. Nilai di kiri lebih besar.",
+    "symbol": ">"
+  },
+  "G5-C06-018": {
+    "expected": {
+      "question": "Pecahan mana yang lebih besar: 1/4 atau 2/9?",
+      "options": [
+        {
+          "option_id": "opt-1",
+          "value": "2/9",
+          "text": "2/9"
+        },
+        {
+          "option_id": "opt-2",
+          "value": "1/4",
+          "text": "1/4"
+        }
+      ],
+      "accepted_answers": [
+        "1/4"
+      ],
+      "visual": null
+    },
+    "question": "Pilih tanda yang tepat: 1/4 ? 2/9.",
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "2/9",
+        "text": "<"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "1/4",
+        "text": ">"
+      },
+      {
+        "option_id": "kk-symbol-eq",
+        "value": "__kk_compare_eq",
+        "text": "="
+      }
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Samakan bentuk atau penyebut agar kedua nilai dapat dibandingkan."
+      },
+      {
+        "level": 2,
+        "text": "Bandingkan nilai kiri dengan nilai kanan."
+      },
+      {
+        "level": 3,
+        "text": "Gunakan > jika kiri lebih besar, < jika kiri lebih kecil, atau = jika kedua nilai sama."
+      }
+    ],
+    "explanation": "1/4 > 2/9. Nilai di kiri lebih besar.",
+    "symbol": ">"
+  },
+  "G5-C06-019": {
+    "expected": {
+      "question": "Pecahan mana yang lebih besar: 1/3 atau 1/8?",
+      "options": [
+        {
+          "option_id": "opt-1",
+          "value": "1/3",
+          "text": "1/3"
+        },
+        {
+          "option_id": "opt-2",
+          "value": "1/8",
+          "text": "1/8"
+        }
+      ],
+      "accepted_answers": [
+        "1/3"
+      ],
+      "visual": null
+    },
+    "question": "Pilih tanda yang tepat: 1/3 ? 1/8.",
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "1/3",
+        "text": ">"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "1/8",
+        "text": "<"
+      },
+      {
+        "option_id": "kk-symbol-eq",
+        "value": "__kk_compare_eq",
+        "text": "="
+      }
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Samakan bentuk atau penyebut agar kedua nilai dapat dibandingkan."
+      },
+      {
+        "level": 2,
+        "text": "Bandingkan nilai kiri dengan nilai kanan."
+      },
+      {
+        "level": 3,
+        "text": "Gunakan > jika kiri lebih besar, < jika kiri lebih kecil, atau = jika kedua nilai sama."
+      }
+    ],
+    "explanation": "1/3 > 1/8. Nilai di kiri lebih besar.",
+    "symbol": ">"
+  },
+  "AP-G5-C08-P03": {
+    "expected": {
+      "question": "Mana yang lebih besar: 0,45 atau 40%?",
+      "options": [
+        {
+          "option_id": "opt-1",
+          "value": "40%",
+          "text": "40%"
+        },
+        {
+          "option_id": "opt-2",
+          "value": "sama besar",
+          "text": "sama besar"
+        },
+        {
+          "option_id": "opt-3",
+          "value": "0,45",
+          "text": "0,45"
+        }
+      ],
+      "accepted_answers": [
+        "0,45"
+      ],
+      "visual": null
+    },
+    "question": "Pilih tanda yang tepat: 0,45 ? 40%.",
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "40%",
+        "text": "<"
+      },
+      {
+        "option_id": "opt-2",
+        "value": "sama besar",
+        "text": "="
+      },
+      {
+        "option_id": "opt-3",
+        "value": "0,45",
+        "text": ">"
+      }
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Samakan bentuk atau penyebut agar kedua nilai dapat dibandingkan."
+      },
+      {
+        "level": 2,
+        "text": "Bandingkan nilai kiri dengan nilai kanan."
+      },
+      {
+        "level": 3,
+        "text": "Gunakan > jika kiri lebih besar, < jika kiri lebih kecil, atau = jika kedua nilai sama."
+      }
+    ],
+    "explanation": "0,45 > 40%. Nilai di kiri lebih besar.",
+    "symbol": ">"
+  },
+  "AP-G2-C05-P01": {
+    "expected": {
+      "question": "Apakah 8 + 2 sama nilainya dengan 6 + 4?",
+      "options": [
+        {
+          "option_id": "opt-1",
+          "value": "ya",
+          "text": "ya"
+        },
+        {
+          "option_id": "opt-2",
+          "value": "tidak",
+          "text": "tidak"
+        }
+      ],
+      "accepted_answers": [
+        "ya"
+      ],
+      "visual": null
+    },
+    "question": "Pilih tanda yang tepat: 8 + 2 ? 6 + 4.",
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "ya",
+        "text": "="
+      },
+      {
+        "option_id": "opt-2",
+        "value": "tidak",
+        "text": "<"
+      },
+      {
+        "option_id": "kk-symbol-gt",
+        "value": "__kk_compare_gt",
+        "text": ">"
+      }
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung hasil penjumlahan di kedua sisi terlebih dahulu."
+      },
+      {
+        "level": 2,
+        "text": "Bandingkan nilai kiri dengan nilai kanan."
+      },
+      {
+        "level": 3,
+        "text": "Gunakan > jika kiri lebih besar, < jika kiri lebih kecil, atau = jika kedua nilai sama."
+      }
+    ],
+    "explanation": "8 + 2 = 10 dan 6 + 4 = 10. 8 + 2 = 6 + 4. Kedua nilai sama.",
+    "symbol": "="
+  },
+  "AP-G2-C05-P03": {
+    "expected": {
+      "question": "Sisi kiri 7 + 2 dan sisi kanan 6 + 4. Apakah tanda sama dengan cocok?",
+      "options": [
+        {
+          "option_id": "opt-1",
+          "value": "ya",
+          "text": "ya"
+        },
+        {
+          "option_id": "opt-2",
+          "value": "tidak",
+          "text": "tidak"
+        }
+      ],
+      "accepted_answers": [
+        "tidak"
+      ],
+      "visual": null
+    },
+    "question": "Pilih tanda yang tepat: 7 + 2 ? 6 + 4.",
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "ya",
+        "text": "="
+      },
+      {
+        "option_id": "opt-2",
+        "value": "tidak",
+        "text": "<"
+      },
+      {
+        "option_id": "kk-symbol-gt",
+        "value": "__kk_compare_gt",
+        "text": ">"
+      }
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung hasil penjumlahan di kedua sisi terlebih dahulu."
+      },
+      {
+        "level": 2,
+        "text": "Bandingkan nilai kiri dengan nilai kanan."
+      },
+      {
+        "level": 3,
+        "text": "Gunakan > jika kiri lebih besar, < jika kiri lebih kecil, atau = jika kedua nilai sama."
+      }
+    ],
+    "explanation": "7 + 2 = 9 dan 6 + 4 = 10. 7 + 2 < 6 + 4. Nilai di kiri lebih kecil.",
+    "symbol": "<"
+  },
+  "AP-G5-C06-P01": {
+    "expected": {
+      "question": "Pecahan mana yang lebih besar: 2 1/4 atau 2 1/3?",
+      "options": [
+        {
+          "option_id": "opt-1",
+          "value": "sama besar",
+          "text": "sama besar"
+        },
+        {
+          "option_id": "opt-2",
+          "value": "2 1/3",
+          "text": "2 1/3"
+        },
+        {
+          "option_id": "opt-3",
+          "value": "2 1/4",
+          "text": "2 1/4"
+        }
+      ],
+      "accepted_answers": [
+        "2 1/3"
+      ],
+      "visual": null
+    },
+    "question": "Pilih tanda yang tepat: 2 1/4 ? 2 1/3.",
+    "options": [
+      {
+        "option_id": "opt-1",
+        "value": "sama besar",
+        "text": "="
+      },
+      {
+        "option_id": "opt-2",
+        "value": "2 1/3",
+        "text": "<"
+      },
+      {
+        "option_id": "opt-3",
+        "value": "2 1/4",
+        "text": ">"
+      }
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Samakan bentuk atau penyebut agar kedua nilai dapat dibandingkan."
+      },
+      {
+        "level": 2,
+        "text": "Bandingkan nilai kiri dengan nilai kanan."
+      },
+      {
+        "level": 3,
+        "text": "Gunakan > jika kiri lebih besar, < jika kiri lebih kecil, atau = jika kedua nilai sama."
+      }
+    ],
+    "explanation": "2 1/4 < 2 1/3. Nilai di kiri lebih kecil.",
+    "symbol": "<"
+  },
+  "G4-C07-006-R112": {
+    "expected": {
+      "question": "Benar atau salah: 4 kelompok berisi 3 benda memiliki jumlah benda yang sama dengan 3 kelompok berisi 4 benda.",
+      "options": [
+        {
+          "option_id": "opt-benar",
+          "value": true,
+          "text": "Benar"
+        },
+        {
+          "option_id": "opt-salah",
+          "value": false,
+          "text": "Salah"
+        }
+      ],
+      "accepted_answers": [
+        true
+      ],
+      "visual": null
+    },
+    "question": "Pilih tanda yang tepat: 4 × 3 ? 3 × 4.",
+    "options": [
+      {
+        "option_id": "opt-benar",
+        "value": true,
+        "text": "="
+      },
+      {
+        "option_id": "opt-salah",
+        "value": false,
+        "text": "<"
+      },
+      {
+        "option_id": "kk-symbol-gt",
+        "value": "__kk_compare_gt",
+        "text": ">"
+      }
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung jumlah benda pada kedua kelompok."
+      },
+      {
+        "level": 2,
+        "text": "Bandingkan hasil 4 × 3 dan 3 × 4."
+      },
+      {
+        "level": 3,
+        "text": "Gunakan > jika kiri lebih besar, < jika kiri lebih kecil, atau = jika kedua nilai sama."
+      }
+    ],
+    "explanation": "4 × 3 = 3 × 4 = 12. Kedua nilai sama meskipun susunan kelompok berbeda.",
+    "symbol": "="
+  },
+  "G4-C07-012-R112": {
+    "expected": {
+      "question": "Benar atau salah: 5 kelompok berisi 4 benda memiliki jumlah benda yang sama dengan 4 kelompok berisi 5 benda.",
+      "options": [
+        {
+          "option_id": "opt-benar",
+          "value": true,
+          "text": "Benar"
+        },
+        {
+          "option_id": "opt-salah",
+          "value": false,
+          "text": "Salah"
+        }
+      ],
+      "accepted_answers": [
+        true
+      ],
+      "visual": null
+    },
+    "question": "Pilih tanda yang tepat: 5 × 4 ? 4 × 5.",
+    "options": [
+      {
+        "option_id": "opt-benar",
+        "value": true,
+        "text": "="
+      },
+      {
+        "option_id": "opt-salah",
+        "value": false,
+        "text": "<"
+      },
+      {
+        "option_id": "kk-symbol-gt",
+        "value": "__kk_compare_gt",
+        "text": ">"
+      }
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung jumlah benda pada kedua kelompok."
+      },
+      {
+        "level": 2,
+        "text": "Bandingkan hasil 5 × 4 dan 4 × 5."
+      },
+      {
+        "level": 3,
+        "text": "Gunakan > jika kiri lebih besar, < jika kiri lebih kecil, atau = jika kedua nilai sama."
+      }
+    ],
+    "explanation": "5 × 4 = 4 × 5 = 20. Kedua nilai sama meskipun susunan kelompok berbeda.",
+    "symbol": "="
+  },
+  "G4-C07-018-R112": {
+    "expected": {
+      "question": "Benar atau salah: 6 kelompok berisi 4 benda memiliki jumlah benda yang sama dengan 4 kelompok berisi 6 benda.",
+      "options": [
+        {
+          "option_id": "opt-benar",
+          "value": true,
+          "text": "Benar"
+        },
+        {
+          "option_id": "opt-salah",
+          "value": false,
+          "text": "Salah"
+        }
+      ],
+      "accepted_answers": [
+        true
+      ],
+      "visual": null
+    },
+    "question": "Pilih tanda yang tepat: 6 × 4 ? 4 × 6.",
+    "options": [
+      {
+        "option_id": "opt-benar",
+        "value": true,
+        "text": "="
+      },
+      {
+        "option_id": "opt-salah",
+        "value": false,
+        "text": "<"
+      },
+      {
+        "option_id": "kk-symbol-gt",
+        "value": "__kk_compare_gt",
+        "text": ">"
+      }
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung jumlah benda pada kedua kelompok."
+      },
+      {
+        "level": 2,
+        "text": "Bandingkan hasil 6 × 4 dan 4 × 6."
+      },
+      {
+        "level": 3,
+        "text": "Gunakan > jika kiri lebih besar, < jika kiri lebih kecil, atau = jika kedua nilai sama."
+      }
+    ],
+    "explanation": "6 × 4 = 4 × 6 = 24. Kedua nilai sama meskipun susunan kelompok berbeda.",
+    "symbol": "="
+  },
+  "G4-C07-022-R112": {
+    "expected": {
+      "question": "Benar atau salah: 7 kelompok berisi 2 benda memiliki jumlah benda yang sama dengan 2 kelompok berisi 7 benda.",
+      "options": [
+        {
+          "option_id": "opt-benar",
+          "value": true,
+          "text": "Benar"
+        },
+        {
+          "option_id": "opt-salah",
+          "value": false,
+          "text": "Salah"
+        }
+      ],
+      "accepted_answers": [
+        true
+      ],
+      "visual": null
+    },
+    "question": "Pilih tanda yang tepat: 7 × 2 ? 2 × 7.",
+    "options": [
+      {
+        "option_id": "opt-benar",
+        "value": true,
+        "text": "="
+      },
+      {
+        "option_id": "opt-salah",
+        "value": false,
+        "text": "<"
+      },
+      {
+        "option_id": "kk-symbol-gt",
+        "value": "__kk_compare_gt",
+        "text": ">"
+      }
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung jumlah benda pada kedua kelompok."
+      },
+      {
+        "level": 2,
+        "text": "Bandingkan hasil 7 × 2 dan 2 × 7."
+      },
+      {
+        "level": 3,
+        "text": "Gunakan > jika kiri lebih besar, < jika kiri lebih kecil, atau = jika kedua nilai sama."
+      }
+    ],
+    "explanation": "7 × 2 = 2 × 7 = 14. Kedua nilai sama meskipun susunan kelompok berbeda.",
+    "symbol": "="
+  },
+  "G4-C07-026-R112": {
+    "expected": {
+      "question": "Benar atau salah: 7 kelompok berisi 4 benda memiliki jumlah benda yang sama dengan 4 kelompok berisi 7 benda.",
+      "options": [
+        {
+          "option_id": "opt-benar",
+          "value": true,
+          "text": "Benar"
+        },
+        {
+          "option_id": "opt-salah",
+          "value": false,
+          "text": "Salah"
+        }
+      ],
+      "accepted_answers": [
+        true
+      ],
+      "visual": null
+    },
+    "question": "Pilih tanda yang tepat: 7 × 4 ? 4 × 7.",
+    "options": [
+      {
+        "option_id": "opt-benar",
+        "value": true,
+        "text": "="
+      },
+      {
+        "option_id": "opt-salah",
+        "value": false,
+        "text": "<"
+      },
+      {
+        "option_id": "kk-symbol-gt",
+        "value": "__kk_compare_gt",
+        "text": ">"
+      }
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung jumlah benda pada kedua kelompok."
+      },
+      {
+        "level": 2,
+        "text": "Bandingkan hasil 7 × 4 dan 4 × 7."
+      },
+      {
+        "level": 3,
+        "text": "Gunakan > jika kiri lebih besar, < jika kiri lebih kecil, atau = jika kedua nilai sama."
+      }
+    ],
+    "explanation": "7 × 4 = 4 × 7 = 28. Kedua nilai sama meskipun susunan kelompok berbeda.",
+    "symbol": "="
+  },
+  "G4-C07-030-R112": {
+    "expected": {
+      "question": "Benar atau salah: 7 kelompok berisi 6 benda memiliki jumlah benda yang sama dengan 6 kelompok berisi 7 benda.",
+      "options": [
+        {
+          "option_id": "opt-benar",
+          "value": true,
+          "text": "Benar"
+        },
+        {
+          "option_id": "opt-salah",
+          "value": false,
+          "text": "Salah"
+        }
+      ],
+      "accepted_answers": [
+        true
+      ],
+      "visual": null
+    },
+    "question": "Pilih tanda yang tepat: 7 × 6 ? 6 × 7.",
+    "options": [
+      {
+        "option_id": "opt-benar",
+        "value": true,
+        "text": "="
+      },
+      {
+        "option_id": "opt-salah",
+        "value": false,
+        "text": "<"
+      },
+      {
+        "option_id": "kk-symbol-gt",
+        "value": "__kk_compare_gt",
+        "text": ">"
+      }
+    ],
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hitung jumlah benda pada kedua kelompok."
+      },
+      {
+        "level": 2,
+        "text": "Bandingkan hasil 7 × 6 dan 6 × 7."
+      },
+      {
+        "level": 3,
+        "text": "Gunakan > jika kiri lebih besar, < jika kiri lebih kecil, atau = jika kedua nilai sama."
+      }
+    ],
+    "explanation": "7 × 6 = 6 × 7 = 42. Kedua nilai sama meskipun susunan kelompok berbeda.",
+    "symbol": "="
+  }
+}

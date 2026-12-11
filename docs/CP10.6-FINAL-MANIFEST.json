@@ -1,0 +1,104 @@
+{
+  "baseline": "CP10.6 R4 + local hidden-label test corrections",
+  "candidate": "CP10.6 R4 Hotfix 01 Group Clarity & Arena Proportions",
+  "required": {
+    "package-lock.json": "2accecc375dd3fc8b35c899680ab9623e0ba0dcc1caa84b573783661588da47f",
+    "src/contentRevisions.test.ts": "fc90692dc11c390f85008fce3a92ab0f1414fe33b0b2b46ac333a4bbe9a25370",
+    "src/concreteActivities.ts": "ec13a1a76442f603f3be1b728bbea2e96ed6b7b7bd461f8cfe732abf881b86ea",
+    "src/content-revisions.json": "e2e65a8b77dbf15dfe1ee99474d4398bfd966c5a6142ef688a731b72e64925ea",
+    "src/dailyEngine.ts": "c398919d5ea3b877719256209cef0aec2660344f399395327fc36843a1ff23fb",
+    "src/practiceVariants.ts": "f736392047ce8b9bcac900e06024897ef8e0beb5c81641fdbcf6ce38d34f9099",
+    "src/numberRange.ts": "db4a3c88ce62f6515d04896268f67a9505a3b4723600ce66915bb19df9bfab2e",
+    "src/dailyMetadata.ts": "a9e4e9089147a95c0d5a60ecd97a2ec7fc404a34f11e9d5a4816ea54b0dc673f",
+    "src/content-integrity.json": "1255e598583165d689fe84a10ada424d91a50bbcad3787b620c63172dd00b3bf",
+    "src/variant-prompts.json": "2097aa75fd6e1458df70c66b3cbec0fb277925d5b26dc42f01ca932a910373f9",
+    "src/guidedExamples.ts": "391aa5200e62a23a97cd8ccac85e9d22aa49d13f18c656b02dc87c2a69d5352c",
+    "scripts/academic-runtime-check.cjs": "c874becb37366b479d9a32b95cee58dc8bd4951132eaeb707fc4f6a00847465c",
+    "docs/CP10.5-R3.md": "47fcac53798fd825deaab99e5d7693505e8af0ea47f0cb701f8cfc89b28bde47",
+    "scripts/pedagogical-domain-check.cjs": "388f7e531e363bc91a29fdbcc7a4ff89f148d56e8b741e4ef9d8c69dba9a231e",
+    "src/GuideVisual.tsx": "a3012a4e94f160c4395fe218d0680f9f63c1a1781bf47cd6fbe752fbc47dbe2f",
+    "src/GuidedExample.tsx": "f96d00cfee488b13b90cf0c12e15c7b5a4320fcdfe158abe76bb44c81d948814",
+    "src/adventureContinuation.ts": "a49b4175ce3144a617188f979d1a994dc50b35e3fd8a96b29b876b30fec52095",
+    "src/guidedLessons.ts": "6935e52dd01b34b21c282a7e79c4fcfef5b82d2e2a719bbad01d2b805472b2f7",
+    "src/pedagogicalRefinement.test.ts": "0beff2009ac8788458dd0defaa5cbee47d70167d8eaf075e249bc59f954d8fbd",
+    "docs/CP10.5-R4.md": "ed95f68350c436d4a36a146923b22c6c8fd6369f7efcd13848aa552f9106e652",
+    "scripts/extension-domain-check.cjs": "662af861d5ea8b94013ec1de5e3b5952be4afc0c4cf854f240d1fc461a0d9dd7",
+    "scripts/position-adventure-domain-check.cjs": "a05bdbe8fc38baf10ab4ff208ea7743c59a7f74b8bf041b6b244f1a98129f20e",
+    "src/BattleFeedback.tsx": "dbf57d22ae01ff358f18dccefff18425a7b01c1ef724a42a898cb0496bc6dd61",
+    "src/backupStore.test.ts": "1ef45777b22ef0c2895835b21697ca73103d57d36af3514cda8f90d65c673292",
+    "src/backupStore.ts": "9aa8fcfe422fa9d146c60b5238bb3678fa7348d2275ebdad3118f18fe37aa2a6",
+    "src/learningStore.test.ts": "f191b6077e4e4946bca74235c72a1e023b56342f4e840b21c65eb3b17bde699e",
+    "src/learningStore.ts": "6d89466faf9465969e1eccd275499c6f6d2ab6525a3fff8b5c189f46f27f3c26",
+    "src/positionAdventure.test.ts": "8e609a5a6ae4d885df54eea5f643564286c81b1abf8fda48f68d4809961d8984",
+    "src/positionAdventure.ts": "ad32df4c0a9c274f81c22fca4ac15b2711c1fdcbf987e2698db290f97896bdc3",
+    "docs/CP10.5-R5.md": "72ff954b245b442c798b2d7862f8f48449fe7751e93851a8b2a752add778dda3",
+    "scripts/adventure-progression-domain-check.cjs": "d38f6e261662b3abf094c53e27c43be359e921065a6a3e60bae70fa330b66b1c",
+    "scripts/run-domain-checks.sh": "2b12d74d2ccd52e00678e78b6512c4838e7c9b1e97dc3178e2d2d5cc41235b7d",
+    "src/AdventureMap.tsx": "f14f7c17f3f06fc5f5339fe009e546143fe58730b21814c95e771f41a18ac60e",
+    "src/Numeria.tsx": "3141284e2bcb7f15c3c257ee1c49efce5caaa5d068e7773849fa60376a54cfef",
+    "src/adventureProgress.test.ts": "ed52879ebad252c830a6081a1e5389c02ee6d0f1761b6bd06c78e5b5bb6327ab",
+    "src/adventureProgress.ts": "42a29b247dca1d52535bcb3d0454930ed20f25dd80e2b90b7d7c02c72d4affc3",
+    "src/immersive.css": "f92bd0f1aa8654b3423a3f8624ad2f0b81f15ddffefbda5b9247f31611d76f29",
+    "docs/CP10.6.md": "d217879daedc4afe92bbdd079793ac7e0524148be03d94c3cd054184b8858cf0",
+    "src/AudioSettings.tsx": "a40163e79eec84d5ab9901633f5a3b63324b559980a00f4dc28a7263ce60a7a0",
+    "src/ReadAloud.tsx": "4309f3fc97cb9f6f693089a250747212a8d039cc7b33e1a50697d8eda34b5bdc",
+    "src/RegionScene.tsx": "9c211794bb8c2d0e6561dde346526d9a01475016c0c96756578c1a617ed09d14",
+    "src/gameClock.test.ts": "2e221124a926117411dda5cdb978d05193235984217aacdcedb34612cd303250",
+    "src/gameClock.ts": "a5cab635c1b78ff1311c2e74628d91718f0a6533b693fddebd7842d7d670bd03",
+    "src/gameNavigation.ts": "d46bf7d2a8b7105f0563566483b132a049fcdfd008189e2884e4443c12081c58",
+    "src/mobile-game.css": "64f92b178116d84472aa62515c27af4f4b02a71070cae4c5f069b8200b0c6b3f",
+    "docs/CP10.6-R2.md": "d080978bcb832059abd62288a05cc7812138f0f49926c0714b83bc00d1ab658d",
+    "src/comparison-symbols.json": "1900a7426896e91b014c0ca5d85d6f8899e3608ae8bd11fb01d36e45a0479254",
+    "src/comparisonSymbols.ts": "3a713081f55f58830a4ca5c7b5f8b588ed948e03683b564bf5e390bdf45126f1",
+    "src/learningEngine.ts": "ef4d25278cbd86410ed00c2b8e9fa44f3352606072bd356c52964a27b80603d8",
+    "src/AnswerChoices.tsx": "84820d834a2bae2d7396eae37ceb74c184f726efe007201bf675862b27dda8ff",
+    "src/ChildDashboard.tsx": "f155c4c8538c790bc93f9a1cdb479a627b34638f1b47c485e588f034874b1c17",
+    "src/style.css": "1755e49de55ffc551d31e17c16f2c554f86dffed39e51b096d5ae27d07c651e6",
+    "src/child-first.css": "47a3587ad4195ef2242d9ea384b705fc70c677ca845782dd04df569587da029b",
+    "src/parent.css": "c2fb2c5807048c1c57d30c511495201bab53bb9ffdd7c903ef8cf72cb73243dc",
+    "src/rpg-r2.css": "292c63acb73134100c3ba943a76bea2468510b6c5f7ca0e769315841f0ac6031",
+    "src/comparisonSymbols.test.ts": "b190b21e3a7926512deaa79b313f4d1c193ebe2e6b44d6167e23b17bfe349d31",
+    "docs/CP10.6-R3.md": "3a8daecd9f1faa6d5116df5baa858efff36be7362ff9dc0c33d15ae9b437989f",
+    "docs/CP10.6-R4.md": "3e97d925126a7762baa7d968dd680a1537188333cf4960b52bd8f42b9c37b1a2",
+    "package.json": "f64e508bb456ba0564c83f4ea8eb70af21cbc3e00a8c5e054392ac76dff3003a",
+    "src/App.tsx": "19de916eaa5e7f00899edc4105130e97191f5ec54f82b6a3e33bb090768b5367",
+    "src/LearningArena.tsx": "2454dc4fea55ced354288473d16d7d083e0e854aa6d97eb504b68e2ee764bb35",
+    "src/ParentGate.tsx": "54831fbae50ba42cff7c7414e532edd3361b62c97f4eb10a194d5e491f7a05fe",
+    "src/gameShell.tsx": "b3b23134c424d4ed4ab69db186a1b8acc91297ba09e984de510f336d969605f0",
+    "src/main.tsx": "7e30fcd458b82b3d79ad98be419e94ba4f3a992b83452e8f79eca5c2ecb883b3"
+  },
+  "files": {
+    "CHANGELOG.md": {
+      "before": "fe372a3220c7c6a5e9cf81bf889657a3a9de0da7fad81dfd8103244c4a9355fc",
+      "after": "e630d1ccdeccaa67bd0cd511b20f3c6e68f6ae0a9d7bc5495f51c3fc1dcd94b1"
+    },
+    "docs/CP10.6-R4-Hotfix01.md": {
+      "before": null,
+      "after": "e349f84a2875363112e65838364134399dbfb644ba1b42e0eb820e2685a45b44"
+    },
+    "scripts/quality-gate.sh": {
+      "before": "e709043229cd975b3b3c37cab184bb2d9d601ef943e1efe67c693a57f58525b6",
+      "after": "2a82ddd8df56f41a91769764ca5e70dbae34e8d3f56ef9ebc18c777958e92403"
+    },
+    "src/DailyLearningArena.tsx": {
+      "before": "9159e962c49905357415714b911cf04058944b75f68d12e2c476dbb90eac7a40",
+      "after": "c1b9b6a49f1d4031a455005c6af8270e878eafd928daa211f6f78526ff3ec972"
+    },
+    "src/QuestionVisual.tsx": {
+      "before": "4debd8f629fea65c4fceb80c49118b1d3251734154342ea1d80d8501b48d20a1",
+      "after": "aecc79b2a4783f55cdeed0326ae739739bbf11862443359721c9263c5604bb73"
+    },
+    "src/RealLearningArena.tsx": {
+      "before": "87eb489f4e63a6cc35c848efa678681eda355de1a4e18595f5582e0cbbe9db6e",
+      "after": "c1b74d88e3bd7a4207d863638e588cd4c82177fc96a440dc08bd1b8c6a8c58a1"
+    },
+    "src/compact-r4.css": {
+      "before": "d3a2345ebdbacdcb3e7aa28aac96d7c678fe0ed8d9b49026942f6de91190736b",
+      "after": "908daaa904477a385e2e14255587aa4c26486dc7346cfeca9763bf43fcfc5061"
+    },
+    "tests/foundation.spec.ts": {
+      "before": "664425e1562f5730af9727c15f2fef363f6fe7ef38ceb654c38320fb46562efb",
+      "after": "b7a6af52ae741106c8fb32a3f3f7635188edf91f5b0b7a4511b52ea667345027"
+    }
+  }
+}

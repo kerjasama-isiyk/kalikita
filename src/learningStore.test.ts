@@ -35,3 +35,13 @@ it('R4 persists the guide acknowledgement and the exact battle boundary across p
 it('R4 target minutes do not terminate the position, but the parent daily limit still blocks new answers',async()=>{
  const p=await createProfile(1,values,database);await database.profiles.update(p.id,{learningPreferences:{targetMinutes:5,continuous:true,restReminder:true,maxMinutes:10}});let s=await openSession(p.id,1,'practice','G1-C01',database);s=await saveAnswer(s,null,5*60000,database);s=await advance(s,database);expect(s.status).toBe('active');s=await saveAnswer(s,null,5*60000,database);s=await advance(s,database);await expect(saveAnswer(s,null,1,database)).rejects.toThrow('Batas waktu belajar hari ini tercapai');expect((await database.sessions.get(s.id))?.events).toHaveLength(2);
 });
+
+it('R2 isolates free practice from position sessions and resumes each exact question',async()=>{
+ const p=await createProfile(1,values,database);let pos=await openSession(p.id,1,'practice','G1-C01',database,true,'position');pos=await confirmPositionGuide(pos,database);pos=await saveAnswer(pos,null,12,database);pos=await pause(pos,0,database);
+ let free=await openSession(p.id,1,'practice','G1-C01',database,false,'free');expect(free.id).not.toBe(pos.id);expect(free.practiceLane).toBe('free');free=await saveAnswer(free,null,10,database);free=await pause(free,0,database);
+ const latest=await learningSummary(p.id,1,database);expect(latest.position?.id).toBe(pos.id);expect(latest.freePractice?.id).toBe(free.id);
+ const resumed=await openSession(p.id,1,'practice','G1-C01',database,true,'position');expect(resumed.id).toBe(pos.id);expect(resumed.events).toEqual(pos.events);expect(resumed.queue).toEqual(pos.queue);expect(await database.answerEvents.count()).toBe(2);
+});
+it('R2 preserves an unclassified legacy practice session when resumed through the free route',async()=>{
+ const p=await createProfile(1,values,database);const old=await openSession(p.id,1,'practice','G1-C01',database);const saved=await saveAnswer(old,null,10,database);const resumed=await openSession(p.id,1,'practice','G1-C01',database,false,'free');expect(resumed.id).toBe(saved.id);expect(resumed.practiceLane).toBeUndefined();expect(resumed.events).toEqual(saved.events);
+});
